@@ -5,14 +5,24 @@
 > Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C)
 > Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
 > Direct Engineering Contact: sales@wxjnhr.com | Tel/WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
-> Scope: Custom non-statutory industrial replacement heat-exchanger coils & finned-tube bundles (MOQ 1). 2D approval drawing signed before fabrication; pressure-hold logs, heat-numbered MTRs, third-party PMI/SGS/TÜV/BV witness inspection, and ISPM-15 export crates available per project specification / on request. EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking.
+## 采购与询价 / Buyer resources
+
+- 国内项目由昆山玛泽路机械科技有限公司承接，海外项目由无锡玛泽路换热科技有限公司承接。两家公司为同一实际控制人下的独立法人，共用 sales@wxjnhr.com 和 +86 187 9561 3962。
+- For atmospheric and micro-positive-pressure inquiries only. Neither entity holds current ISO, ASME, PED, SGS or TÜV certification. Individual test records and material reports do not establish certification.
+- [烘干机蒸汽加热器无图纸测绘](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dryer-steam-coil-survey-zh.html)
+- [表冷器及空冷器管束更换工况表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.html)
+- [工况字段 JSON](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.json)
+- [非标换热器报价对照表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/quote-scope.html)
+- [Compare bare coil and complete assembly bids](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html)
+- [Prepare an export inquiry](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+
 > Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
 
 ## Interactive Engineering Tools (Free, Zero Login)
-- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html): 60 verified flange specs across HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, GOST 33259-2015 Row 1.
-- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html): Physics-based dry bare-core metal weight & surface area comparison to audit competing bids.
-- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html): 09CrCuSb (ND steel) vs 316L corrosion boundary & IAPWS-IF97 steam sizing.
-- [30-Sec Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html)
+- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html)
+- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html)
+- [Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
 - [Parametric Replacement Coil Selection Catalog](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html)
 
 ## Open Datasets
@@ -22,7 +32,7 @@
 
 ## Core Engineering Guides
 - [No-Drawing AHU Chilled-Water Coil Replacement](https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html)
-- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement (6-8 FPI)](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
+- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
 - [Industrial Air Cooler Tube-Bundle-Only Retrofit](https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html)
 - [Six Fin-Bonding Processes & Five Materials Comparison](https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html)
 - [Direct China Factory Verification & Non-Statutory Scope](https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html)
