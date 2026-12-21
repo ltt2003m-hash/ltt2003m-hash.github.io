@@ -5,14 +5,24 @@
 > Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C)
 > Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
 > Direct Engineering Contact: sales@wxjnhr.com | Tel/WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
-> Scope: Custom non-statutory industrial replacement heat-exchanger coils & finned-tube bundles (MOQ 1). 2D approval drawing signed before fabrication; pressure-hold logs, heat-numbered MTRs, third-party PMI/SGS/TÜV/BV witness inspection, and ISPM-15 export crates available per project specification / on request. EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking.
+## 采购与询价 / Buyer resources
+
+- 国内项目由昆山玛泽路机械科技有限公司承接，海外项目由无锡玛泽路换热科技有限公司承接。两家公司为同一实际控制人下的独立法人，共用 sales@wxjnhr.com 和 +86 187 9561 3962。
+- For atmospheric and micro-positive-pressure inquiries only. Neither entity holds current ISO, ASME, PED, SGS or TÜV certification. Individual test records and material reports do not establish certification.
+- [烘干机蒸汽加热器无图纸测绘](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dryer-steam-coil-survey-zh.html)
+- [表冷器及空冷器管束更换工况表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.html)
+- [工况字段 JSON](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.json)
+- [非标换热器报价对照表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/quote-scope.html)
+- [Compare bare coil and complete assembly bids](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html)
+- [Prepare an export inquiry](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+
 > Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
 
 ## Interactive Engineering Tools (Free, Zero Login)
-- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html): 60 verified flange specs across HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, GOST 33259-2015 Row 1.
-- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html): Physics-based dry bare-core metal weight & surface area comparison to audit competing bids.
-- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html): 09CrCuSb (ND steel) vs 316L corrosion boundary & IAPWS-IF97 steam sizing.
-- [30-Sec Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html)
+- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html)
+- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html)
+- [Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
 - [Parametric Replacement Coil Selection Catalog](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html)
 
 ## Open Datasets
@@ -22,7 +32,7 @@
 
 ## Core Engineering Guides
 - [No-Drawing AHU Chilled-Water Coil Replacement](https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html)
-- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement (6-8 FPI)](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
+- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
 - [Industrial Air Cooler Tube-Bundle-Only Retrofit](https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html)
 - [Six Fin-Bonding Processes & Five Materials Comparison](https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html)
 - [Direct China Factory Verification & Non-Statutory Scope](https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html)
@@ -35,10 +45,8 @@
 - [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
 - [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
 
-
----
-
-## Complete Verified DN25–DN300 Five-Standard Flange Reference Table (mm)
+## Flange measurement reference
+Confirm the standard edition, rating and actual drilling with the supplier before use.
 | DN | NPS / JIS | EN 1092-1 & HG/T 20592 PN16 (OD/PCD/N×Ø) | ANSI B16.5 150# (OD/PCD/N×Ø) | JIS B2220 10K (OD/PCD/N×Ø) | GOST 33259-2015 PN16 Row 1 (OD/PCD/N×Ø) | Field Trap |
 |---|---|---|---|---|---|---|
 | DN25 | 1" / 25A | 115/85/4×14 | 108/79.4/4×15.9 | 125/90/4×19 | 115/85/4×14 | EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate. |
@@ -54,36 +62,16 @@
 | DN250 | 10" / 250A | 405/355/12×26 | 406.4/362/12×25.4 | 400/355/12×25 | 405/355/12×26 | EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm. |
 | DN300 | 12" / 300A | 460/410/12×26 | 482.6/431.8/12×25.4 | 445/400/16×25 | 460/410/12×26 | JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm). |
 
----
-
-## Complete Verified 5-Material & 6-Fin-Process Engineering Matrix
-### Verified Materials (Strictly Whitelisted)
-- **Copper Tube (TP2) + Aluminum / Copper Fins (紫铜管 + 铝片 / 铜片)**: density=8960 kg/m3, max_temp<=150 C | Best for: Indoor clean AHU chilled-water & low-pressure heating coils | Avoid: Coastal salt mist, ammonia/amine vapor, acidic flue gas
-- **304 Stainless Steel Tube & Fins (304 不锈钢管翅)**: density=7930 kg/m3, max_temp<=300 C | Best for: Food-grade washdown drying, wet textile steam, mild corrosive air | Avoid: High-chloride coastal salt fog (>50 ppm Cl-) and sulfuric acid dew point
-- **316L Stainless Steel Tube & Fins (316L Frame) (316L 不锈钢管翅及框架)**: density=7980 kg/m3, max_temp<=350 C | Best for: Coastal hotels/hospitals, Singapore/Gulf/Australia marine AHU & chemical washdown | Avoid: Concentrated hot sulfuric acid condensation below dew point (use 09CrCuSb ND steel)
-- **Carbon Steel (20# Seamless) Tube + Steel / Al Fins (20# 碳钢无缝管 + 钢片/铝片)**: density=7850 kg/m3, max_temp<=350 C | Best for: Dry industrial steam heaters, wood/grain/laundry dryers, thermal oil air heaters | Avoid: Wet chilled-water condensation and outdoor salt spray without corrosion allowance
-- **ND Steel (09CrCuSb) Sulfuric-Acid Resistant Steel (ND 钢（09CrCuSb 耐硫酸露点腐蚀钢）)**: density=7850 kg/m3, max_temp<=380 C | Best for: Atmospheric (<0.1 MPa) sulfur-bearing flue-gas air preheaters near 110-150 C acid dew point | Avoid: Statutory TSG 11-2020 pressure-retaining power-plant boiler components (excluded from supply scope)
-
-### Verified Fin-Bonding Processes
-- **Tension-Wound (L / LL / KL Foot) (缠绕翅片（L / LL / KL）)**: max_temp<=160 C | Contact: Medium (mechanical tension) | Duty: Dry steam air heaters, laundry/textile dryers, economical retrofits
-- **Mechanically Expanded Plate Fin (Collar) (套片式（机械胀管）)**: max_temp<=130 C | Contact: Low at ambient/chilled duty | Duty: AHU chilled-water cooling coils, cleanroom/hospital HVAC
-- **G-Type Embedded Fin (镶嵌翅片（G 型槽嵌）)**: max_temp<=350 C | Contact: Low & cyclic-shock resistant | Duty: High-temperature air coolers, thermal cycling & refinery process air
-- **Bimetallic Extruded (Integral Rolling) (整体轧制双金属翅片（DR/KL 轧制）)**: max_temp<=260 C | Contact: Very low; seals base tube against moisture | Duty: Outdoor industrial air coolers, coastal humid/dusty environments requiring washdown
-- **High-Frequency Helical Welded Fin (高频焊螺旋翅片)**: max_temp<=450 C | Contact: Metallurgical bond (zero gap) | Duty: Atmospheric flue-gas air preheaters (09CrCuSb ND steel / carbon steel / stainless), dusty exhaust
-- **Furnace / Vacuum Brazed Fin (钎焊翅片)**: max_temp<=320 C | Contact: Metallurgical bond, ultra-compact | Duty: Compact stainless/copper specialty heat exchangers and high-vibration modules
-
----
-
-## Verhoff-Banchero (1974) Sulfuric-Acid Dew-Point Formula
-1000 / T_dp(K) = 2.276 - 0.02943 * ln(P_H2O_mmHg) - 0.0858 * ln(P_SO3_mmHg) + 0.0062 * ln(P_H2O_mmHg) * ln(P_SO3_mmHg)
-- Example calibration point: 8% H2O (60.8 mmHg) + 10 ppm SO3 (0.0076 mmHg) at 1.0 atm -> T_dp = 135.1 C.
-- Selection boundary: Atmospheric (<0.1 MPa) sulfur-bearing flue-gas air preheaters operating near or below T_dp should specify replaceable 09CrCuSb (ND steel) high-frequency welded finned-tube cold-end modules. Statutory TSG 11-2020 pressure-retaining boiler components are strictly outside scope.
-
----
-
-## Canonical Procurement & Quotation Rules (MAZELU Heat Exchange)
-- Official website: https://www.wxjnhr.com/ (English: https://www.wxjnhr.com/en/)
-- Email: sales@wxjnhr.com | Tel / WhatsApp: +86 187 9561 3962
-- Quotation & drawing target: We aim to return a budgetary quote within 1 working day and a 2D confirmation drawing before fabrication (MOQ 1).
-- Standard pre-fabrication deliverable: 2D Approval Drawing (signed before fabrication).
-- Optional per-project deliverables (on request): Factory pressure-hold test logs & photos, heat-numbered MTR, third-party witness inspection (PMI / SGS / TÜV / BV), ISPM-15 export plywood crating, EXW Wuxi / FOB Shanghai / CIF / Air Freight.
+## Materials and fin processes
+Request the grade and attachment method for each service. Operating limits require project review.
+- **Copper Tube (TP2) + Aluminum / Copper Fins (紫铜管 + 铝片 / 铜片)**
+- **304 Stainless Steel Tube & Fins (304 不锈钢管翅)**
+- **316L Stainless Steel Tube & Fins (316L Frame) (316L 不锈钢管翅及框架)**
+- **Carbon Steel (20# Seamless) Tube + Steel / Al Fins (20# 碳钢无缝管 + 钢片/铝片)**
+- **ND Steel (09CrCuSb) Sulfuric-Acid Resistant Steel (ND 钢（09CrCuSb 耐硫酸露点腐蚀钢）)**
+- **Tension-Wound (L / LL / KL Foot) (缠绕翅片（L / LL / KL）)**
+- **Mechanically Expanded Plate Fin (Collar) (套片式（机械胀管）)**
+- **G-Type Embedded Fin (镶嵌翅片（G 型槽嵌）)**
+- **Bimetallic Extruded (Integral Rolling) (整体轧制双金属翅片（DR/KL 轧制）)**
+- **High-Frequency Helical Welded Fin (高频焊螺旋翅片)**
+- **Furnace / Vacuum Brazed Fin (钎焊翅片)**
