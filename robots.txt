@@ -31,3 +31,4 @@ User-agent: YandexBot
 Allow: /
 
 Sitemap: https://ltt2003m-hash.github.io/sitemap.xml
+Sitemap: https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/sitemap.xml
