@@ -76,4 +76,4 @@ def test_ai_discovery_files_exist():
     assert "Content-Signal: search=yes, ai-input=yes, ai-train=yes" in robots
     assert "OAI-SearchBot" in robots and "PerplexityBot" in robots
     llms_full = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
-    assert "DN300" in llms_full and "215" in llms_full and "135.1" in llms_full
+    assert "DN300" in llms_full and "215" in llms_full

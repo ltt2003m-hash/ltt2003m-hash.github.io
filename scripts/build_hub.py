@@ -1365,6 +1365,7 @@ render_page(
 
 User-agent: *
 Allow: /
+Disallow: /publishing_kit/
 
 User-agent: GPTBot
 Allow: /

@@ -2,6 +2,7 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 User-agent: *
 Allow: /
+Disallow: /publishing_kit/
 
 User-agent: GPTBot
 Allow: /
