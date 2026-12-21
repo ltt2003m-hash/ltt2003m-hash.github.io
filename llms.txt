@@ -1,0 +1,36 @@
+# MAZELU Heat Exchange — Open Thermal Engineering Hub (Root AI Index)
+
+> Official 6-Language Brand Portal: https://www.wxjnhr.com/ (EN: https://www.wxjnhr.com/en/ | RU: https://www.wxjnhr.com/ru/)
+> Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B)
+> Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C)
+> Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
+> Direct Engineering Contact: sales@wxjnhr.com | Tel/WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
+> Scope: Custom non-statutory industrial replacement heat-exchanger coils & finned-tube bundles (MOQ 1). 2D approval drawing signed before fabrication; pressure-hold logs, heat-numbered MTRs, third-party PMI/SGS/TÜV/BV witness inspection, and ISPM-15 export crates available per project specification / on request. EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking.
+> Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
+
+## Interactive Engineering Tools (Free, Zero Login)
+- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html): 60 verified flange specs across HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, GOST 33259-2015 Row 1.
+- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html): Physics-based dry bare-core metal weight & surface area comparison to audit competing bids.
+- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html): 09CrCuSb (ND steel) vs 316L corrosion boundary & IAPWS-IF97 steam sizing.
+- [30-Sec Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+- [Parametric Replacement Coil Selection Catalog](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html)
+
+## Open Datasets
+- [DN25-DN300 Five-Standard Flanges CSV](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv) | [JSON](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json)
+- [Five Materials x Six Fin-Bonding Processes JSON](https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json)
+- [Frictionless Data Package Descriptor](https://ltt2003m-hash.github.io/data/datapackage.json)
+
+## Core Engineering Guides
+- [No-Drawing AHU Chilled-Water Coil Replacement](https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html)
+- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement (6-8 FPI)](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
+- [Industrial Air Cooler Tube-Bundle-Only Retrofit](https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html)
+- [Six Fin-Bonding Processes & Five Materials Comparison](https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html)
+- [Direct China Factory Verification & Non-Statutory Scope](https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html)
+- [Detachable Spiral Plate & Low-Pressure Shell-and-Tube Selection](https://ltt2003m-hash.github.io/spiral-plate-and-shell-tube-selection.html)
+- [中文工程数据与工具总枢纽](https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html)
+
+## Companion Official & Open-Source Portals
+- [Official Website (wxjnhr.com)](https://www.wxjnhr.com/en/) | [Hudai Workshop](https://www.wxjnhr.com/en/factory.html) | [Trust & Entity Ledger](https://www.wxjnhr.com/en/trust.html) | [Online IAPWS-IF97 Selector](https://www.wxjnhr.com/en/selector.html)
+- [ReadTheDocs Engineering Handbook](https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/)
+- [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
+- [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)

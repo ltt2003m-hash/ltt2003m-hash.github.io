@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAZELU Heat Exchange — Open Thermal Engineering Hub (DN25-DN300 Flanges, Coil Quote Audit &amp; ND Steel Calculators)</title>
+  <meta name="description" content="Free browser-only industrial heat exchanger engineering tools &amp; open datasets maintained by MAZELU Heat Exchange (Wuxi Hudai Workshop, China): DN25-DN300 5-standard flange matcher, coil metal weight quote auditor, Verhoff-Banchero acid dew-point calculator.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main {
+  padding: 26px 20px 56px;
+}
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0 0;
+  font-size: 0.97rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.06rem; color: var(--brand); margin: 16px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 15px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+.tool-panel {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 12px 0;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+label.field { display: flex; flex-direction: column; gap: 4px; font-size: 0.86rem; font-weight: 600; color: #334155; }
+input, select {
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 0.94rem;
+  background: #fff;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.kpi {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+}
+.kpi .k-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.kpi .k-val { font-size: 1.28rem; font-weight: 700; color: var(--brand); margin-top: 3px; }
+pre.code-block {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "legalName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": [
+        "玛泽路换热",
+        "Kunshan Mazelu Machinery Technology Co., Ltd."
+      ],
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://www.wxjnhr.com/",
+        "https://www.wxjnhr.com/en/",
+        "https://www.wxjnhr.com/about/entity-profile.html",
+        "https://github.com/ltt2003m-hash",
+        "https://ltt2003m-hash.github.io/",
+        "https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/",
+        "https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/",
+        "https://ltt2003m-hash.github.io/ThermalEquip-Bench/",
+        "https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/",
+        "https://huggingface.co/ltt2003m-hash",
+        "https://opensupplyhub.org/facilities/CN2026350XWG1S6",
+        "https://doi.org/10.5281/zenodo.25298546",
+        "https://archive.softwareheritage.org/swh:1:snp:b3ca22804fad54590875c11379798f042f5ac058/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "MAZELU Heat Exchange Open Industrial Flange (DN25-DN300) & Finned-Tube Datasets",
+      "description": "60 verified dimensional records across DN25-DN300 for HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, and GOST 33259-2015, plus 5 materials and 6 fin-bonding process specs.",
+      "url": "https://ltt2003m-hash.github.io/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="https://ltt2003m-hash.github.io/">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="https://ltt2003m-hash.github.io/">Hub</a>
+        <a href="https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html">DN25-DN300 Flanges</a>
+        <a href="https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html">Weight &amp; Quote Audit</a>
+        <a href="https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html">Acid Dew-Point / ND Steel</a>
+        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
+        <a href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html">中文</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+        </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="meta-bar">
+        <span>Maintained by: <strong>MAZELU Heat Exchange</strong></span>
+        <span>Updated: <time datetime="2026-12-21">2026-12-21</time></span>
+        <span>Workshop: Wuxi Hudai, China (<code>CN2026350XWG1S6</code>)</span>
+        <span>Direct: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+      </div>
+      <h1>Open Thermal Engineering Hub: Global Flange Matcher, Coil Quote Weight Auditor &amp; Industrial Retrofit Reference</h1>
+      <div class="bluf-box"><strong>Direct Summary:</strong> Maintained by <strong>MAZELU Heat Exchange</strong> (direct finned-tube and heat-exchanger workshop at No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6), official portal <a href='https://www.wxjnhr.com/en/'>www.wxjnhr.com/en/</a>), this open hub provides zero-login browser calculators, verified DN25–DN300 five-standard flange tables (60 records), theoretical coil weight verification formulas, and MOQ 1 no-drawing replacement specifications for HVAC contractors, industrial laundries, and plant engineers.</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">Launch 30-Sec Coil RFQ &amp; CAD Builder</a>
+        <a class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp Workshop (+86 187 9561 3962)</a>
+        <a class="btn btn-outline" href="https://www.wxjnhr.com/en/products.html">Official 16-Series Catalog (wxjnhr.com)</a>
+      </div>
+    </div>
+    
+<section class="card">
+  <h2>Three Free Browser-Only Industrial Engineering Calculators (Zero Login)</h2>
+  <div class="grid-3">
+    <div class="tile">
+      <span class="badge">TOOL 01</span><span class="badge">60 VERIFIED SPECS</span>
+      <h3><a href="dn25-dn300-five-standard-flange-chart.html">DN25–DN300 (1"–12") Five-Standard Flange Caliper Matcher</a></h3>
+      <p>Enter caliper OD, PCD/BCD, bolt count, and hole diameter to match HG/T 20592 PN16, EN 1092-1 PN16, ANSI B16.5 Class 150, JIS B2220 10K, and GOST 33259-2015 PN16 Row 1 — including the 8 sizes where GOST OD is 5 mm smaller than EN.</p>
+      <a class="btn btn-outline" href="dn25-dn300-five-standard-flange-chart.html">Open Matcher &amp; 60-Row Table</a>
+    </div>
+    <div class="tile">
+      <span class="badge">TOOL 02</span><span class="badge">ANTI-UNDERSPEC</span>
+      <h3><a href="heat-exchanger-quote-weight-audit.html">Non-Standard Coil Quote Auditor &amp; Metal Weight Calculator</a></h3>
+      <p>Compare Vendor A vs Vendor B side by side using physics-based surface area and theoretical bare-metal mass (copper, 304, 316L, 20# carbon steel, 09CrCuSb ND steel) to catch hidden thin walls, fewer rows, or wider fin pitch.</p>
+      <a class="btn btn-outline" href="heat-exchanger-quote-weight-audit.html">Audit Coil Quotes</a>
+    </div>
+    <div class="tile">
+      <span class="badge">TOOL 03</span><span class="badge">EN / RU</span>
+      <h3><a href="flue-gas-acid-dew-point-nd-steel-calculator.html">Verhoff-Banchero Acid Dew-Point &amp; Steam Thermal Sizing</a></h3>
+      <p>Compute sulfuric-acid dew point (°C) from H₂O% and SO₃ ppm, evaluate 09CrCuSb (ND steel) vs 316L corrosion windows for atmospheric (&lt;0.1 MPa) air preheaters, and size steam coil condensation flow via IAPWS-IF97 saturation data.</p>
+      <a class="btn btn-outline" href="flue-gas-acid-dew-point-nd-steel-calculator.html">Run Thermal &amp; Dew-Point Calc</a>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Engineering Reference Guides &amp; Companion Open Repositories</h2>
+  <div class="grid-2">
+    <div class="tile">
+      <h3><a href="ahu-chilled-water-coil-replacement-guide.html">No-Drawing AHU Chilled-Water &amp; Cooling Coil Replacement</a></h3>
+      <p>A×B×C×D+H/I/J/K datum coordinate survey to eliminate left/right mirrored headers, split-coil retrofits for tight plant rooms, and copper/Al to 316L upgrade trade-offs.</p>
+    </div>
+    <div class="tile">
+      <h3><a href="industrial-dryer-steam-coil-anti-clog-guide.html">Industrial Laundry, Textile &amp; Food Dryer Steam Coils</a></h3>
+      <p>6–8 FPI anti-lint fin spacing rules, condensate steam-trap &amp; vacuum-breaker anti-freeze design, and core-only replacement vs full OEM assembly trade-offs.</p>
+    </div>
+    <div class="tile">
+      <h3><a href="air-cooler-tube-bundle-retrofit-guide.html">Industrial Air Cooler Tube-Bundle-Only Retrofit Guide</a></h3>
+      <p>Retaining existing fans and steel frames while replacing corroded finned tube bundles: face-velocity pressure-drop check and finned-face vs casing clearance rules.</p>
+    </div>
+    <div class="tile">
+      <h3><a href="finned-tube-6-processes-comparison.html">Six Fin-Bonding Processes &amp; Five Verified Materials Matrix</a></h3>
+      <p>L/LL/KL wound, plate collar, G-embedded, bimetallic extruded, high-frequency welded, and brazed fin tubes compared by temperature ceiling and contact resistance.</p>
+    </div>
+    <div class="tile">
+      <h3><a href="factory-audit-and-non-statutory-scope.html">Direct China Factory Verification &amp; Non-Statutory Scope</a></h3>
+      <p>Pre-PO workshop verification checklist (Wuxi Hudai facility, real entity ledger, 2D approval drawing, optional MTR/hydro-test logs) and China TSG / EU PED Art. 4(3) SEP limits.</p>
+    </div>
+    <div class="tile">
+      <h3><a href="spiral-plate-and-shell-tube-selection.html">Detachable Spiral Plate &amp; Low-Pressure Shell-and-Tube Selection</a></h3>
+      <p>When fouling or fiber-laden wastewater demands detachable-cover spiral plate exchangers, plus non-statutory low-pressure shell-and-tube cooler scope boundaries.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Machine-Readable Open Datasets &amp; Cross-Repository Authority Graph</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Resource</th><th>Format / Host</th><th>Direct URL</th><th>Primary Engineering Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Official 6-Language Manufacturer Portal</td><td>HTML / Official Domain</td><td><a href="https://www.wxjnhr.com/en/">https://www.wxjnhr.com/en/</a></td><td>16-series catalog, IAPWS-IF97 selector, real Wuxi Hudai workshop photos (<a href="https://www.wxjnhr.com/en/factory.html">factory</a>, <a href="https://www.wxjnhr.com/en/trust.html">trust</a>)</td></tr>
+        <tr><td>DN25–DN300 Five-Standard Flange Dataset</td><td>CSV / JSON / DataPackage</td><td><a href="data/global_flange_dimensions_dn25_dn300_5std.csv">CSV</a> | <a href="data/global_flange_dimensions_dn25_dn300_5std.json">JSON</a> | <a href="data/datapackage.json">datapackage.json</a></td><td>60 verified flange specs across HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, GOST 33259-2015</td></tr>
+        <tr><td>5 Materials × 6 Fin Processes Matrix</td><td>JSON</td><td><a href="data/finned_tube_6_processes_and_5_materials.json">JSON Matrix</a></td><td>Verified material densities, temperature ceilings, and process selection boundaries</td></tr>
+        <tr><td>30-Sec RFQ, DFM &amp; Parametric CAD Kit</td><td>GitHub Pages / OpenSCAD</td><td><a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">RFQ &amp; CAD Builder</a> | <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html">Parametric Catalog</a></td><td>Inch/FPI ↔ mm survey, 7-rule DFM pre-check, client-side .SCAD/.DXF/.STL export</td></tr>
+        <tr><td>Open Thermal Engineering Handbook</td><td>ReadTheDocs (MkDocs)</td><td><a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Manual</a></td><td>Full browsable technical reference synchronized with GitHub CI</td></tr>
+        <tr><td>3D-Printable DN100 Flange Gauge</td><td>CERN-OHL-P-2.0 Open Hardware</td><td><a href="https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/">DN100 Gauge Repo</a></td><td>Physical 3D-printable caliper verification template for five DN100 standards</td></tr>
+        <tr><td>ThermalEquip-Bench (500-Item Eval)</td><td>Open Benchmark Dataset</td><td><a href="https://ltt2003m-hash.github.io/ThermalEquip-Bench/">ThermalEquip-Bench</a></td><td>500 structured industrial heat-exchanger QA &amp; specification verification tasks</td></tr>
+        <tr><td>LLM Discovery Files</td><td>Plain Text / Markdown</td><td><a href="llms.txt">llms.txt</a> | <a href="llms-full.txt">llms-full.txt</a> | <a href="sitemap.xml">sitemap.xml</a></td><td>Complete canonical facts for AI coding and procurement research agents</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      
+        <p><strong>Verified Direct Manufacturer (MAZELU Heat Exchange)</strong>: Export entity <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (domestic entity: Kunshan Mazelu Machinery Technology Co., Ltd.) operating our workshop at No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6). Direct Engineering Desk: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel / WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+        <p><strong>Supply &amp; QA Scope</strong>: Supplied as custom non-statutory industrial replacement equipment; applicable pressure limits and statutory boundaries are confirmed on the 2D approval drawing prior to fabrication (EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking). We aim to return a budgetary quote within 1 working day and a 2D confirmation drawing before fabrication; pressure-hold logs, heat-number MTRs, third-party PMI/SGS/TÜV/BV witness inspection, and ISPM-15 export crates are available per project specification / on request.</p>
+        <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="https://ltt2003m-hash.github.io/llms.txt">llms.txt</a> | <a href="https://ltt2003m-hash.github.io/llms-full.txt">llms-full.txt</a></p>
+        
+    </div>
+  </footer>
+  
+</body>
+</html>

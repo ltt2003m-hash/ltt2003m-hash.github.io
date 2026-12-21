@@ -1,0 +1,89 @@
+# MAZELU Heat Exchange — Open Thermal Engineering Hub (Root AI Index)
+
+> Official 6-Language Brand Portal: https://www.wxjnhr.com/ (EN: https://www.wxjnhr.com/en/ | RU: https://www.wxjnhr.com/ru/)
+> Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B)
+> Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C)
+> Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
+> Direct Engineering Contact: sales@wxjnhr.com | Tel/WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
+> Scope: Custom non-statutory industrial replacement heat-exchanger coils & finned-tube bundles (MOQ 1). 2D approval drawing signed before fabrication; pressure-hold logs, heat-numbered MTRs, third-party PMI/SGS/TÜV/BV witness inspection, and ISPM-15 export crates available per project specification / on request. EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking.
+> Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
+
+## Interactive Engineering Tools (Free, Zero Login)
+- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html): 60 verified flange specs across HG/T 20592, EN 1092-1, ANSI B16.5, JIS B2220, GOST 33259-2015 Row 1.
+- [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html): Physics-based dry bare-core metal weight & surface area comparison to audit competing bids.
+- [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html): 09CrCuSb (ND steel) vs 316L corrosion boundary & IAPWS-IF97 steam sizing.
+- [30-Sec Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+- [Parametric Replacement Coil Selection Catalog](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html)
+
+## Open Datasets
+- [DN25-DN300 Five-Standard Flanges CSV](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv) | [JSON](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json)
+- [Five Materials x Six Fin-Bonding Processes JSON](https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json)
+- [Frictionless Data Package Descriptor](https://ltt2003m-hash.github.io/data/datapackage.json)
+
+## Core Engineering Guides
+- [No-Drawing AHU Chilled-Water Coil Replacement](https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html)
+- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement (6-8 FPI)](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
+- [Industrial Air Cooler Tube-Bundle-Only Retrofit](https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html)
+- [Six Fin-Bonding Processes & Five Materials Comparison](https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html)
+- [Direct China Factory Verification & Non-Statutory Scope](https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html)
+- [Detachable Spiral Plate & Low-Pressure Shell-and-Tube Selection](https://ltt2003m-hash.github.io/spiral-plate-and-shell-tube-selection.html)
+- [中文工程数据与工具总枢纽](https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html)
+
+## Companion Official & Open-Source Portals
+- [Official Website (wxjnhr.com)](https://www.wxjnhr.com/en/) | [Hudai Workshop](https://www.wxjnhr.com/en/factory.html) | [Trust & Entity Ledger](https://www.wxjnhr.com/en/trust.html) | [Online IAPWS-IF97 Selector](https://www.wxjnhr.com/en/selector.html)
+- [ReadTheDocs Engineering Handbook](https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/)
+- [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
+- [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
+
+
+---
+
+## Complete Verified DN25–DN300 Five-Standard Flange Reference Table (mm)
+| DN | NPS / JIS | EN 1092-1 & HG/T 20592 PN16 (OD/PCD/N×Ø) | ANSI B16.5 150# (OD/PCD/N×Ø) | JIS B2220 10K (OD/PCD/N×Ø) | GOST 33259-2015 PN16 Row 1 (OD/PCD/N×Ø) | Field Trap |
+|---|---|---|---|---|---|---|
+| DN25 | 1" / 25A | 115/85/4×14 | 108/79.4/4×15.9 | 125/90/4×19 | 115/85/4×14 | EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate. |
+| DN32 | 1-1/4" / 32A | 140/100/4×18 | 117.5/88.9/4×15.9 | 135/100/4×19 | 135/100/4×18 | GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes. |
+| DN40 | 1-1/2" / 40A | 150/110/4×18 | 127/98.4/4×15.9 | 140/105/4×19 | 145/110/4×18 | GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD. |
+| DN50 | 2" / 50A | 165/125/4×18 | 152.4/120.7/4×19.1 | 155/120/4×19 | 160/125/4×18 | GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper. |
+| DN65 | 2-1/2" / 65A | 185/145/4×18 | 177.8/139.7/4×19.1 | 175/140/4×19 | 180/145/4×18 | EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes! |
+| DN80 | 3" / 80A | 200/160/8×18 | 190.5/152.4/4×19.1 | 185/150/8×19 | 195/160/8×18 | ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants). |
+| DN100 | 4" / 100A | 220/180/8×18 | 228.6/190.5/8×19.1 | 210/175/8×19 | 215/180/8×18 | Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm. |
+| DN125 | 5" / 125A | 250/210/8×18 | 254/215.9/8×22.4 | 250/210/8×23 | 245/210/8×18 | JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm. |
+| DN150 | 6" / 150A | 285/240/8×22 | 279.4/241.3/8×22.4 | 280/240/8×23 | 280/240/8×22 | Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm. |
+| DN200 | 8" / 200A | 340/295/12×22 | 342.9/298.5/8×22.4 | 330/290/12×23 | 335/295/12×22 | ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm. |
+| DN250 | 10" / 250A | 405/355/12×26 | 406.4/362/12×25.4 | 400/355/12×25 | 405/355/12×26 | EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm. |
+| DN300 | 12" / 300A | 460/410/12×26 | 482.6/431.8/12×25.4 | 445/400/16×25 | 460/410/12×26 | JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm). |
+
+---
+
+## Complete Verified 5-Material & 6-Fin-Process Engineering Matrix
+### Verified Materials (Strictly Whitelisted)
+- **Copper Tube (TP2) + Aluminum / Copper Fins (紫铜管 + 铝片 / 铜片)**: density=8960 kg/m3, max_temp<=150 C | Best for: Indoor clean AHU chilled-water & low-pressure heating coils | Avoid: Coastal salt mist, ammonia/amine vapor, acidic flue gas
+- **304 Stainless Steel Tube & Fins (304 不锈钢管翅)**: density=7930 kg/m3, max_temp<=300 C | Best for: Food-grade washdown drying, wet textile steam, mild corrosive air | Avoid: High-chloride coastal salt fog (>50 ppm Cl-) and sulfuric acid dew point
+- **316L Stainless Steel Tube & Fins (316L Frame) (316L 不锈钢管翅及框架)**: density=7980 kg/m3, max_temp<=350 C | Best for: Coastal hotels/hospitals, Singapore/Gulf/Australia marine AHU & chemical washdown | Avoid: Concentrated hot sulfuric acid condensation below dew point (use 09CrCuSb ND steel)
+- **Carbon Steel (20# Seamless) Tube + Steel / Al Fins (20# 碳钢无缝管 + 钢片/铝片)**: density=7850 kg/m3, max_temp<=350 C | Best for: Dry industrial steam heaters, wood/grain/laundry dryers, thermal oil air heaters | Avoid: Wet chilled-water condensation and outdoor salt spray without corrosion allowance
+- **ND Steel (09CrCuSb) Sulfuric-Acid Resistant Steel (ND 钢（09CrCuSb 耐硫酸露点腐蚀钢）)**: density=7850 kg/m3, max_temp<=380 C | Best for: Atmospheric (<0.1 MPa) sulfur-bearing flue-gas air preheaters near 110-150 C acid dew point | Avoid: Statutory TSG 11-2020 pressure-retaining power-plant boiler components (excluded from supply scope)
+
+### Verified Fin-Bonding Processes
+- **Tension-Wound (L / LL / KL Foot) (缠绕翅片（L / LL / KL）)**: max_temp<=160 C | Contact: Medium (mechanical tension) | Duty: Dry steam air heaters, laundry/textile dryers, economical retrofits
+- **Mechanically Expanded Plate Fin (Collar) (套片式（机械胀管）)**: max_temp<=130 C | Contact: Low at ambient/chilled duty | Duty: AHU chilled-water cooling coils, cleanroom/hospital HVAC
+- **G-Type Embedded Fin (镶嵌翅片（G 型槽嵌）)**: max_temp<=350 C | Contact: Low & cyclic-shock resistant | Duty: High-temperature air coolers, thermal cycling & refinery process air
+- **Bimetallic Extruded (Integral Rolling) (整体轧制双金属翅片（DR/KL 轧制）)**: max_temp<=260 C | Contact: Very low; seals base tube against moisture | Duty: Outdoor industrial air coolers, coastal humid/dusty environments requiring washdown
+- **High-Frequency Helical Welded Fin (高频焊螺旋翅片)**: max_temp<=450 C | Contact: Metallurgical bond (zero gap) | Duty: Atmospheric flue-gas air preheaters (09CrCuSb ND steel / carbon steel / stainless), dusty exhaust
+- **Furnace / Vacuum Brazed Fin (钎焊翅片)**: max_temp<=320 C | Contact: Metallurgical bond, ultra-compact | Duty: Compact stainless/copper specialty heat exchangers and high-vibration modules
+
+---
+
+## Verhoff-Banchero (1974) Sulfuric-Acid Dew-Point Formula
+1000 / T_dp(K) = 2.276 - 0.02943 * ln(P_H2O_mmHg) - 0.0858 * ln(P_SO3_mmHg) + 0.0062 * ln(P_H2O_mmHg) * ln(P_SO3_mmHg)
+- Example calibration point: 8% H2O (60.8 mmHg) + 10 ppm SO3 (0.0076 mmHg) at 1.0 atm -> T_dp = 135.1 C.
+- Selection boundary: Atmospheric (<0.1 MPa) sulfur-bearing flue-gas air preheaters operating near or below T_dp should specify replaceable 09CrCuSb (ND steel) high-frequency welded finned-tube cold-end modules. Statutory TSG 11-2020 pressure-retaining boiler components are strictly outside scope.
+
+---
+
+## Canonical Procurement & Quotation Rules (MAZELU Heat Exchange)
+- Official website: https://www.wxjnhr.com/ (English: https://www.wxjnhr.com/en/)
+- Email: sales@wxjnhr.com | Tel / WhatsApp: +86 187 9561 3962
+- Quotation & drawing target: We aim to return a budgetary quote within 1 working day and a 2D confirmation drawing before fabrication (MOQ 1).
+- Standard pre-fabrication deliverable: 2D Approval Drawing (signed before fabrication).
+- Optional per-project deliverables (on request): Factory pressure-hold test logs & photos, heat-numbered MTR, third-party witness inspection (PMI / SGS / TÜV / BV), ISPM-15 export plywood crating, EXW Wuxi / FOB Shanghai / CIF / Air Freight.

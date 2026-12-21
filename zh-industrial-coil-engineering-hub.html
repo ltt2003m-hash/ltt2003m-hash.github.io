@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>玛泽路换热开源工业换热器工程数据与免费工具中心（DN25-DN300法兰/报价验伪/ND钢酸露点）</title>
+  <meta name="description" content="昆山玛泽路机械科技有限公司与无锡玛泽路换热科技有限公司（无锡胡埭制造基地）维护的开源工业换热器工程中心：全口径五国法兰反查、非标盘管理论净重验伪、含硫烟气酸露点计算及无图测绘工具下载。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main {
+  padding: 26px 20px 56px;
+}
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0 0;
+  font-size: 0.97rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.06rem; color: var(--brand); margin: 16px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 15px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+.tool-panel {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 12px 0;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+label.field { display: flex; flex-direction: column; gap: 4px; font-size: 0.86rem; font-weight: 600; color: #334155; }
+input, select {
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 0.94rem;
+  background: #fff;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.kpi {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+}
+.kpi .k-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.kpi .k-val { font-size: 1.28rem; font-weight: 700; color: var(--brand); margin-top: 3px; }
+pre.code-block {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "legalName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": [
+        "玛泽路换热",
+        "Kunshan Mazelu Machinery Technology Co., Ltd."
+      ],
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://www.wxjnhr.com/",
+        "https://www.wxjnhr.com/en/",
+        "https://www.wxjnhr.com/about/entity-profile.html",
+        "https://github.com/ltt2003m-hash",
+        "https://ltt2003m-hash.github.io/",
+        "https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/",
+        "https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/",
+        "https://ltt2003m-hash.github.io/ThermalEquip-Bench/",
+        "https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/",
+        "https://huggingface.co/ltt2003m-hash",
+        "https://opensupplyhub.org/facilities/CN2026350XWG1S6",
+        "https://doi.org/10.5281/zenodo.25298546",
+        "https://archive.softwareheritage.org/swh:1:snp:b3ca22804fad54590875c11379798f042f5ac058/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "zh-CN",
+      "headline": "玛泽路换热开源工业换热器工程数据与免费工具中心",
+      "dateModified": "2026-12-21",
+      "datePublished": "2026-12-21",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="https://ltt2003m-hash.github.io/">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="https://ltt2003m-hash.github.io/">English Hub</a>
+        <a href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html">中文总览</a>
+        <a href="https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html">DN25-DN300法兰</a>
+        <a href="https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html">报价净重验伪</a>
+        <a href="https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html">酸露点/ND钢</a>
+        <a href="https://www.wxjnhr.com/">官网 wxjnhr.com</a>
+        </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="meta-bar">
+        <span>Maintained by: <strong>MAZELU Heat Exchange</strong></span>
+        <span>Updated: <time datetime="2026-12-21">2026-12-21</time></span>
+        <span>Workshop: Wuxi Hudai, China (<code>CN2026350XWG1S6</code>)</span>
+        <span>Direct: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+      </div>
+      <h1>玛泽路换热 · 开源工业换热器工程数据与免费工具中心</h1>
+      <div class="bluf-box"><strong>核心直答：</strong>本工程数据中心由<strong>玛泽路换热</strong>（国内签约主体：昆山玛泽路机械科技有限公司；海外出口主体：无锡玛泽路换热科技有限公司；共享制造基地：江苏省无锡市滨湖区胡埭镇丁香东路18号（Open Supply Hub 编码：CN2026350XWG1S6）；官网 <a href='https://www.wxjnhr.com/'>www.wxjnhr.com</a>）公开维护，向国内及海外设备工程师免费提供 DN25–DN300 五国法兰 60 组精校反查、非标盘管理论金属净重验伪核算、含硫烟气酸露点计算与 A×B×C×D+H/I/J/K 无图测绘下载。</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">Launch 30-Sec Coil RFQ &amp; CAD Builder</a>
+        <a class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp Workshop (+86 187 9561 3962)</a>
+        <a class="btn btn-outline" href="https://www.wxjnhr.com/en/products.html">Official 16-Series Catalog (wxjnhr.com)</a>
+      </div>
+    </div>
+    
+<section class="card">
+  <h2>三款零登录纯浏览器工业换热器免费工具</h2>
+  <div class="grid-3">
+    <div class="tile">
+      <span class="badge">工具 01</span>
+      <h3><a href="dn25-dn300-five-standard-flange-chart.html">DN25–DN300 五国法兰卡尺反查器</a></h3>
+      <p>覆盖 12 个全口径 × 5 大标准（HG/T 20592 PN16、EN 1092-1 PN16、ANSI B16.5 150#、JIS 10K、GOST 33259-2015 PN16 Ряд 1）共 60 组精校尺寸，现场量 OD/PCD/孔数秒判标准防装错。</p>
+    </div>
+    <div class="tile">
+      <span class="badge">工具 02</span>
+      <h3><a href="heat-exchanger-quote-weight-audit.html">非标盘管三家报价减配验伪与净重核算器</a></h3>
+      <p>输入迎风面尺寸、排数、管壁厚、材质与翅片片距，纯物理公式算出理论换热面积与裸芯金属净重（kg），并排比对两家方案一眼揪出薄壁/少排/大片距缩水。</p>
+    </div>
+    <div class="tile">
+      <span class="badge">工具 03</span>
+      <h3><a href="flue-gas-acid-dew-point-nd-steel-calculator.html">含硫烟气酸露点（Verhoff-Banchero）与蒸汽热工速算器</a></h3>
+      <p>输入烟气水蒸气与 SO₃ 浓度自动核算硫酸露点温度，明确常压（&lt;0.1 MPa）烟气空气预热器选用 09CrCuSb（ND 钢）与 316L 的耐蚀边界。</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>核心产品与官网中文权威着陆页导航（wxjnhr.com）</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>典型采购与替换场景</th><th>关键技术要点</th><th>官网权威入口（玛泽路换热）</th></tr></thead>
+      <tbody>
+        <tr><td><strong>空调箱表冷器无图测绘替换</strong></td><td>面对迎风面建立 A×B×C×D+H/I/J/K 坐标原点防左右镜像，支持 1 台起按旧件复刻或升级 316L/全铜</td><td><a href="https://www.wxjnhr.com/equipment/sac.html">表冷器产品页</a> ｜ <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-zh.pdf">A4 中文测绘单 PDF</a></td></tr>
+        <tr><td><strong>工业烘干机 / 定型机蒸汽盘管</strong></td><td>6–8 FPI（3.2–4.2 mm）防棉絮堵灰片距，配合疏水阀倍增选型与真空破坏阀防冻裂/水锤</td><td><a href="https://www.wxjnhr.com/equipment/srh.html">蒸汽加热器产品页</a> ｜ <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dryer-steam-coil-survey-zh.html">烘干机测绘指南</a></td></tr>
+        <tr><td><strong>工业空冷器保留原风机只换管束</strong></td><td>区分迎风面积、外框尺寸与安装净空，按原风机静压曲线校核空气侧压降</td><td><a href="https://www.wxjnhr.com/equipment/acc.html">工业空冷器页面</a> ｜ <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-hx-selection-and-replacement-workbook-zh.xlsx">中文自动校核表 .xlsx</a></td></tr>
+        <tr><td><strong>常压含硫烟气余热（ND 钢 09CrCuSb）</strong></td><td>明确常压空气预热器（&lt;0.1 MPa）非特设监管边界（不承接 TSG 11 锅炉受压元件），110–150°C 露点段配高频焊 ND 钢冷端模块</td><td><a href="https://www.wxjnhr.com/equipment/fgc.html">烟气余热回收系列</a> ｜ <a href="https://www.wxjnhr.com/selector.html">在线热工选型器</a></td></tr>
+        <tr><td><strong>源头制造厂核验与可拆螺旋板/管壳</strong></td><td>核验无锡胡埭自有制造车间、2D 确认图签字前置，以及按项目可选的出厂试压记录与炉批号 MTR</td><td><a href="https://www.wxjnhr.com/factory.html">胡埭车间实拍</a> ｜ <a href="https://www.wxjnhr.com/trust.html">主体与公开凭证</a> ｜ <a href="https://www.wxjnhr.com/equipment/sphe.html">螺旋板换热器</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      
+        <p><strong>实体与制造基地核验</strong>：国内项目签约主体为<strong>昆山玛泽路机械科技有限公司</strong>，海外出口签约主体为<strong>无锡玛泽路换热科技有限公司</strong>（MAZELU Heat Exchange）；共享自有制造车间位于江苏省无锡市滨湖区胡埭镇丁香东路18号（Open Supply Hub 编码：CN2026350XWG1S6）。两家独立法人共用统一工程联络：<a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> ｜ 电话/WhatsApp：<a href="https://wa.me/8618795613962">+86 187 9561 3962</a>。</p>
+        <p><strong>合规边界说明</strong>：全站开源工具与技术文档对应工业非标常压/非特设替换换热芯体，投产前默认提供 2D 确认图纸签字；出厂试压记录、炉批号材质证明（MTR）、第三方见证（PMI/SGS/TÜV/BV）及出口木箱按项目规格可选提供。官方文档与主站：<a href="https://www.wxjnhr.com/">首页</a> ｜ <a href="https://www.wxjnhr.com/factory.html">无锡胡埭车间实拍</a> ｜ <a href="https://www.wxjnhr.com/trust.html">主体与公开凭证</a> ｜ <a href="https://www.wxjnhr.com/selector.html">在线热工选型</a> ｜ <a href="https://ltt2003m-hash.github.io/llms.txt">llms.txt</a> ｜ <a href="https://ltt2003m-hash.github.io/llms-full.txt">llms-full.txt</a></p>
+        
+    </div>
+  </footer>
+  
+</body>
+</html>
