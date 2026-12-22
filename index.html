@@ -425,11 +425,11 @@ footer.site-footer a:hover { text-decoration: underline; }
 
 <section class="card" id="quick-rfq">
   <h2>30-Sec RFQ Spec Builder (MOQ 1)</h2>
-  <div class="tool-panel"><form id="qRfqForm" toolname="mazelu_build_nodrawing_coil_rfq" tooldescription="Generate a structured MOQ-1 no-drawing custom replacement heat exchanger coil RFQ brief for MAZELU Heat Exchange (sales@wxjnhr.com)."><div class="form-grid">
-    <select id="qrfq_s" aria-label="Series" toolparamdescription="Heat exchanger series"><option>SAC</option><option>SRH</option><option>ACC</option><option>FGC</option><option>SPHE</option></select>
-    <select id="qrfq_m" aria-label="Material" toolparamdescription="Tube/fin alloy"><option>TP2 Cu</option><option>304</option><option>316L</option><option>20#</option><option>09CrCuSb</option></select>
-    <select id="qrfq_p" aria-label="Fin Process" toolparamdescription="Fin bonding process"><option>Wound</option><option>Plate</option><option>G-Fin</option><option>Extruded</option><option>HF-Weld</option><option>Brazed</option></select>
-    <input id="qrfq_d" type="text" placeholder="A x B x C x D mm | DN | LH/RH | Qty 1" toolparamdescription="Casing dimensions A x B x C x D mm and flange/handing">
+  <div class="tool-panel"><form id="qRfqForm" novalidate onsubmit="return false;" toolname="mazelu_submit_coil_rfq_form" tooldescription="Fill MAZELU Heat Exchange no-drawing replacement coil A x B x C x D and alloy/fin RFQ builder without auto-sending email"><div class="form-grid">
+    <select id="qrfq_s" name="service_type" aria-label="Series" toolparamdescription="Heat exchanger equipment series (SAC, SRH, ACC, FGC, SPHE)"><option>SAC</option><option>SRH</option><option>ACC</option><option>FGC</option><option>SPHE</option></select>
+    <select id="qrfq_m" name="alloy" aria-label="Material" toolparamdescription="Whitelisted tube/fin alloy (TP2 Cu, 304, 316L, 20#, 09CrCuSb)"><option>TP2 Cu</option><option>304</option><option>316L</option><option>20#</option><option>09CrCuSb</option></select>
+    <select id="qrfq_p" name="fin_process" aria-label="Fin Process" toolparamdescription="Verified fin bonding process"><option>Wound</option><option>Plate</option><option>G-Fin</option><option>Extruded</option><option>HF-Weld</option><option>Brazed</option></select>
+    <input id="qrfq_d" name="duty_notes" type="text" placeholder="A x B x C x D mm | DN | LH/RH | Qty 1" toolparamdescription="Casing dimensions A x B x C x D mm, flange standard, handing, and quantity">
   </div>
   <div class="cta-row" style="margin-top:6px">
     <button class="btn btn-primary" type="button" onclick="buildQuickRfq()">Build RFQ</button>

@@ -26,7 +26,8 @@
       "stl_path": "stl/MZL_AHU_2R_06FPI_CU.stl",
       "dxf_bytes": 2865,
       "stl_triangles": 1200,
-      "stl_bytes": 60084
+      "stl_bytes": 60084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_2R_08FPI_CU",
@@ -44,7 +45,8 @@
       "stl_path": "stl/MZL_AHU_2R_08FPI_CU.stl",
       "dxf_bytes": 3149,
       "stl_triangles": 1392,
-      "stl_bytes": 69684
+      "stl_bytes": 69684,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_2R_10FPI_304",
@@ -62,7 +64,8 @@
       "stl_path": "stl/MZL_AHU_2R_10FPI_304.stl",
       "dxf_bytes": 3147,
       "stl_triangles": 1392,
-      "stl_bytes": 69684
+      "stl_bytes": 69684,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_2R_12FPI_316L",
@@ -80,7 +83,8 @@
       "stl_path": "stl/MZL_AHU_2R_12FPI_316L.stl",
       "dxf_bytes": 3561,
       "stl_triangles": 1680,
-      "stl_bytes": 84084
+      "stl_bytes": 84084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_4R_06FPI_20CS",
@@ -98,7 +102,8 @@
       "stl_path": "stl/MZL_AHU_4R_06FPI_20CS.stl",
       "dxf_bytes": 5095,
       "stl_triangles": 2736,
-      "stl_bytes": 136884
+      "stl_bytes": 136884,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_4R_08FPI_CU",
@@ -116,7 +121,8 @@
       "stl_path": "stl/MZL_AHU_4R_08FPI_CU.stl",
       "dxf_bytes": 6199,
       "stl_triangles": 3504,
-      "stl_bytes": 175284
+      "stl_bytes": 175284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_4R_10FPI_304",
@@ -134,7 +140,8 @@
       "stl_path": "stl/MZL_AHU_4R_10FPI_304.stl",
       "dxf_bytes": 6745,
       "stl_triangles": 3888,
-      "stl_bytes": 194484
+      "stl_bytes": 194484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_4R_12FPI_316L",
@@ -152,7 +159,8 @@
       "stl_path": "stl/MZL_AHU_4R_12FPI_316L.stl",
       "dxf_bytes": 7311,
       "stl_triangles": 4272,
-      "stl_bytes": 213684
+      "stl_bytes": 213684,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_6R_08FPI_CU",
@@ -170,7 +178,8 @@
       "stl_path": "stl/MZL_AHU_6R_08FPI_CU.stl",
       "dxf_bytes": 9929,
       "stl_triangles": 6096,
-      "stl_bytes": 304884
+      "stl_bytes": 304884,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_6R_10FPI_304",
@@ -188,7 +197,8 @@
       "stl_path": "stl/MZL_AHU_6R_10FPI_304.stl",
       "dxf_bytes": 10359,
       "stl_triangles": 6384,
-      "stl_bytes": 319284
+      "stl_bytes": 319284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_6R_12FPI_316L",
@@ -206,7 +216,8 @@
       "stl_path": "stl/MZL_AHU_6R_12FPI_316L.stl",
       "dxf_bytes": 11598,
       "stl_triangles": 7248,
-      "stl_bytes": 362484
+      "stl_bytes": 362484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_6R_14FPI_CU",
@@ -224,7 +235,8 @@
       "stl_path": "stl/MZL_AHU_6R_14FPI_CU.stl",
       "dxf_bytes": 9516,
       "stl_triangles": 5808,
-      "stl_bytes": 290484
+      "stl_bytes": 290484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_8R_06FPI_20CS",
@@ -242,7 +254,8 @@
       "stl_path": "stl/MZL_AHU_8R_06FPI_20CS.stl",
       "dxf_bytes": 14140,
       "stl_triangles": 8880,
-      "stl_bytes": 444084
+      "stl_bytes": 444084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_8R_08FPI_304",
@@ -260,7 +273,8 @@
       "stl_path": "stl/MZL_AHU_8R_08FPI_304.stl",
       "dxf_bytes": 16729,
       "stl_triangles": 10800,
-      "stl_bytes": 540084
+      "stl_bytes": 540084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_8R_10FPI_316L",
@@ -278,7 +292,8 @@
       "stl_path": "stl/MZL_AHU_8R_10FPI_316L.stl",
       "dxf_bytes": 17844,
       "stl_triangles": 11568,
-      "stl_bytes": 578484
+      "stl_bytes": 578484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_AHU_8R_14FPI_CU",
@@ -296,7 +311,8 @@
       "stl_path": "stl/MZL_AHU_8R_14FPI_CU.stl",
       "dxf_bytes": 14508,
       "stl_triangles": 9264,
-      "stl_bytes": 463284
+      "stl_bytes": 463284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_SPLIT_2SEC_4R_08FPI_CU",
@@ -314,7 +330,8 @@
       "stl_path": "stl/MZL_SPLIT_2SEC_4R_08FPI_CU.stl",
       "dxf_bytes": 9627,
       "stl_triangles": 5820,
-      "stl_bytes": 291084
+      "stl_bytes": 291084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_SPLIT_2SEC_6R_10FPI_316L",
@@ -332,7 +349,8 @@
       "stl_path": "stl/MZL_SPLIT_2SEC_6R_10FPI_316L.stl",
       "dxf_bytes": 16291,
       "stl_triangles": 10428,
-      "stl_bytes": 521484
+      "stl_bytes": 521484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_SPLIT_3SEC_6R_08FPI_304",
@@ -350,7 +368,8 @@
       "stl_path": "stl/MZL_SPLIT_3SEC_6R_08FPI_304.stl",
       "dxf_bytes": 18872,
       "stl_triangles": 12168,
-      "stl_bytes": 608484
+      "stl_bytes": 608484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_SPLIT_3SEC_8R_10FPI_CU",
@@ -368,7 +387,8 @@
       "stl_path": "stl/MZL_SPLIT_3SEC_8R_10FPI_CU.stl",
       "dxf_bytes": 26366,
       "stl_triangles": 17352,
-      "stl_bytes": 867684
+      "stl_bytes": 867684,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_ND_DRAWER_4R_06FPI_1200",
@@ -386,7 +406,8 @@
       "stl_path": "stl/MZL_ND_DRAWER_4R_06FPI_1200.stl",
       "dxf_bytes": 5724,
       "stl_triangles": 3120,
-      "stl_bytes": 156084
+      "stl_bytes": 156084,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_ND_DRAWER_6R_06FPI_1500",
@@ -404,7 +425,8 @@
       "stl_path": "stl/MZL_ND_DRAWER_6R_06FPI_1500.stl",
       "dxf_bytes": 9665,
       "stl_triangles": 5808,
-      "stl_bytes": 290484
+      "stl_bytes": 290484,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_ND_DRAWER_6R_08FPI_1800",
@@ -422,7 +444,8 @@
       "stl_path": "stl/MZL_ND_DRAWER_6R_08FPI_1800.stl",
       "dxf_bytes": 10511,
       "stl_triangles": 6384,
-      "stl_bytes": 319284
+      "stl_bytes": 319284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_ND_DRAWER_8R_06FPI_2000",
@@ -440,7 +463,8 @@
       "stl_path": "stl/MZL_ND_DRAWER_8R_06FPI_2000.stl",
       "dxf_bytes": 14733,
       "stl_triangles": 9264,
-      "stl_bytes": 463284
+      "stl_bytes": 463284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN25_ALL5_OVERLAY",
@@ -458,7 +482,8 @@
       "stl_path": "stl/MZL_FLANGE_DN25_ALL5_OVERLAY.stl",
       "dxf_bytes": 2629,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN50_ALL5_OVERLAY",
@@ -476,7 +501,8 @@
       "stl_path": "stl/MZL_FLANGE_DN50_ALL5_OVERLAY.stl",
       "dxf_bytes": 2634,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN80_ALL5_OVERLAY",
@@ -494,7 +520,8 @@
       "stl_path": "stl/MZL_FLANGE_DN80_ALL5_OVERLAY.stl",
       "dxf_bytes": 3801,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_ALL5_OVERLAY",
@@ -512,7 +539,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_ALL5_OVERLAY.stl",
       "dxf_bytes": 4105,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_ALL5_OVERLAY",
@@ -530,7 +558,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_ALL5_OVERLAY.stl",
       "dxf_bytes": 4190,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN200_ALL5_OVERLAY",
@@ -548,7 +577,8 @@
       "stl_path": "stl/MZL_FLANGE_DN200_ALL5_OVERLAY.stl",
       "dxf_bytes": 5403,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN250_ALL5_OVERLAY",
@@ -566,7 +596,8 @@
       "stl_path": "stl/MZL_FLANGE_DN250_ALL5_OVERLAY.stl",
       "dxf_bytes": 5716,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN300_ALL5_OVERLAY",
@@ -584,7 +615,8 @@
       "stl_path": "stl/MZL_FLANGE_DN300_ALL5_OVERLAY.stl",
       "dxf_bytes": 6020,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_HG",
@@ -602,7 +634,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_HG.stl",
       "dxf_bytes": 1199,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_EN",
@@ -620,7 +653,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_EN.stl",
       "dxf_bytes": 1193,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_ANSI",
@@ -638,7 +672,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_ANSI.stl",
       "dxf_bytes": 1229,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_JIS",
@@ -656,7 +691,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_JIS.stl",
       "dxf_bytes": 1203,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN100_GOST",
@@ -674,7 +710,8 @@
       "stl_path": "stl/MZL_FLANGE_DN100_GOST.stl",
       "dxf_bytes": 1219,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_HG",
@@ -692,7 +729,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_HG.stl",
       "dxf_bytes": 1216,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_EN",
@@ -710,7 +748,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_EN.stl",
       "dxf_bytes": 1210,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_ANSI",
@@ -728,7 +767,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_ANSI.stl",
       "dxf_bytes": 1246,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_JIS",
@@ -746,7 +786,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_JIS.stl",
       "dxf_bytes": 1220,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     },
     {
       "part_id": "MZL_FLANGE_DN150_GOST",
@@ -764,7 +805,8 @@
       "stl_path": "stl/MZL_FLANGE_DN150_GOST.stl",
       "dxf_bytes": 1236,
       "stl_triangles": 384,
-      "stl_bytes": 19284
+      "stl_bytes": 19284,
+      "non_manifold_edges": 0
     }
   ]
 }

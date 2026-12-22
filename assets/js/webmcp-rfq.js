@@ -110,12 +110,17 @@
       }
     },
     execute: async (args) => {
-      const aMm = Number(args.length_A_mm);
-      const bMm = Number(args.height_B_mm);
-      const cMm = Number(args.depth_C_mm);
-      const fpi = Number(args.fpi);
-      if (!(aMm > 0 && bMm > 0 && cMm > 0 && fpi > 0)) {
-        return { status: "invalid_dimensions", error: "length_A_mm, height_B_mm, depth_C_mm, and fpi must be positive numbers." };
+      const parsePos = (v) => (v !== null && v !== undefined && v !== "" ? Number(v) : NaN);
+      const aMm = parsePos(args && args.length_A_mm);
+      const bMm = parsePos(args && args.height_B_mm);
+      const cMm = parsePos(args && args.depth_C_mm);
+      const fpi = parsePos(args && args.fpi);
+      if (!(Number.isFinite(aMm) && aMm > 0 && Number.isFinite(bMm) && bMm > 0 && Number.isFinite(cMm) && cMm > 0 && Number.isFinite(fpi) && fpi > 0)) {
+        return {
+          valid: false,
+          status: "invalid_dimensions",
+          error: "length_A_mm, height_B_mm, depth_C_mm, and fpi must be finite positive numbers (> 0)."
+        };
       }
       const pitchMm = +(25.4 / fpi).toFixed(2);
       const faceAreaM2 = +((aMm * bMm) / 1e6).toFixed(3);
@@ -247,21 +252,45 @@
       }
     },
     execute: async (args) => {
-      const thIn = Number(args.th_in_c);
-      const thOut = Number(args.th_out_c);
-      const tcIn = Number(args.tc_in_c);
-      const tcOut = Number(args.tc_out_c);
-      const dutyKw = Number(args.duty_kw);
+      const parseNum = (v) => (v !== null && v !== undefined && v !== "" ? Number(v) : NaN);
+      const thIn = parseNum(args && args.th_in_c);
+      const thOut = parseNum(args && args.th_out_c);
+      const tcIn = parseNum(args && args.tc_in_c);
+      const tcOut = parseNum(args && args.tc_out_c);
+      const dutyKw = parseNum(args && args.duty_kw);
+      if (![thIn, thOut, tcIn, tcOut, dutyKw].every(Number.isFinite)) {
+        return {
+          valid: false,
+          error: "th_in_c, th_out_c, tc_in_c, tc_out_c, and duty_kw must all be finite numbers."
+        };
+      }
+      if (dutyKw <= 0) {
+        return {
+          valid: false,
+          error: "duty_kw must be > 0"
+        };
+      }
+      if (args && args.assumed_u_w_m2k !== undefined && args.assumed_u_w_m2k !== null && args.assumed_u_w_m2k !== "") {
+        const uRaw = Number(args.assumed_u_w_m2k);
+        if (!Number.isFinite(uRaw) || uRaw <= 0) {
+          return {
+            valid: false,
+            error: "assumed_u_w_m2k must be > 0"
+          };
+        }
+      }
       const dt1 = thIn - tcOut;
       const dt2 = thOut - tcIn;
-      if (!Number.isFinite(dt1) || !Number.isFinite(dt2) || dt1 <= 0 || dt2 <= 0) {
+      if (dt1 <= 0 || dt2 <= 0) {
         return {
           valid: false,
           error: "Temperature cross detected (dT1 or dT2 <= 0 degC). Counterflow heat transfer requires Th_in > Tc_out and Th_out > Tc_in."
         };
       }
       const lmtd = Math.abs(dt1 - dt2) < 1e-6 ? dt1 : (dt1 - dt2) / Math.log(dt1 / dt2);
-      const uVal = Number(args.assumed_u_w_m2k) > 0 ? Number(args.assumed_u_w_m2k) : 32.0;
+      const uVal = (args && args.assumed_u_w_m2k !== undefined && args.assumed_u_w_m2k !== null && args.assumed_u_w_m2k !== "")
+        ? Number(args.assumed_u_w_m2k)
+        : 32.0;
       const areaM2 = (dutyKw * 1000) / (uVal * lmtd);
       return {
         valid: true,

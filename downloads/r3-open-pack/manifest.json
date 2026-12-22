@@ -1,0 +1,490 @@
+{
+  "schema_version": "2026.12.22",
+  "publisher": "MAZELU Heat Exchange",
+  "portal": "https://www.wxjnhr.com/",
+  "contact_email": "sales@wxjnhr.com",
+  "contact_phone": "+86 187 9561 3962",
+  "regulatory_scope": "Atmospheric (<0.1 MPa gauge) / EU PED Art. 4(3) SEP",
+  "wave2_publish_target": "ltt2003m-hash.github.io/downloads/r3-open-pack/",
+  "summary": {
+    "track_a_cad_assets": 42,
+    "track_a_dxf_count": 42,
+    "track_a_stl_count": 42,
+    "track_b_dataset_rows": 3000,
+    "track_c_bench_sha256": "16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa",
+    "track_c_sample_size": 20,
+    "total_output_files": 94
+  },
+  "files": [
+    {
+      "relative_path": "bench/leaderboard.json",
+      "bytes": 4139,
+      "sha256": "677682723ad63653e6f619a8549b13f60341badb04924797c5d2a57fe8bbcab9"
+    },
+    {
+      "relative_path": "bench/leaderboard.md",
+      "bytes": 819,
+      "sha256": "d4c4089123648ba93a7a72a2e7c27b305fffb19d1a9e07ed8c9b7be76759750c"
+    },
+    {
+      "relative_path": "bench/predictions_deepseek_20.jsonl",
+      "bytes": 1007,
+      "sha256": "a83328bda788d4f1d6b911cf9311b4db5c963fbb26435cffb2ba50d796d5e8b0"
+    },
+    {
+      "relative_path": "bench/predictions_deterministic_500.jsonl",
+      "bytes": 23726,
+      "sha256": "4aebb09b89e1b5c0860a41f18fa607374fc86e7368e9ff1c366d21e87ff13cd8"
+    },
+    {
+      "relative_path": "cad/cad_catalog.csv",
+      "bytes": 10564,
+      "sha256": "966506f8eaafa8af9fe0457d84e04af8b55dfd3f8d1e6374e324aeb4491b67df"
+    },
+    {
+      "relative_path": "cad/cad_catalog.json",
+      "bytes": 27612,
+      "sha256": "cc393f9055dfd42114d80f3df1158c6e8f38b4a39220df6f49a16a0f062dccd4"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_2R_06FPI_CU.dxf",
+      "bytes": 2865,
+      "sha256": "92b2f6659361bc904af599682799d45ddbc0b03a24ecdc25b6dcfa86d919eff6"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_2R_08FPI_CU.dxf",
+      "bytes": 3149,
+      "sha256": "b5fd6d7f2d857dc49c8cc187d04c36d8effbafe89bf6ad312d506c154697b435"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_2R_10FPI_304.dxf",
+      "bytes": 3147,
+      "sha256": "fda798622fbaf095877836cab407acefd881f76e285b372631edb84dfe524db7"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_2R_12FPI_316L.dxf",
+      "bytes": 3561,
+      "sha256": "8f286cc07021aab092a02198b43f0648bb5f802ef59c32c061a2c60b5ddb2fd8"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_4R_06FPI_20CS.dxf",
+      "bytes": 5095,
+      "sha256": "ecebbc026fe3d8c84cf207d68d334a45d8cd711a269e962b895b5aa164add1cb"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_4R_08FPI_CU.dxf",
+      "bytes": 6199,
+      "sha256": "fa2048b0c729b50c0ecb0f062c59f78dd0335119f73cba4b9f157829835dd2f7"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_4R_10FPI_304.dxf",
+      "bytes": 6745,
+      "sha256": "46d9e4813b260a5f30a01d6bd3cfb4540d5dbe434868e073ea86890d445806bc"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_4R_12FPI_316L.dxf",
+      "bytes": 7311,
+      "sha256": "71af8dff1377fb1c8016c92f51ea532715e20b3087499d7dda3134abae0ea0ec"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_6R_08FPI_CU.dxf",
+      "bytes": 9929,
+      "sha256": "a86b330cd33d77d55f202d5a50a3d49d26fb38bf93e0081108aa6cf7d4ccca47"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_6R_10FPI_304.dxf",
+      "bytes": 10359,
+      "sha256": "92d4617edbb23e20c45f6a4aeabc0d8e70f7b22f5a2a090c2058d7007686947e"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_6R_12FPI_316L.dxf",
+      "bytes": 11598,
+      "sha256": "31b07bed01ebe387e403017cef72ace30f5ddd3cebe86f35808a7a6b2e303b3e"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_6R_14FPI_CU.dxf",
+      "bytes": 9516,
+      "sha256": "34f411a2217b79d1e2e588fddb6ff0588186aec3840319f7c51e33dce9b78449"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_8R_06FPI_20CS.dxf",
+      "bytes": 14140,
+      "sha256": "eb36a3218c0959af0e27c6d97440bfd5b75ada96332644c73915ee4c681b1487"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_8R_08FPI_304.dxf",
+      "bytes": 16729,
+      "sha256": "3f59ec327d2772c9bd48e1ca08bc73aeff2c6f6fb5774314c49b5f1c7b302148"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_8R_10FPI_316L.dxf",
+      "bytes": 17844,
+      "sha256": "9941a8d13c332e11c59568bc4ef1a3615bc89c21294434c483d41c79ba099396"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_AHU_8R_14FPI_CU.dxf",
+      "bytes": 14508,
+      "sha256": "b7b63dcfdf7b6da805b6fffb9d4341c564f16f9b8a3f47ca0918fe2869660e97"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf",
+      "bytes": 4105,
+      "sha256": "dc25fed1eefdbbf0e10488f9dccc4297e70014e2105eb89fc40b4d15fcbb03ea"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_ANSI.dxf",
+      "bytes": 1229,
+      "sha256": "e53f60d26d8d9a205afa9de0214645a2085a50a49463d6ec231c53460727f79b"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_EN.dxf",
+      "bytes": 1193,
+      "sha256": "9236ae9ca6a5690f7d342693c9f8702b3e5d353f3620ce5e4e53e0ae02d76c56"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_GOST.dxf",
+      "bytes": 1219,
+      "sha256": "0e56a29d1144caf5050e3d4be50b1816443198b45720b6346b9738f62f674f75"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_HG.dxf",
+      "bytes": 1199,
+      "sha256": "dafa59fa49ed35b338630ed00f15fd2ff125474bf2878ee699cf44f533fdec54"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN100_JIS.dxf",
+      "bytes": 1203,
+      "sha256": "74956227bf5282b699c2922e188ac8cb9f7ee55a7cfd144023ab6e1a1d153c58"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_ALL5_OVERLAY.dxf",
+      "bytes": 4190,
+      "sha256": "e02ca4f85c4d3f64f9c82b2239cb3cf71e6d6c0e069a826c904d96773795f4eb"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_ANSI.dxf",
+      "bytes": 1246,
+      "sha256": "6e0065ef8c6f03c1dfc7470c822315dac342cd9682b2d5a6c292460163b6b81a"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_EN.dxf",
+      "bytes": 1210,
+      "sha256": "2ada093e601727cee24b2ad195ecc75869533eb3d66041aef542d90eb3ebf695"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_GOST.dxf",
+      "bytes": 1236,
+      "sha256": "4be923c10855867f2c045e80b868bd911b6f86856be48bf5353450965c6214eb"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_HG.dxf",
+      "bytes": 1216,
+      "sha256": "1e7222ebd172da82870fc7117c7fb102643a20c5160c7018528ad6502e20575e"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN150_JIS.dxf",
+      "bytes": 1220,
+      "sha256": "99df71cbd575d59b6db4fcee1d1015721965883cba7ce61cedb43b9700599ffb"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN200_ALL5_OVERLAY.dxf",
+      "bytes": 5403,
+      "sha256": "438683b304fdc13842bbdfdbfd1bc625c05ce97f4499537fb2e7343143976abf"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN250_ALL5_OVERLAY.dxf",
+      "bytes": 5716,
+      "sha256": "92da804bd4196af8ef497a2905aaf5b87ea784d44d115ed51d04dd6936153d50"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN25_ALL5_OVERLAY.dxf",
+      "bytes": 2629,
+      "sha256": "9b1df14acc42842145f19cb57a2d55007910ddf448d242100770d7895fe097a8"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN300_ALL5_OVERLAY.dxf",
+      "bytes": 6020,
+      "sha256": "2ffbc39c430f3118d31d92ee295f96cb4d2dfa7129385839df433026f5cc9fc3"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN50_ALL5_OVERLAY.dxf",
+      "bytes": 2634,
+      "sha256": "23a8cbefdaf0a01c299383744b2e4f83bb2bb9a989c25f047c66021832f74c74"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_FLANGE_DN80_ALL5_OVERLAY.dxf",
+      "bytes": 3801,
+      "sha256": "683b4796516ca6c5af509755cd5bca304395b818652b25102db457791806e995"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_ND_DRAWER_4R_06FPI_1200.dxf",
+      "bytes": 5724,
+      "sha256": "6a39766a8eb5d5128dad4ab71bc15762a01d1ce3bdc2c7657d8b4de6b0ab1646"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf",
+      "bytes": 9665,
+      "sha256": "6ba84b056ff0cc2811445becee1f68c0b9a8294f5fcfd7c8b7c3077623184653"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_ND_DRAWER_6R_08FPI_1800.dxf",
+      "bytes": 10511,
+      "sha256": "010b4d8df528586e6bf9cd5871e067663db5e8679e184caaf1648a579fdaf584"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_ND_DRAWER_8R_06FPI_2000.dxf",
+      "bytes": 14733,
+      "sha256": "f08d0cf0b02d548034cebd3c8f793bc43914d4808fc58026970215c8429c7031"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_SPLIT_2SEC_4R_08FPI_CU.dxf",
+      "bytes": 9627,
+      "sha256": "5eb09cd8eeca964ce5f05f5f5bf097e47f92ca4d38964c6e3f720dd00709ca45"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_SPLIT_2SEC_6R_10FPI_316L.dxf",
+      "bytes": 16291,
+      "sha256": "bda70b88195782c5eab76fc6c4317d5009615216404d0b352a3c57e795339fc5"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_SPLIT_3SEC_6R_08FPI_304.dxf",
+      "bytes": 18872,
+      "sha256": "487210a7ea0905c0cb8005ea4ca50ff28dc22b61251b7b301d4a3f9f83cbfcfb"
+    },
+    {
+      "relative_path": "cad/dxf/MZL_SPLIT_3SEC_8R_10FPI_CU.dxf",
+      "bytes": 26366,
+      "sha256": "ee6f4caf388e9788895ec82df075458e346b05307326e993c24e2b5394c11939"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_2R_06FPI_CU.stl",
+      "bytes": 60084,
+      "sha256": "d82743f533be815e1d79c2c6318187543dd589a26a9d2333043a6899e1c0d00f"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_2R_08FPI_CU.stl",
+      "bytes": 69684,
+      "sha256": "86c51aa647d5abb7b2bd8dce5cb37c6691ebfef90c8d6a081d3639f163e65d8c"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_2R_10FPI_304.stl",
+      "bytes": 69684,
+      "sha256": "177eeaa34d029f65103667304f68e777fd0b5bd9963336c56bfae23ae8bafb07"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_2R_12FPI_316L.stl",
+      "bytes": 84084,
+      "sha256": "2f9ad178db1b8e1f0f4a430f67e44e9cd49ba34ec81a945c7ac18a32a51ece65"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_4R_06FPI_20CS.stl",
+      "bytes": 136884,
+      "sha256": "cef8b4e00092769aec35c9bb8226a61e81eba4b7564cd2dc0362d624120e12a0"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_4R_08FPI_CU.stl",
+      "bytes": 175284,
+      "sha256": "f1b6cfb03f07ae7da77b1599a28eb2ff72275d34a799028a100d59bdda227251"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_4R_10FPI_304.stl",
+      "bytes": 194484,
+      "sha256": "98337220a2046bf63f1be472284775b4d566fc21880313921a43ec5ebc965e12"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_4R_12FPI_316L.stl",
+      "bytes": 213684,
+      "sha256": "5402df0231dc471a9558545720690d0af111e1b4316d8e8d7bb26491691d728a"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_6R_08FPI_CU.stl",
+      "bytes": 304884,
+      "sha256": "0ef8075901a8372c245b8ab3b6731f1a207dabdd2974782276923a2095d007ac"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_6R_10FPI_304.stl",
+      "bytes": 319284,
+      "sha256": "e4e7099d5db9d71d9320e98f529556b34bb17b7e8b645396939a8e087b88d69d"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_6R_12FPI_316L.stl",
+      "bytes": 362484,
+      "sha256": "f9d64f4eb97f65f83ccb2385b52d701d4b84d2b083e966ec3a56979889afc84e"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_6R_14FPI_CU.stl",
+      "bytes": 290484,
+      "sha256": "97a151207f8a0af300d72bc1bda568f2fc4b5e5c5b3083f03309b00014cc308e"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_8R_06FPI_20CS.stl",
+      "bytes": 444084,
+      "sha256": "2870d5a66f8ba37e27b927f220e0345a956ed07073297d44737aebfa03c9eecb"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_8R_08FPI_304.stl",
+      "bytes": 540084,
+      "sha256": "a83dcd1489e120f4501c366dd6a192e023aa296b396f5d838f0907a09a45a664"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_8R_10FPI_316L.stl",
+      "bytes": 578484,
+      "sha256": "804c948757050a84e999e978b4d67e29432e69a5a3796f888cee324afaf8674c"
+    },
+    {
+      "relative_path": "cad/stl/MZL_AHU_8R_14FPI_CU.stl",
+      "bytes": 463284,
+      "sha256": "c2b2522e049408d0bd5d5cd7e0dbc6c89dc4e59944b3885c3a143ad0feb1b1f9"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "58443dd8f6ebca4e0c76f2e7df2207b9dbae57541e04a629d3b715367b48ffc8"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_ANSI.stl",
+      "bytes": 19284,
+      "sha256": "625d72769d136b414f393d4804330a61bc65e966ba8c7a08b07fa2145abcba76"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_EN.stl",
+      "bytes": 19284,
+      "sha256": "ad8d6feca56c632da8f59702f8273f65aadf0b8f1700fc684f14f7290fe5f545"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_GOST.stl",
+      "bytes": 19284,
+      "sha256": "97445fda611705d9dc3271e10b8c1a5bcb6d076b506b863f23d05b56930bdda9"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_HG.stl",
+      "bytes": 19284,
+      "sha256": "073d857b55c3610e42dc895358e793aa2321a057869649afc269db6590150af9"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN100_JIS.stl",
+      "bytes": 19284,
+      "sha256": "2a4a513d0265fdd7e3c37cec1c0531a086617ff79d1e95a57447995dc7b05a2b"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "e44788d60a203268d6cfc2539f52be40d19f555c3eda3ffde5666439bee0d6fc"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_ANSI.stl",
+      "bytes": 19284,
+      "sha256": "9d340ea8dc21de158e1aea7ac2a2e9bed46f832095e4d1dd1e637c79984f52a6"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_EN.stl",
+      "bytes": 19284,
+      "sha256": "6c3c4ba969bf45b78e6ff42ff2dde16f747a95cd2cd4aa1f4b74539ebafe3c17"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_GOST.stl",
+      "bytes": 19284,
+      "sha256": "dba9f68bb44a301db2530ca06038fe6a01fb2c501f0ef86b6b5d2018115c1030"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_HG.stl",
+      "bytes": 19284,
+      "sha256": "d762bb562615c3dde19608974ea8a638497809f0d0fe08970b8691152254b76a"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN150_JIS.stl",
+      "bytes": 19284,
+      "sha256": "90c0c33a508f9c5e7875621dee3b2c6881c659849e5a3b130497127f33627914"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN200_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "90318e2e27d609003306ce1df2aea074cfea0e7e16cafa9d4bdb3f1a8f56ff12"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN250_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "013f06c23ba564bb898e3ad25cfc7b2c67b3122da2caa0d372fc4ec20cc44415"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN25_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "0381cf76f867514c8e3ee5ae3b62d356b1ec9cfcd02cbdb2362e40a7a319dceb"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN300_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "d4d313d1aeaa8e9c0d4337aaf6ff19b545e2c3b109b83127e05f36332db07265"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN50_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "fe4f7f651c07c0f392396a7d22270c1186e046eb773d12ea53763b3a53053b32"
+    },
+    {
+      "relative_path": "cad/stl/MZL_FLANGE_DN80_ALL5_OVERLAY.stl",
+      "bytes": 19284,
+      "sha256": "1df07255433bf05f8a54df7b31fb198e2d468b70377efd35e849876f20f19422"
+    },
+    {
+      "relative_path": "cad/stl/MZL_ND_DRAWER_4R_06FPI_1200.stl",
+      "bytes": 156084,
+      "sha256": "e69cf3bd734432693faf79589512c71be0b777b21f55ec831f38250b1300b59f"
+    },
+    {
+      "relative_path": "cad/stl/MZL_ND_DRAWER_6R_06FPI_1500.stl",
+      "bytes": 290484,
+      "sha256": "dceb3904b3f78c57c30fad9dd4585ad0a12a001bb3232d6b3b61b9e179ff1405"
+    },
+    {
+      "relative_path": "cad/stl/MZL_ND_DRAWER_6R_08FPI_1800.stl",
+      "bytes": 319284,
+      "sha256": "910049acd1c240eaec0d5270df4d900bc219928561350a3180fb063ae0c12630"
+    },
+    {
+      "relative_path": "cad/stl/MZL_ND_DRAWER_8R_06FPI_2000.stl",
+      "bytes": 463284,
+      "sha256": "a1741c4d42f40da8f3955ac93954a4e0924d76b4cd4c54324b203eb454caea71"
+    },
+    {
+      "relative_path": "cad/stl/MZL_SPLIT_2SEC_4R_08FPI_CU.stl",
+      "bytes": 291084,
+      "sha256": "cd33414160a990503ea163a7fc7e89e91399cc4dc48aca4613ef70f8ce952ad1"
+    },
+    {
+      "relative_path": "cad/stl/MZL_SPLIT_2SEC_6R_10FPI_316L.stl",
+      "bytes": 521484,
+      "sha256": "b40c28b56df81717504e088ddd2b23e270f283441f6b3904a3865a295eb03910"
+    },
+    {
+      "relative_path": "cad/stl/MZL_SPLIT_3SEC_6R_08FPI_304.stl",
+      "bytes": 608484,
+      "sha256": "0d3aa2278919f1c2194a35a7a65721d4234d761e862a5ba35440ec88022f4811"
+    },
+    {
+      "relative_path": "cad/stl/MZL_SPLIT_3SEC_8R_10FPI_CU.stl",
+      "bytes": 867684,
+      "sha256": "6725c36d13e9bb4cd502e34131f5ed91d989ce2c325f10e142a00db0ba007d7b"
+    },
+    {
+      "relative_path": "dataset/datapackage.json",
+      "bytes": 806,
+      "sha256": "a6185892545e68f6964bc8dcb9aefc49e6402009713cd81a2a748d0b8fd1a132"
+    },
+    {
+      "relative_path": "dataset/README.md",
+      "bytes": 1839,
+      "sha256": "4d0c0ca8574be3216a320b342f37d828b1dd81291f7e4be3799d2cc8a5e4ad47"
+    },
+    {
+      "relative_path": "dataset/thermal_physics_dataset_3000.csv",
+      "bytes": 745620,
+      "sha256": "2eb559a62fa9f89031dd4bb06c899ea1409a1af7d559de2224f83885f6763687"
+    },
+    {
+      "relative_path": "dataset/thermal_physics_dataset_3000.jsonl",
+      "bytes": 2389192,
+      "sha256": "5e73540e0c50c9d2b6b8bafd702e1799fdccda4c83648d97ffc42807ddf750ba"
+    }
+  ]
+}

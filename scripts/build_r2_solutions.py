@@ -44,6 +44,9 @@ def integrate_r3_open_pack() -> int:
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dst)
         copied += 1
+    # Also sync manifest.json so public /downloads/r3-open-pack/manifest.json stays current
+    shutil.copy2(M4_MANIFEST, target_root / "manifest.json")
+    copied += 1
     return copied
 
 

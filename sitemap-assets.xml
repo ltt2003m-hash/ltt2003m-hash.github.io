@@ -297,6 +297,7 @@
   <url><loc>https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/README.md</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
   <url><loc>https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.csv</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
   <url><loc>https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
+  <url><loc>https://ltt2003m-hash.github.io/downloads/r3-open-pack/manifest.json</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
   <url><loc>https://ltt2003m-hash.github.io/.well-known/agent.json</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
   <url><loc>https://ltt2003m-hash.github.io/.well-known/agent-card.json</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
   <url><loc>https://ltt2003m-hash.github.io/.well-known/mcp.json</loc><lastmod>2026-12-22</lastmod><priority>0.75</priority></url>
