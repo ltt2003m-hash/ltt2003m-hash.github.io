@@ -628,7 +628,7 @@ def build_svg_blueprint(dn_mm: int, rows_by_std: Dict[str, Dict[str, Any]]) -> s
     # Bottom scale footer bar inside left canvas
     svg_parts.append('<rect x="24" y="468" width="442" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>')
     svg_parts.append(
-        f'<text x="245" y="486" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#334155">'
+        f'<text x="245" y="486" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#334155">'
         f'True-to-Scale 2D Overlay | Max OD = {max_od:g} mm | Scale = {scale:.4f} px/mm | Straddling Bolt Pattern</text>'
     )
 
