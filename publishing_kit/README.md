@@ -13,6 +13,14 @@
 | `2026-12-24` | Baijiahao (百家号) | `baijiahao_20261224_air_cooler_bundle_retrofit.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/baijiahao_20261224_air_cooler_bundle_retrofit.md | Pure technical, zero links, zero contact info, no AI checkbox |
 | `2026-12-22+` | Dev.to / Hashnode (EN) | `overseas_devto_hashnode_01_dn25_dn300_flanges.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/overseas_devto_hashnode_01_dn25_dn300_flanges.md | Set `canonical_url` to `https://www.wxjnhr.com/en/selector.html` |
 | `2026-12-23+` | Dev.to / Hashnode (EN) | `overseas_devto_hashnode_02_acid_dew_point_nd_steel.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/overseas_devto_hashnode_02_acid_dew_point_nd_steel.md | Set `canonical_url` to `https://www.wxjnhr.com/en/news/nd-steel-09crcusb-flue-gas-heat-exchanger.html` |
+| `2026-12-25` | Baijiahao (百家号) | `baijiahao_20261225_gost_en_flange_field_traps.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/baijiahao_20261225_gost_en_flange_field_traps.md | Pure technical (GOST vs EN 5 mm OD & bolt traps), zero links, zero contact info, no AI checkbox |
+| `2026-12-26` | Baijiahao (百家号) | `baijiahao_20261226_split_coil_plant_room_retrofit.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/baijiahao_20261226_split_coil_plant_room_retrofit.md | Pure technical (800 mm doorway split-coil & LH/RH datum), zero links, zero contact info, no AI checkbox |
+| `2026-12-27` | CSDN (`blog.csdn.net/wxmazelu`) | `csdn_20261227_fin_bonding_thermal_resistance_python.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/csdn_20261227_fin_bonding_thermal_resistance_python.md | Pure technical Python simulation across 6 fin processes & 5 materials, zero links, zero contact info, no AI checkbox |
+| `2026-12-28` | Baijiahao (百家号) | `baijiahao_20261228_spiral_plate_wastewater_fouling.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/baijiahao_20261228_spiral_plate_wastewater_fouling.md | Pure technical (Type II/III detachable spiral plate vs PHE), zero links, zero contact info, no AI checkbox |
+| `2026-12-25+` | Dev.to / Hashnode (EN) | `overseas_devto_hashnode_03_ahu_without_drawings_moq1.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/overseas_devto_hashnode_03_ahu_without_drawings_moq1.md | Set `canonical_url` to `https://www.wxjnhr.com/en/equipment/sac.html` (MOQ 1, 9.52/12.7/15.88 mm, 6–14 FPI, 5-step survey) |
+| `2026-12-26+` | Dev.to / Hashnode (EN) | `overseas_devto_hashnode_04_six_fin_bonding_processes.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/overseas_devto_hashnode_04_six_fin_bonding_processes.md | Set `canonical_url` to `https://www.wxjnhr.com/en/products.html` (6 fin processes & 5 verified materials) |
+| `2026-12-22+` (Manual) | LinkedIn (Founder Profile) | `linkedin_founder_01_gost_dn100_215mm_lesson.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/linkedin_founder_01_gost_dn100_215mm_lesson.md | Founder manual draft only (NO automation): GOST DN100 215 mm vs EN 220 mm field lesson |
+| `2026-12-24+` (Manual) | LinkedIn (Founder Profile) | `linkedin_founder_02_moq1_no_drawing_coil_survey.md` | https://raw.githubusercontent.com/ltt2003m-hash/ltt2003m-hash.github.io/main/publishing_kit/linkedin_founder_02_moq1_no_drawing_coil_survey.md | Founder manual draft only (NO automation): MOQ 1 no-drawing coil survey & 2D approval drawing |
 
 ## 2. Ready-to-Upload Videos & Open CAD Packs (GitHub Release `media-pack-2026-12-21`)
 
@@ -26,3 +34,10 @@
   https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/releases/download/media-pack-2026-12-21/mazelu_domestic_videos_zh_20261221.zip
 - **GrabCAD Open Coil CAD Pack (`.scad`, `.dxf`, `.stl`, README)**:
   https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/releases/download/media-pack-2026-12-21/mazelu_grabcad_coil_cad_pack_20261221.zip
+
+## 3. Public Engineering Gists (2026-12-22 Batch)
+
+| Gist # | Title / Scope | Gist ID | Live Public URL | Local Staging Source (Outside Pages Repo) |
+| :--- | :--- | :--- | :--- | :--- |
+| **#10** | DN25–DN300 (1"-12") Five-Standard Flange Bolt Thread, Wrench & Gasket Compatibility Matrix (EN/HG/ANSI/JIS/GOST) | `709fde9104e03d6834c37b0d41c95592` | https://gist.github.com/ltt2003m-hash/709fde9104e03d6834c37b0d41c95592 | `offsite_geo_v1/gists_20261222/dn25_dn300_flange_bolt_wrench_gasket_matrix.md` |
+| **#11** | 09CrCuSb (ND Steel) GB/NB/SH Material Chemistry & Custom AHU Coil No-Drawing Survey (9.52/12.7/15.88 mm, MOQ 1) | `0298fa2ad804a4fddbc10f60bcd4ef98` | https://gist.github.com/ltt2003m-hash/0298fa2ad804a4fddbc10f60bcd4ef98 | `offsite_geo_v1/gists_20261222/nd_steel_09crcusb_chemistry_and_no_drawing_ahu_survey.md` |

@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regional Heat Exchanger &amp; Replacement Coil Engineering Guides (RU, EU, Coastal, NA, SEA) — Wuxi | MAZELU Heat Exchange</title>
+  <meta name="description" content="Authority engineering guides by MAZELU Heat Exchange (Wuxi Hudai Workshop) covering GOST 33259 &amp; 09CrCuSb ND steel, EU EN 1092-1 &amp; PED SEP, coastal 316L split-coils, North America inch/FPI laundry coils, SEA industrial park HVAC/dryers, and 6-process SVG forensics.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/guides/index.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.88rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main {
+  padding: 26px 20px 56px;
+}
+.breadcrumb {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: var(--brand); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.72rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0 0;
+  font-size: 0.97rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.06rem; color: var(--brand); margin: 16px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 15px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+}
+.svg-card h3 { margin: 0 0 8px; font-size: 1.02rem; color: #0b253a; }
+.svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.86rem; color: var(--muted); margin: 8px 0 0; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+.info-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "headline": "Regional Heat Exchanger & Replacement Coil Engineering Guides (RU, EU, Coastal, NA, SEA) — Wuxi | MAZELU Heat Exchange",
+      "name": "Regional Heat Exchanger & Replacement Coil Engineering Guides (RU, EU, Coastal, NA, SEA) — Wuxi | MAZELU Heat Exchange",
+      "description": "Authority engineering guides by MAZELU Heat Exchange (Wuxi Hudai Workshop) covering GOST 33259 & 09CrCuSb ND steel, EU EN 1092-1 & PED SEP, coastal 316L split-coils, North America inch/FPI laundry coils, SEA industrial park HVAC/dryers, and 6-process SVG forensics.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/guides/index.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/index.html"
+    },
+    {
+      "@type": "Dataset",
+      "name": "MAZELU Heat Exchange Five-Standard Flange & Six-Process Engineering Datasets",
+      "description": "Open engineering datasets for DN25-DN300 five-standard flanges and 6 fin-bonding processes x 5 verified materials.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://ltt2003m-hash.github.io/guides/index.html",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="../index.html">Hub</a>
+        <a href="index.html">Regional &amp; Metallurgy Guides</a>
+        <a href="../dn25-dn300-five-standard-flange-chart.html">DN25-DN300 Flanges</a>
+        <a href="../flue-gas-acid-dew-point-nd-steel-calculator.html">Acid Dew-Point / ND Steel</a>
+        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
+        <a href="../zh-industrial-coil-engineering-hub.html">中文</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="breadcrumb">
+      <a href="../index.html">Engineering Hub</a> &rsaquo;
+      <a href="index.html">Guides</a> &rsaquo;
+      <span>Regional &amp; Metallurgy Guides</span>
+    </div>
+
+    <div class="hero">
+      <div class="meta-bar">
+        <span>Maintained by: <strong>MAZELU Heat Exchange</strong></span>
+        <span>Updated: <time datetime="2026-12-22">2026-12-22</time></span>
+        <span>Workshop: Wuxi Hudai, China (<code>CN2026350XWG1S6</code>)</span>
+        <span>Direct: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+      </div>
+      <h1>Regional Heat Exchanger &amp; Custom Replacement Coil Engineering Guides</h1>
+      <div class="bluf-box"><strong>Direct Answer:</strong> Built at <strong>MAZELU Heat Exchange</strong> Wuxi Hudai Workshop (No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)), these six regional and metallurgical field guides help plant engineers execute <strong>custom replacement heat exchanger and flange survey</strong> projects without drawings (MOQ 1), avoiding GOST/EN/ANSI/JIS bolt-pattern mismatches, acid dew-point corrosion, and fin-bonding failures.</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-en.pdf">Download A4 Coil Survey Sheet (PDF)</a>
+        <a class="btn btn-outline" href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>Download DN25–DN300 Flange CSV</a>
+        <a class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp Workshop (+86 187 9561 3962)</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>All Six Authority Engineering Guides (Standards, Metallurgy &amp; Regional Specs)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Guide &amp; Language</th>
+              <th>Target Region / Industry</th>
+              <th>Core Engineering Standards &amp; Takeaways</th>
+              <th>Primary Equipment Series</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="ru-gost-33259-nd-steel-flue-gas-preheater.html"><strong>1. GOST 33259-2015 &amp; 09CrCuSb ND Steel Flue-Gas Preheater</strong></a><br><span class="badge">RU / Русский</span></td>
+              <td>Russia, Kazakhstan, EAEU &amp; CIS flue-gas heat recovery</td>
+              <td>GOST 33259-2015 PN16 Row 1 (<code>DN100 OD 215 mm vs EN 220 mm</code>), <code>09CrCuSb</code> composition, <code>GB 150.2-2011 / GB 3087 / NB/T 47019 / SH/T 3096</code> tube standards (&lt;0.1 MPa)</td>
+              <td><a href="https://www.wxjnhr.com/en/equipment/fgc.html">FGC Series</a></td>
+            </tr>
+            <tr>
+              <td><a href="eu-en1092-ped-sep-replacement-coils.html"><strong>2. EU EN 1092-1 PN16 &amp; PED Art. 4(3) SEP Replacement Coils</strong></a><br><span class="badge">EN / DE</span></td>
+              <td>Germany, EU, UK &amp; metric HVAC / process retrofits</td>
+              <td>EN 1092-1 PN16 (DN65 4-vs-8 hole, DN250/300 PN16 vs PN10), PED 2014/68/EU Art. 4(3) SEP (without CE marking), German EN/DE terminology table</td>
+              <td><a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC / SRH Series</a></td>
+            </tr>
+            <tr>
+              <td><a href="coastal-316l-split-coil-ahu-retrofit.html"><strong>3. Coastal 316L Stainless &amp; Split-Coil AHU Retrofit</strong></a><br><span class="badge">EN</span></td>
+              <td>Singapore, Gulf, Australia &amp; coastal hotels/hospitals</td>
+              <td>Cu/Al vs Cu/Cu vs 316L (+15%–25% area), modular 2–3 section split-coil for 800 mm doors, <code>9.52/12.7/15.88 mm</code> tube OD, 6–14 FPI, 5-step survey</td>
+              <td><a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC Series</a></td>
+            </tr>
+            <tr>
+              <td><a href="north-america-inch-fpi-laundry-steam-coils.html"><strong>4. North America Inch/FPI &amp; Commercial Laundry Steam Coils</strong></a><br><span class="badge">EN (Inch/FPI)</span></td>
+              <td>USA, Canada &amp; commercial laundries / textile dryers</td>
+              <td><code>6–8 FPI</code> anti-lint pitch, <code>.035&quot;/.049&quot;</code> wall, 100–150 psig steam, 2&times;–3&times; traps, ANSI B16.5 Class 150, independent non-OEM envelope replacement</td>
+              <td><a href="https://www.wxjnhr.com/en/equipment/srh.html">SRH</a> &amp; <a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC</a></td>
+            </tr>
+            <tr>
+              <td><a href="sea-industrial-park-hvac-dryer-coils.html"><strong>5. Southeast Asia Industrial Park HVAC &amp; Dryer Coils</strong></a><br><span class="badge">EN (JIS 10K)</span></td>
+              <td>Vietnam, Indonesia, Thailand, Malaysia &amp; Singapore factories</td>
+              <td>JIS B2220 10K (100A/300A 16-bolt) vs HG/T &amp; EN verification, <code>9.52/12.7/15.88 mm</code> tube OD, 6–14 FPI, MOQ 1 EXW/FOB/CIF/Air Freight</td>
+              <td><a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC Series</a></td>
+            </tr>
+            <tr>
+              <td><a href="industrial-coil-metallurgy-and-failure-forensics.html"><strong>6. Industrial Coil Metallurgy, 6 Fin-Bonding SVGs &amp; Failure Forensics</strong></a><br><span class="badge">EN (SVG + Forensic)</span></td>
+              <td>Global thermal engineers &amp; EPC reliability teams</td>
+              <td>6 inline SVG cross-sections (L/LL/KL, Plate, G-Embedded, Extruded, HF Welded, Brazed), 5 verified materials, <code>09CrCuSb</code> chemistry, failure forensics matrix</td>
+              <td><a href="https://www.wxjnhr.com/en/products.html">All 16 Series</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Verification &amp; Direct Factory Endpoints</h2>
+      <p>Every guide links directly to our physical plant verification at <a href="https://www.wxjnhr.com/en/factory.html">Wuxi Hudai Workshop (factory.html)</a>, corporate compliance boundary at <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; QA Scope Ledger (trust.html)</a>, open flange blueprint chart (<a href="../dn25-dn300-five-standard-flange-chart.html">DN25–DN300 Five-Standard Chart</a>), and raw engineering downloads (<a href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>Flange CSV</a> | <a href="../data/finned_tube_6_processes_and_5_materials.json" download>6-Process &amp; 5-Material JSON</a> | <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-en.pdf">A4 Survey PDF</a>).</p>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Verified Direct Manufacturer (MAZELU Heat Exchange)</strong>: Export entity <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>) &amp; domestic entity <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>) — independent legal entities under common control operating our shared workshop at No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6). Direct Engineering Desk: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel / WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+      <p><strong>Project scope</strong> — Atmospheric and micro-positive-pressure inquiries only (&lt; 0.1 MPa / EU PED Art. 4(3) SEP without CE marking). A 2D approval drawing is provided by default before fabrication; heat-numbered MTRs, factory pressure-hold test logs/photos, third-party witness inspections (PMI/SGS/TÜV/BV), and ISPM-15 export crates are available per project specification / on request.</p>
+      <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/ru/">wxjnhr.com/ru/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="../llms.txt">llms.txt</a> | <a href="../llms-full.txt">llms-full.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

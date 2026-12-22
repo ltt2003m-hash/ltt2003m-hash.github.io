@@ -1,0 +1,358 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MAZELU Heat Exchange — Open Thermal Engineering Data & Client-Side Calculation API",
+    "version": "2026.12.22",
+    "summary": "Static CC-BY-4.0 engineering datasets and deterministic browser-side thermal/flange calculation schemas maintained by MAZELU Heat Exchange.",
+    "description": "Machine-readable specification for static datasets hosted on https://ltt2003m-hash.github.io/ plus deterministic zero-backend browser-executed engineering calculators (x-execution-mode: client-side-browser). Maintained by MAZELU Heat Exchange (Export entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd., USCC 91320211MAE9BLQ11B; Domestic entity: Kunshan Mazelu Machinery Technology Co., Ltd., USCC 91320583MA1MKWGX7C; independent legal entities under common control sharing Wuxi Hudai Workshop CN2026350XWG1S6). Scope strictly covers atmospheric and micro-positive-pressure (< 0.1 MPa) heat-exchanger inquiries; neither entity holds active ISO, ASME, PED, SGS, or TÜV certification.",
+    "contact": {
+      "name": "MAZELU Heat Exchange Engineering Desk",
+      "url": "https://www.wxjnhr.com/en/",
+      "email": "sales@wxjnhr.com"
+    },
+    "license": {
+      "name": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://ltt2003m-hash.github.io",
+      "description": "GitHub Pages Static Open Engineering Hub"
+    }
+  ],
+  "paths": {
+    "/data/global_flange_dimensions_dn25_dn300_5std.json": {
+      "get": {
+        "operationId": "getGlobalFlangeDimensionsJson",
+        "summary": "Get 60 verified DN25-DN300 five-standard flange records (JSON)",
+        "description": "Returns all 60 dimensional records across 12 nominal sizes (DN25 to DN300) for HG/T 20592-2009 PN16, EN 1092-1 PN16, ANSI/ASME B16.5 Class 150, JIS B2220 10K, and GOST 33259-2015 PN16 Row 1.",
+        "responses": {
+          "200": {
+            "description": "JSON array of 60 FlangeRecord objects",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 60,
+                  "maxItems": 60,
+                  "items": {
+                    "$ref": "#/components/schemas/FlangeRecord"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/global_flange_dimensions_dn25_dn300_5std.csv": {
+      "get": {
+        "operationId": "getGlobalFlangeDimensionsCsv",
+        "summary": "Get 60 verified DN25-DN300 five-standard flange records (CSV)",
+        "description": "Returns UTF-8 CSV containing header plus 60 data rows matching FlangeRecord columns.",
+        "responses": {
+          "200": {
+            "description": "CSV dataset of 60 flange records",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/finned_tube_6_processes_and_5_materials.json": {
+      "get": {
+        "operationId": "getFinnedTubeMaterialsAndProcesses",
+        "summary": "Get 5 verified materials and 6 fin-bonding processes (JSON)",
+        "description": "Returns whitelisted heat-exchanger materials (Copper TP2, 304, 316L, 20# Carbon Steel, 09CrCuSb ND Steel) and 6 fin-bonding processes with operating temperature ceilings and application boundaries.",
+        "responses": {
+          "200": {
+            "description": "JSON catalog of 5 materials and 6 fin-bonding processes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MaterialsAndProcessesCatalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/datapackage.json": {
+      "get": {
+        "operationId": "getFrictionlessDataPackage",
+        "summary": "Get Frictionless Data Package descriptor",
+        "description": "Returns the Frictionless Data Package v1 descriptor indexing the flange and finned-tube open datasets.",
+        "responses": {
+          "200": {
+            "description": "Frictionless Data Package JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DataPackageDescriptor"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/knowledge-graph.jsonld": {
+      "get": {
+        "operationId": "getKnowledgeGraphJsonLd",
+        "summary": "Get Schema.org JSON-LD @graph knowledge graph",
+        "description": "Returns the canonical entity, dataset, software application, and technical article @graph for MAZELU Heat Exchange.",
+        "responses": {
+          "200": {
+            "description": "Schema.org JSON-LD @graph document",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["@context", "@graph"],
+                  "properties": {
+                    "@context": { "type": "string" },
+                    "@graph": {
+                      "type": "array",
+                      "items": { "type": "object" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "FlangeRecord": {
+        "type": "object",
+        "required": [
+          "dn",
+          "dn_mm",
+          "nps_inch",
+          "standard",
+          "pressure_class",
+          "region",
+          "od_mm",
+          "pcd_mm",
+          "bolt_count",
+          "bolt_hole_mm",
+          "notes"
+        ],
+        "properties": {
+          "dn": { "type": "string", "example": "DN100" },
+          "dn_mm": { "type": "integer", "example": 100 },
+          "nps_inch": { "type": "string", "example": "4\"" },
+          "standard": {
+            "type": "string",
+            "enum": [
+              "HG/T 20592-2009",
+              "EN 1092-1",
+              "ANSI/ASME B16.5",
+              "JIS B2220",
+              "GOST 33259-2015"
+            ]
+          },
+          "pressure_class": { "type": "string", "example": "PN16 (Row 1)" },
+          "region": { "type": "string", "example": "CIS / Russia / Kazakhstan / EAEU" },
+          "od_mm": { "type": "number", "example": 215.0 },
+          "pcd_mm": { "type": "number", "example": 180.0 },
+          "bolt_count": { "type": "integer", "example": 8 },
+          "bolt_hole_mm": { "type": "number", "example": 18.0 },
+          "notes": { "type": "string" }
+        }
+      },
+      "MaterialsAndProcessesCatalog": {
+        "type": "object",
+        "required": [
+          "ssot_date",
+          "maintainer",
+          "official_website",
+          "verified_materials_5",
+          "verified_fin_processes_6"
+        ],
+        "properties": {
+          "ssot_date": { "type": "string" },
+          "maintainer": { "type": "string" },
+          "official_website": { "type": "string", "format": "uri" },
+          "verified_materials_5": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["code", "name_en", "name_zh", "tube_density_kg_m3", "max_air_temp_c", "best_for", "avoid_for"],
+              "properties": {
+                "code": { "type": "string", "enum": ["Cu-Al", "SS304", "SS316L", "CS20", "ND09"] },
+                "name_en": { "type": "string" },
+                "name_zh": { "type": "string" },
+                "tube_density_kg_m3": { "type": "number" },
+                "max_air_temp_c": { "type": "number" },
+                "best_for": { "type": "string" },
+                "avoid_for": { "type": "string" }
+              }
+            }
+          },
+          "verified_fin_processes_6": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name_en", "name_zh", "max_temp_c", "contact_resistance", "typical_duty"],
+              "properties": {
+                "id": { "type": "string", "enum": ["winding", "plate_collar", "embedded_g", "extruded", "hf_welded", "brazed"] },
+                "name_en": { "type": "string" },
+                "name_zh": { "type": "string" },
+                "max_temp_c": { "type": "number" },
+                "contact_resistance": { "type": "string" },
+                "typical_duty": { "type": "string" }
+              }
+            }
+          }
+        }
+      },
+      "DataPackageDescriptor": {
+        "type": "object",
+        "required": ["profile", "name", "title", "version", "license", "homepage", "resources"],
+        "properties": {
+          "profile": { "type": "string" },
+          "name": { "type": "string" },
+          "title": { "type": "string" },
+          "version": { "type": "string" },
+          "license": { "type": "string" },
+          "homepage": { "type": "string", "format": "uri" },
+          "resources": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "FlangeMatchInput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
+        "description": "Deterministic browser-side input schema for the DN25-DN300 five-standard flange caliper matcher (no server POST endpoint).",
+        "required": ["od_mm", "pcd_mm", "bolt_count", "bolt_hole_mm"],
+        "properties": {
+          "od_mm": { "type": "number", "description": "Measured flange outside diameter in mm", "example": 215.0 },
+          "pcd_mm": { "type": "number", "description": "Measured bolt pitch circle diameter in mm", "example": 180.0 },
+          "bolt_count": { "type": "integer", "description": "Counted bolt holes N", "example": 8 },
+          "bolt_hole_mm": { "type": "number", "description": "Measured bolt hole diameter in mm", "example": 18.0 },
+          "dn_filter": { "type": "string", "default": "ALL", "example": "DN100" }
+        }
+      },
+      "FlangeMatchOutput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
+        "description": "Ranked candidate standards produced client-side via penalty score |dOD| + 2.5*|dPCD| + 25*|dN| + 3*|dHole|.",
+        "required": ["candidates"],
+        "properties": {
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["rank", "record", "penalty_score", "d_od_mm", "d_pcd_mm", "d_hole_mm", "exact_or_close_match"],
+              "properties": {
+                "rank": { "type": "integer" },
+                "record": { "$ref": "#/components/schemas/FlangeRecord" },
+                "penalty_score": { "type": "number" },
+                "d_od_mm": { "type": "number" },
+                "d_pcd_mm": { "type": "number" },
+                "d_hole_mm": { "type": "number" },
+                "exact_or_close_match": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      },
+      "CoilWeightAuditInput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html",
+        "description": "Deterministic browser-side input schema for dry bare-core surface area and theoretical metal mass estimation (no server POST endpoint).",
+        "required": [
+          "finned_length_mm",
+          "finned_height_mm",
+          "tube_rows",
+          "tube_pitch_mm",
+          "tube_od_mm",
+          "tube_wall_mm",
+          "tube_density_kg_m3",
+          "fin_od_mm",
+          "fin_pitch_mm",
+          "fin_thickness_mm",
+          "fin_density_kg_m3"
+        ],
+        "properties": {
+          "finned_length_mm": { "type": "number", "example": 1500 },
+          "finned_height_mm": { "type": "number", "example": 1000 },
+          "tube_rows": { "type": "integer", "example": 4 },
+          "tube_pitch_mm": { "type": "number", "example": 50 },
+          "tube_od_mm": { "type": "number", "example": 25 },
+          "tube_wall_mm": { "type": "number", "example": 2.0 },
+          "tube_density_kg_m3": { "type": "number", "enum": [7850, 7930, 7980, 8960], "example": 7980 },
+          "fin_od_mm": { "type": "number", "example": 50 },
+          "fin_pitch_mm": { "type": "number", "example": 3.2 },
+          "fin_thickness_mm": { "type": "number", "example": 0.4 },
+          "fin_density_kg_m3": { "type": "number", "enum": [2700, 7850, 7930, 7980, 8960], "example": 7980 },
+          "design_airflow_m3h": { "type": "number", "example": 15000 }
+        }
+      },
+      "CoilWeightAuditOutput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html",
+        "description": "Theoretical dry bare-core geometry and mass output computed client-side; excludes headers, casing, drain pan, and freight.",
+        "required": [
+          "tubes_per_row",
+          "total_tubes",
+          "external_surface_area_m2",
+          "tube_mass_kg",
+          "fin_mass_kg",
+          "total_dry_core_mass_kg"
+        ],
+        "properties": {
+          "tubes_per_row": { "type": "integer" },
+          "total_tubes": { "type": "integer" },
+          "external_surface_area_m2": { "type": "number" },
+          "tube_mass_kg": { "type": "number" },
+          "fin_mass_kg": { "type": "number" },
+          "total_dry_core_mass_kg": { "type": "number" },
+          "face_velocity_m_s": { "type": "number" }
+        }
+      },
+      "VerhoffBancheroInput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html",
+        "description": "Deterministic browser-side input schema for Verhoff & Banchero (1974) sulfuric-acid dew-point estimation in atmospheric (< 0.1 MPa) flue gas.",
+        "required": ["h2o_pct_vol", "so3_ppm_vol", "pressure_atm_abs", "coldest_wall_temp_c"],
+        "properties": {
+          "h2o_pct_vol": { "type": "number", "description": "Flue-gas moisture content in % vol", "example": 8.0 },
+          "so3_ppm_vol": { "type": "number", "description": "Flue-gas SO3 concentration in ppm vol", "example": 10.0 },
+          "pressure_atm_abs": { "type": "number", "default": 1.0, "example": 1.0 },
+          "coldest_wall_temp_c": { "type": "number", "description": "Coldest tube-wall temperature in degrees C", "example": 125.0 }
+        }
+      },
+      "VerhoffBancheroOutput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html",
+        "description": "Sulfuric-acid dew point and material margin guidance computed client-side via 1000/T_dp(K) = 2.276 - 0.02943*ln(P_H2O) - 0.0858*ln(P_SO3) + 0.0062*ln(P_H2O)*ln(P_SO3).",
+        "required": ["acid_dew_point_c", "wall_margin_c", "metallurgical_guidance"],
+        "properties": {
+          "acid_dew_point_c": { "type": "number", "example": 135.2 },
+          "wall_margin_c": { "type": "number", "example": -10.2 },
+          "metallurgical_guidance": { "type": "string" }
+        }
+      }
+    }
+  }
+}

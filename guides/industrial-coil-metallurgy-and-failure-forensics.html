@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Industrial Heat Exchanger Coil Metallurgy, 6 Fin-Bonding SVGs &amp; Failure Forensics — Wuxi | MAZELU Heat Exchange</title>
+  <meta name="description" content="Technical metallurgy and failure forensics guide by MAZELU Heat Exchange (Wuxi Hudai Workshop): inline SVG cross-sections of all 6 verified fin-bonding processes, 5 verified materials, 09CrCuSb ND steel chemical composition &amp; GB/NB/SH standards, and failure forensics matrix.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.88rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main {
+  padding: 26px 20px 56px;
+}
+.breadcrumb {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: var(--brand); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.72rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0 0;
+  font-size: 0.97rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.06rem; color: var(--brand); margin: 16px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 15px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+}
+.svg-card h3 { margin: 0 0 8px; font-size: 1.02rem; color: #0b253a; }
+.svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.86rem; color: var(--muted); margin: 8px 0 0; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+.info-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Industrial Heat Exchanger Coil Metallurgy, 6 Fin-Bonding SVGs & Failure Forensics — Wuxi | MAZELU Heat Exchange",
+      "name": "Industrial Heat Exchanger Coil Metallurgy, 6 Fin-Bonding SVGs & Failure Forensics — Wuxi | MAZELU Heat Exchange",
+      "description": "Technical metallurgy and failure forensics guide by MAZELU Heat Exchange (Wuxi Hudai Workshop): inline SVG cross-sections of all 6 verified fin-bonding processes, 5 verified materials, 09CrCuSb ND steel chemical composition & GB/NB/SH standards, and failure forensics matrix.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html"
+    },
+    {
+      "@type": "Dataset",
+      "name": "MAZELU Heat Exchange Five-Standard Flange & Six-Process Engineering Datasets",
+      "description": "Open engineering datasets for DN25-DN300 five-standard flanges and 6 fin-bonding processes x 5 verified materials.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="../index.html">Hub</a>
+        <a href="index.html">Regional &amp; Metallurgy Guides</a>
+        <a href="../dn25-dn300-five-standard-flange-chart.html">DN25-DN300 Flanges</a>
+        <a href="../flue-gas-acid-dew-point-nd-steel-calculator.html">Acid Dew-Point / ND Steel</a>
+        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
+        <a href="../zh-industrial-coil-engineering-hub.html">中文</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="breadcrumb">
+      <a href="../index.html">Engineering Hub</a> &rsaquo;
+      <a href="index.html">Guides</a> &rsaquo;
+      <span>Metallurgy &amp; Failure Forensics</span>
+    </div>
+
+    <div class="hero">
+      <div class="meta-bar">
+        <span>Maintained by: <strong>MAZELU Heat Exchange</strong></span>
+        <span>Updated: <time datetime="2026-12-22">2026-12-22</time></span>
+        <span>Workshop: Wuxi Hudai, China (<code>CN2026350XWG1S6</code>)</span>
+        <span>Direct: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+      </div>
+      <h1>Industrial Heat Exchanger Coil Metallurgy, 6 Fin-Bonding SVGs &amp; Custom Replacement Failure Forensics</h1>
+      <div class="bluf-box"><strong>Direct Answer:</strong> Premature coil failure traces back to fin-to-tube bonding and metallurgy mismatches. <strong>MAZELU Heat Exchange</strong> (Wuxi Hudai Workshop) builds <strong>custom replacement heat exchanger coils and flange survey retrofits without drawings</strong> across exactly <strong>6 verified fin processes</strong> and <strong>5 verified materials</strong> (including atmospheric <code>09CrCuSb</code> ND steel).</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.wxjnhr.com/en/products.html">Official 16-Series Products</a>
+        <a class="btn btn-outline" href="../data/finned_tube_6_processes_and_5_materials.json" download>Download 6-Process &amp; 5-Material JSON</a>
+        <a class="btn btn-outline" href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-en.pdf">Download A4 Survey Sheet (PDF)</a>
+        <a class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp Workshop (+86 187 9561 3962)</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>1. Inline Cross-Section Diagrams: All 6 Verified Fin-Bonding Processes</h2>
+      <p>Each cross-section below illustrates the mechanical or metallurgical bond between fin strip and base tube, showing why thermal-cycling limits differ from 130 &deg;C (expanded plate collar) to 450 &deg;C (high-frequency helical welded):</p>
+      <div class="grid-2">
+        <div class="svg-card">
+              <h3>Tension-Wound (L / LL / KL Foot) <small style="color:#475569;font-weight:500;">(缠绕翅片（L / LL / KL）)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="Tension-Wound L/LL/KL Fin Cross-Section">
+  <title>Tension-Wound (L / LL / KL Foot) Finned-Tube Cross-Section</title>
+  <desc>Cross-section showing seamless base tube with tension-wrapped L-shaped aluminum or copper fin foot resting under mechanical tension.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">1. Tension-Wound (L / LL / KL Foot) — Max 160 °C</text>
+  <!-- 管内流体通道 -->
+  <rect x="30" y="155" width="360" height="42" fill="#e0f2fe"/>
+  <text x="210" y="180" text-anchor="middle" font-size="11" fill="#0369a1">Base Tube Bore (Steam / Hot Water / Air)</text>
+  <!-- 管壁 -->
+  <rect x="30" y="135" width="360" height="20" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <text x="382" y="149" text-anchor="end" font-size="10" fill="#ffffff">Base Tube Wall</text>
+  <!-- L/LL 缠绕翅片足部 -->
+  <g fill="#bae6fd" stroke="#0284c7" stroke-width="1.5">
+    <path d="M 65 55 L 77 55 L 77 125 L 118 125 L 118 135 L 65 135 Z"/>
+    <path d="M 122 55 L 134 55 L 134 125 L 175 125 L 175 135 L 122 135 Z"/>
+    <path d="M 179 55 L 191 55 L 191 125 L 232 125 L 232 135 L 179 135 Z"/>
+    <path d="M 236 55 L 248 55 L 248 125 L 289 125 L 289 135 L 236 135 Z"/>
+    <path d="M 293 55 L 305 55 L 305 125 L 346 125 L 346 135 L 293 135 Z"/>
+  </g>
+  <!-- 标注 -->
+  <line x1="95" y1="125" x2="95" y2="95" stroke="#b45309" stroke-width="1.2"/>
+  <text x="95" y="45" text-anchor="middle" font-size="10" fill="#0f172a">Wound Fin Blade</text>
+  <text x="210" y="114" text-anchor="middle" font-size="10" font-weight="600" fill="#b45309">Overlapping L/LL Foot (Mechanical Tension)</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: Mechanical tension interface | Duty: Dry steam &amp; laundry dryers</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 160 &deg;C | <strong>Interface:</strong> Medium (mechanical tension) | <strong>Duty:</strong> Dry steam air heaters, laundry/textile dryers, economical retrofits</p>
+            </div><div class="svg-card">
+              <h3>Mechanically Expanded Plate Fin (Collar) <small style="color:#475569;font-weight:500;">(套片式（机械胀管）)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="Mechanically Expanded Plate Collar Fin Cross-Section">
+  <title>Mechanically Expanded Plate Collar Fin Cross-Section</title>
+  <desc>Cross-section showing stamped plate fins with flared collars pressed onto an internally expanded tube wall.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">2. Plate Collar (Mechanically Expanded) — Max 130 °C</text>
+  <rect x="30" y="155" width="360" height="42" fill="#e0f2fe"/>
+  <text x="210" y="180" text-anchor="middle" font-size="11" fill="#0369a1">Expanded Bore (Chilled Water / DX Refrigerant)</text>
+  <!-- 紫铜/不锈钢胀接管壁 -->
+  <rect x="30" y="135" width="360" height="20" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="382" y="149" text-anchor="end" font-size="10" fill="#ffffff">Expanded Tube (TP2 / SS)</text>
+  <!-- 内部胀管方向箭头 -->
+  <line x1="120" y1="168" x2="120" y2="155" stroke="#0c4a6e" stroke-width="2"/>
+  <polygon points="116,158 124,158 120,151" fill="#0c4a6e"/>
+  <line x1="290" y1="168" x2="290" y2="155" stroke="#0c4a6e" stroke-width="2"/>
+  <polygon points="286,158 294,158 290,151" fill="#0c4a6e"/>
+  <!-- 冲孔翻边套片 -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1.4">
+    <path d="M 70 50 L 80 50 L 80 120 C 80 128 96 128 110 128 L 110 135 L 70 135 Z"/>
+    <path d="M 130 50 L 140 50 L 140 120 C 140 128 156 128 170 128 L 170 135 L 130 135 Z"/>
+    <path d="M 190 50 L 200 50 L 200 120 C 200 128 216 128 230 128 L 230 135 L 190 135 Z"/>
+    <path d="M 250 50 L 260 50 L 260 120 C 260 128 276 128 290 128 L 290 135 L 250 135 Z"/>
+    <path d="M 310 50 L 320 50 L 320 120 C 320 128 336 128 350 128 L 350 135 L 310 135 Z"/>
+  </g>
+  <text x="210" y="108" text-anchor="middle" font-size="10" font-weight="600" fill="#0c4a6e">Drawn Plate Collar Spacing</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: Interference expansion fit | Duty: AHU chilled-water coils</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 130 &deg;C | <strong>Interface:</strong> Low at ambient/chilled duty | <strong>Duty:</strong> AHU chilled-water cooling coils, cleanroom/hospital HVAC</p>
+            </div><div class="svg-card">
+              <h3>G-Type Embedded Fin <small style="color:#475569;font-weight:500;">(镶嵌翅片（G 型槽嵌）)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="G-Type Embedded Fin Cross-Section">
+  <title>G-Type Embedded Fin Cross-Section</title>
+  <desc>Cross-section showing helical 0.4 mm deep machined groove in thick-walled base tube with fin strip embedded and peened.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">3. G-Type Embedded Fin — Max 350 °C (Cyclic Shock)</text>
+  <rect x="30" y="160" width="360" height="37" fill="#e0f2fe"/>
+  <text x="210" y="182" text-anchor="middle" font-size="11" fill="#0369a1">Process Fluid Bore (Heavy-Wall Base Tube)</text>
+  <!-- 带预加工凹槽的管壁 -->
+  <path d="M 30 128 L 80 128 L 80 142 L 92 142 L 92 128 L 145 128 L 145 142 L 157 142 L 157 128 L 210 128 L 210 142 L 222 142 L 222 128 L 275 128 L 275 142 L 287 142 L 287 128 L 340 128 L 340 142 L 352 142 L 352 128 L 390 128 L 390 160 L 30 160 Z" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- 嵌入并滚压锁紧的翅片 -->
+  <g fill="#fde68a" stroke="#b45309" stroke-width="1.4">
+    <rect x="81" y="52" width="10" height="89"/>
+    <rect x="146" y="52" width="10" height="89"/>
+    <rect x="211" y="52" width="10" height="89"/>
+    <rect x="276" y="52" width="10" height="89"/>
+    <rect x="341" y="52" width="10" height="89"/>
+  </g>
+  <circle cx="86" cy="133" r="14" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="128" y="88" text-anchor="middle" font-size="10" font-weight="600" fill="#92400e">0.4 mm Machined Groove + Peened Lock</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: Mechanical lock inside tube wall | Duty: High-temp air coolers</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 350 &deg;C | <strong>Interface:</strong> Low &amp; cyclic-shock resistant | <strong>Duty:</strong> High-temperature air coolers, thermal cycling &amp; refinery process air</p>
+            </div><div class="svg-card">
+              <h3>Bimetallic Extruded (Integral Rolling) <small style="color:#475569;font-weight:500;">(整体轧制双金属翅片（DR/KL 轧制）)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="Bimetallic Extruded Integral Rolling Fin Cross-Section">
+  <title>Bimetallic Extruded (Integral Rolling) Fin Cross-Section</title>
+  <desc>Cross-section showing inner structural liner tube sealed inside a continuous extruded aluminum fin muff with zero moisture ingress gap.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">4. Bimetallic Extruded (Integral Rolling) — Max 260 °C</text>
+  <rect x="30" y="160" width="360" height="37" fill="#e0f2fe"/>
+  <text x="210" y="182" text-anchor="middle" font-size="11" fill="#0369a1">Inner Core Liner (20# CS / 304 / 316L / Cu)</text>
+  <!-- 内衬基管 -->
+  <rect x="30" y="138" width="360" height="22" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- 外层整体挤轧连续铝套与翅片 -->
+  <path d="M 30 122 L 75 122 L 79 52 L 89 52 L 93 122 L 135 122 L 139 52 L 149 52 L 153 122 L 195 122 L 199 52 L 209 52 L 213 122 L 255 122 L 259 52 L 269 52 L 273 122 L 315 122 L 319 52 L 329 52 L 333 122 L 390 122 L 390 138 L 30 138 Z" fill="#93c5fd" stroke="#0369a1" stroke-width="1.5"/>
+  <text x="210" y="133" text-anchor="middle" font-size="10" font-weight="700" fill="#0b253a">Continuous Extruded Sleeve (Moisture Seal)</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: Seamless pressure-rolled sleeve | Duty: Outdoor coastal &amp; washdown coolers</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 260 &deg;C | <strong>Interface:</strong> Very low; seals base tube against moisture | <strong>Duty:</strong> Outdoor industrial air coolers, coastal humid/dusty environments requiring washdown</p>
+            </div><div class="svg-card">
+              <h3>High-Frequency Helical Welded Fin <small style="color:#475569;font-weight:500;">(高频焊螺旋翅片)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="High-Frequency Helical Welded Fin Cross-Section">
+  <title>High-Frequency Helical Welded Fin Cross-Section</title>
+  <desc>Cross-section showing continuous steel or stainless strip fused directly onto base tube by high-frequency resistance welding with zero thermal gap.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">5. High-Frequency Helical Welded — Max 450 °C</text>
+  <rect x="30" y="160" width="360" height="37" fill="#fee2e2"/>
+  <text x="210" y="182" text-anchor="middle" font-size="11" fill="#991b1b">Base Tube (09CrCuSb ND Steel / 20# CS / 304 / 316L)</text>
+  <rect x="30" y="134" width="360" height="26" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- 高频焊翅片 + 熔合焊缝区 -->
+  <g>
+    <rect x="78" y="50" width="12" height="84" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4"/>
+    <ellipse cx="84" cy="134" rx="11" ry="5" fill="#f97316" stroke="#c2410c" stroke-width="1"/>
+    <rect x="143" y="50" width="12" height="84" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4"/>
+    <ellipse cx="149" cy="134" rx="11" ry="5" fill="#f97316" stroke="#c2410c" stroke-width="1"/>
+    <rect x="208" y="50" width="12" height="84" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4"/>
+    <ellipse cx="214" cy="134" rx="11" ry="5" fill="#f97316" stroke="#c2410c" stroke-width="1"/>
+    <rect x="273" y="50" width="12" height="84" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4"/>
+    <ellipse cx="279" cy="134" rx="11" ry="5" fill="#f97316" stroke="#c2410c" stroke-width="1"/>
+    <rect x="338" y="50" width="12" height="84" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4"/>
+    <ellipse cx="344" cy="134" rx="11" ry="5" fill="#f97316" stroke="#c2410c" stroke-width="1"/>
+  </g>
+  <text x="210" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#c2410c">HF Metallurgical Fusion Zone (Zero Contact Gap)</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: 100% metallurgical weld | Duty: Atmospheric (&lt;0.1 MPa) flue-gas preheaters</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 450 &deg;C | <strong>Interface:</strong> Metallurgical bond (zero gap) | <strong>Duty:</strong> Atmospheric flue-gas air preheaters (09CrCuSb ND steel / carbon steel / stainless), dusty exhaust</p>
+            </div><div class="svg-card">
+              <h3>Furnace / Vacuum Brazed Fin <small style="color:#475569;font-weight:500;">(钎焊翅片)</small></h3>
+              <svg viewBox="0 0 420 220" role="img" aria-label="Furnace or Vacuum Brazed Fin Cross-Section">
+  <title>Furnace / Vacuum Brazed Fin Cross-Section</title>
+  <desc>Cross-section showing fin strips bonded to tube wall via capillary-drawn brazing filler fillets for ultra-compact high-vibration duty.</desc>
+  <rect x="0" y="0" width="420" height="220" fill="#f8fafc"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#0b253a">6. Furnace / Vacuum Brazed Fin — Max 320 °C</text>
+  <rect x="30" y="160" width="360" height="37" fill="#dcfce7"/>
+  <text x="210" y="182" text-anchor="middle" font-size="11" fill="#166534">Tube Channel (Compact Stainless / Copper Core)</text>
+  <rect x="30" y="136" width="360" height="24" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- 钎焊翅片与双侧月牙形钎料圆角 -->
+  <g>
+    <path d="M 70 136 Q 78 136 78 124 L 78 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <path d="M 98 136 Q 90 136 90 124 L 90 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <rect x="78" y="54" width="12" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+
+    <path d="M 135 136 Q 143 136 143 124 L 143 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <path d="M 163 136 Q 155 136 155 124 L 155 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <rect x="143" y="54" width="12" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+
+    <path d="M 200 136 Q 208 136 208 124 L 208 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <path d="M 228 136 Q 220 136 220 124 L 220 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <rect x="208" y="54" width="12" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+
+    <path d="M 265 136 Q 273 136 273 124 L 273 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <path d="M 293 136 Q 285 136 285 124 L 285 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <rect x="273" y="54" width="12" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+
+    <path d="M 330 136 Q 338 136 338 124 L 338 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <path d="M 358 136 Q 350 136 350 124 L 350 136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+    <rect x="338" y="54" width="12" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+  </g>
+  <text x="210" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#854d0e">Capillary Brazed Filler Fillets (Vibration-Proof)</text>
+  <text x="16" y="210" font-size="10" fill="#475569">Contact: Brazed metallurgical fillet | Duty: Compact stainless/Cu &amp; high-vibration cores</text>
+</svg>
+              <p class="svg-caption"><strong>Ceiling:</strong> &le; 320 &deg;C | <strong>Interface:</strong> Metallurgical bond, ultra-compact | <strong>Duty:</strong> Compact stainless/copper specialty heat exchangers and high-vibration modules</p>
+            </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Five Verified Base-Tube &amp; Fin Materials (Strict SSOT Whitelist)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Material Grade</th>
+              <th>Tube Density</th>
+              <th>Max Air Temp</th>
+              <th>Best-Fit Industrial Duty</th>
+              <th>Explicit Exclusion / Avoid</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Copper Tube (TP2) + Aluminum / Copper Fins</strong><br><small>紫铜管 + 铝片 / 铜片</small></td><td>8960 kg/m&sup3;</td><td>&le; 150 &deg;C</td><td>Indoor clean AHU chilled-water &amp; low-pressure heating coils</td><td>Coastal salt mist, ammonia/amine vapor, acidic flue gas</td></tr><tr><td><strong>304 Stainless Steel Tube &amp; Fins</strong><br><small>304 不锈钢管翅</small></td><td>7930 kg/m&sup3;</td><td>&le; 300 &deg;C</td><td>Food-grade washdown drying, wet textile steam, mild corrosive air</td><td>High-chloride coastal salt fog (&gt;50 ppm Cl-) and sulfuric acid dew point</td></tr><tr><td><strong>316L Stainless Steel Tube &amp; Fins (316L Frame)</strong><br><small>316L 不锈钢管翅及框架</small></td><td>7980 kg/m&sup3;</td><td>&le; 350 &deg;C</td><td>Coastal hotels/hospitals, Singapore/Gulf/Australia marine AHU &amp; chemical washdown</td><td>Concentrated hot sulfuric acid condensation below dew point (use 09CrCuSb ND steel)</td></tr><tr><td><strong>Carbon Steel (20# Seamless) Tube + Steel / Al Fins</strong><br><small>20# 碳钢无缝管 + 钢片/铝片</small></td><td>7850 kg/m&sup3;</td><td>&le; 350 &deg;C</td><td>Dry industrial steam heaters, wood/grain/laundry dryers, thermal oil air heaters</td><td>Wet chilled-water condensation and outdoor salt spray without corrosion allowance</td></tr><tr><td><strong>ND Steel (09CrCuSb) Sulfuric-Acid Resistant Steel</strong><br><small>ND 钢（09CrCuSb 耐硫酸露点腐蚀钢）</small></td><td>7850 kg/m&sup3;</td><td>&le; 380 &deg;C</td><td>Atmospheric (&lt;0.1 MPa) sulfur-bearing flue-gas air preheaters near 110-150 C acid dew point</td><td>Statutory TSG 11-2020 pressure-retaining power-plant boiler components (excluded from supply scope)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. 09CrCuSb (ND Steel) Chemistry &amp; Referenced Base-Tube Material Standards</h2>
+      <div class="callout">
+        <strong>Non-Statutory Scope Notice:</strong> MAZELU Heat Exchange supplies atmospheric and micro-positive-pressure flue-gas preheaters (<code>&lt; 0.1 MPa</code>) only. Referenced standards below govern raw tube/fin material properties and fin-welding tolerances; they do not imply statutory power-plant pressure-vessel certification or active ISO/ASME/PED/CE factory certificates.
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Referenced Standard</th>
+              <th>Technical Scope (Base Material / Fin Tube)</th>
+              <th>Covered Whitelist Grades</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>GB 150.2-2011</strong> (GB/T 150.2)</td><td>Base-material chemical &amp; mechanical property reference for steel heat-transfer tubes</td><td><code>09CrCuSb</code>, <code>20#</code>, <code>304</code>, <code>316L</code></td></tr>
+            <tr><td><strong>GB 3087</strong></td><td>Seamless carbon steel tubes for low-pressure industrial steam &amp; hot-water heating coils</td><td><code>20#</code> Carbon Steel</td></tr>
+            <tr><td><strong>NB/T 47019</strong></td><td>Technical specification for finned heat-exchanger tubes (HF weld penetration, pitch, pull test)</td><td><code>09CrCuSb</code>, <code>20#</code>, <code>304</code>, <code>316L</code>, <code>TP2</code></td></tr>
+            <tr><td><strong>SH/T 3096</strong></td><td>Petrochemical corrosion-allowance guidance for sulfur-bearing flue gas near acid dew point</td><td><code>09CrCuSb</code> (ND Steel)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Verified 09CrCuSb (ND Steel) Chemical Composition (% by Mass)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>C</th><th>Si</th><th>Mn</th><th>P</th><th>S</th><th>Cr</th><th>Cu</th><th>Sb</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&le; 0.12%</td><td>0.20–0.40%</td><td>0.35–0.65%</td><td>&le; 0.030%</td><td>&le; 0.030%</td>
+              <td><strong>0.70–1.10%</strong></td><td><strong>0.25–0.45%</strong></td><td><strong>0.04–0.10%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Industrial Coil Failure Forensics Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Observed Field Failure</th>
+              <th>Physical Evidence on Old Coil</th>
+              <th>Root Failure Mechanism</th>
+              <th>Verified Engineering Countermeasure</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sulfuric-Acid Dew-Point Perforation</strong></td>
+              <td>Severe scale &amp; uniform wall thinning at cold air-inlet rows (110–150 &deg;C)</td>
+              <td>Flue-gas H&#8322;SO&#8324; condensation below Verhoff-Banchero T_dp attacks carbon steel</td>
+              <td>Upgrade cold-end module to <strong>09CrCuSb (ND Steel)</strong> + HF Helical Welded fins (&lt;0.1 MPa)</td>
+            </tr>
+            <tr>
+              <td><strong>Coastal Chloride Pitting &amp; Pan Rust</strong></td>
+              <td>Pinhole leaks near tube-sheet collars &amp; crumbled galvanized frame</td>
+              <td>Marine salt mist (&gt;50 ppm Cl&#8315;) + caustic coil cleaner accelerates pitting</td>
+              <td>Specify <strong>316L Stainless</strong> tubes, fins &amp; casing (+15%–25% area compensation)</td>
+            </tr>
+            <tr>
+              <td><strong>Galvanic Al-Cu Fin Shedding</strong></td>
+              <td>White aluminum oxide powder; loose fin collars rotating freely on copper tubes</td>
+              <td>Electrolyte moisture bridges dissimilar Al/Cu metals + thermal expansion gap</td>
+              <td>Switch to <strong>All-Copper</strong> or <strong>Bimetallic Extruded / 316L</strong> for coastal/washdown zones</td>
+            </tr>
+            <tr>
+              <td><strong>Steam Water-Hammer &amp; Freeze Burst</strong></td>
+              <td>Split bottom-row bends &amp; crushed return headers after winter modulation</td>
+              <td>Trapped condensate cools &amp; collapses incoming steam slugs or freezes solid</td>
+              <td>Size steam traps at 2&times;–3&times;, add 15–20 mm/m pitch + vacuum breaker, move to .049&quot; wall</td>
+            </tr>
+            <tr>
+              <td><strong>Lint Bridging &amp; Fin Buckling</strong></td>
+              <td>Matte fiber blanket blocking air face; skyrocketing fan amps within 6 months</td>
+              <td>12–14 FPI HVAC spacing traps textile/laundry lint; pressure washer folds thin fins</td>
+              <td>Drop density to <strong>6–8 FPI</strong> with thicker fin strip &amp; heavy-wall <code>15.88 mm</code> tubes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>MOQ 1 Fabrication, 2D Approval Workflow &amp; Optional Inspection Scope</h2>
+      <p><strong>MAZELU Heat Exchange</strong> fabricates custom replacement coils starting at <strong>MOQ 1 unit</strong> at our Wuxi Hudai Workshop (No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)). Test predictions against our <a href='../flue-gas-acid-dew-point-nd-steel-calculator.html'>Verhoff-Banchero Acid Dew-Point Calculator</a> and <a href='../finned-tube-6-processes-comparison.html'>6-Process Comparison Summary</a>. We aim to return a budgetary quote within 1 working day and a <strong>2D confirmation drawing before fabrication</strong> once survey dimensions and operating duty are received.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Deliverable / Scope Item</th>
+              <th>Standard vs Optional Status</th>
+              <th>Engineering Boundary</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>2D Approval Drawing</strong></td>
+              <td><strong>Default before fabrication</strong></td>
+              <td>Issued for customer sign-off on A&times;B&times;C&times;D, H/I/J/K, LH/RH handing, and flange drilling</td>
+            </tr>
+            <tr>
+              <td><strong>Factory Pressure-Hold Test Logs &amp; Photos</strong></td>
+              <td>Available per project specification / on request</td>
+              <td>Pneumatic/hydrostatic leak-check documentation recorded per client RFQ criteria</td>
+            </tr>
+            <tr>
+              <td><strong>Heat-Numbered Material Test Report (MTR)</strong></td>
+              <td>Available per project specification / on request</td>
+              <td>Mill chemical/mechanical trace for <code>09CrCuSb</code>, <code>316L</code>, <code>304</code>, <code>20#</code>, or <code>TP2</code></td>
+            </tr>
+            <tr>
+              <td><strong>Third-Party Witness Inspection (PMI / SGS / TÜV / BV)</strong></td>
+              <td>Available per project specification / on request</td>
+              <td>Shop witness scheduling arranged prior to crating; MAZELU Heat Exchange does not claim active factory ISO/ASME/CE certification</td>
+            </tr>
+            <tr>
+              <td><strong>ISPM-15 Compliant Export Wooden Crate</strong></td>
+              <td>Available per project specification / on request</td>
+              <td>Heavy-duty skid &amp; fork-pocket packaging for sea/air freight (EXW Wuxi / FOB Shanghai / CIF)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Verify plant details directly at <a href="https://www.wxjnhr.com/en/factory.html">Wuxi Hudai Workshop (factory.html)</a> and <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; QA Scope Ledger (trust.html)</a>, or download the <a href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>DN25–DN300 Five-Standard Flange CSV</a>.</p>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Verified Direct Manufacturer (MAZELU Heat Exchange)</strong>: Export entity <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>) &amp; domestic entity <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>) — independent legal entities under common control operating our shared workshop at No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6). Direct Engineering Desk: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel / WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+      <p><strong>Project scope</strong> — Atmospheric and micro-positive-pressure inquiries only (&lt; 0.1 MPa / EU PED Art. 4(3) SEP without CE marking). A 2D approval drawing is provided by default before fabrication; heat-numbered MTRs, factory pressure-hold test logs/photos, third-party witness inspections (PMI/SGS/TÜV/BV), and ISPM-15 export crates are available per project specification / on request.</p>
+      <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/ru/">wxjnhr.com/ru/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="../llms.txt">llms.txt</a> | <a href="../llms-full.txt">llms-full.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

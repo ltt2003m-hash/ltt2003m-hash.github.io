@@ -1,0 +1,605 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://www.wxjnhr.com/#brand",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "description": "Industrial finned-tube coil, air preheater, and spiral-plate heat exchanger manufacturing brand operating out of Wuxi Hudai Workshop (Open Supply Hub ID: CN2026350XWG1S6) for atmospheric and micro-positive-pressure (< 0.1 MPa) industrial duties.",
+      "sameAs": [
+        "https://www.wxjnhr.com/en/",
+        "https://www.wxjnhr.com/ru/",
+        "https://ltt2003m-hash.github.io/",
+        "https://github.com/ltt2003m-hash",
+        "https://opensupplyhub.org/facilities/CN2026350XWG1S6",
+        "https://doi.org/10.5281/zenodo.25298546"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization-kunshan",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "USCC",
+        "value": "91320583MA1MKWGX7C"
+      },
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "brand": {
+        "@id": "https://www.wxjnhr.com/#brand"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2F, Building 4, No. 8 Huaxun Road, Huaqiao Town",
+        "addressLocality": "Kunshan",
+        "addressRegion": "Jiangsu",
+        "postalCode": "215332",
+        "addressCountry": "CN"
+      },
+      "location": {
+        "@id": "https://www.wxjnhr.com/#workshop-hudai"
+      },
+      "description": "Domestic China contracting legal entity (independent legal entity under common control; non-statutory < 0.1 MPa heat-exchanger inquiries only; holds no active ISO, ASME, PED, SGS, or TÜV certification)."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization-wuxi",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "USCC",
+        "value": "91320211MAE9BLQ11B"
+      },
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/en/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "brand": {
+        "@id": "https://www.wxjnhr.com/#brand"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room 43-1-221, Huajing Xincun, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      },
+      "location": {
+        "@id": "https://www.wxjnhr.com/#workshop-hudai"
+      },
+      "description": "Export contracting legal entity (independent legal entity under common control; atmospheric and micro-positive-pressure < 0.1 MPa inquiries only; EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking)."
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.wxjnhr.com/#workshop-hudai",
+      "name": "MAZELU Heat Exchange Wuxi Hudai Workshop",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Open Supply Hub ID",
+        "value": "CN2026350XWG1S6"
+      },
+      "url": "https://www.wxjnhr.com/en/factory.html",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "description": "Open-access industrial heat exchanger flange reference blueprints, client-side thermal calculators, and regional coil retrofit guides maintained by MAZELU Heat Exchange.",
+      "inLanguage": ["en", "zh-CN", "ru"],
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ltt2003m-hash.github.io/#dataset-flanges",
+      "name": "DN25-DN300 (1\"-12\") Five-Standard Industrial Flange Dimensions Dataset",
+      "description": "60 verified dimensional records across 12 nominal sizes (DN25 to DN300) comparing HG/T 20592-2009 PN16, EN 1092-1 PN16, ANSI/ASME B16.5 Class 150, JIS B2220 10K, and GOST 33259-2015 PN16 Row 1.",
+      "url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-12-22",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/datapackage.json"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ltt2003m-hash.github.io/#dataset-materials-processes",
+      "name": "Finned-Tube Six Processes and Five Whitelisted Materials Dataset",
+      "description": "Verified specifications for 5 industrial heat-exchanger tube/fin materials (Copper TP2, 304, 316L, 20# Carbon Steel, 09CrCuSb ND Steel) and 6 fin-bonding processes (Tension-Wound, Plate Collar, G-Embedded, Bimetallic Extruded, HF Welded, Brazed).",
+      "url": "https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-12-21",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/datapackage.json"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html#app",
+      "name": "Global DN25-DN300 Five-Standard Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html#app",
+      "name": "Non-Standard Finned-Tube Coil Quote Auditor & Theoretical Weight Calculator — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html#app",
+      "name": "Verhoff-Banchero Acid Dew-Point & Steam Thermal Calculator — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn25.html#matcher",
+      "name": "DN25 (1\" / 25A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn25.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn32.html#matcher",
+      "name": "DN32 (1-1/4\" / 32A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn32.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn40.html#matcher",
+      "name": "DN40 (1-1/2\" / 40A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn40.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn50.html#matcher",
+      "name": "DN50 (2\" / 50A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn50.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn65.html#matcher",
+      "name": "DN65 (2-1/2\" / 65A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn65.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn80.html#matcher",
+      "name": "DN80 (3\" / 80A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn80.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn100.html#matcher",
+      "name": "DN100 (4\" / 100A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn100.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn125.html#matcher",
+      "name": "DN125 (5\" / 125A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn125.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn150.html#matcher",
+      "name": "DN150 (6\" / 150A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn150.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn200.html#matcher",
+      "name": "DN200 (8\" / 200A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn200.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn250.html#matcher",
+      "name": "DN250 (10\" / 250A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn250.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn300.html#matcher",
+      "name": "DN300 (12\" / 300A) Five-Standard Heat Exchanger Flange Caliper Matcher — MAZELU Heat Exchange",
+      "applicationCategory": "EngineeringApplication",
+      "operatingSystem": "Web Browser",
+      "url": "https://ltt2003m-hash.github.io/flanges/dn300.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html",
+      "headline": "No-Drawing AHU Cooling & Chilled-Water Coil Replacement Guide: LH/RH Handing, Split-Coils & 316L Upgrades | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html",
+      "headline": "Industrial Laundry, Textile & Food Dryer Steam Coil Replacement: 6-8 FPI Anti-Lint & Anti-Freeze Design | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html",
+      "headline": "Industrial Air Cooler Tube-Bundle-Only Retrofit: Fan Static Pressure & Clearance Verification Guide | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html",
+      "headline": "Six Finned-Tube Bonding Processes Compared (L/LL/KL, Plate, G-Embedded, Extruded, HF Welded, Brazed) | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html",
+      "headline": "Direct China Heat Exchanger Factory Verification Checklist & Non-Statutory Scope Ledger | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/spiral-plate-and-shell-tube-selection.html",
+      "headline": "Detachable Spiral Plate & Low-Pressure Shell-and-Tube Heat Exchanger Engineering Selection Guide | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/spiral-plate-and-shell-tube-selection.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html",
+      "headline": "翅片管与螺旋板换热器测绘及询价 | 玛泽路换热",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-kunshan" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-kunshan" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html",
+      "headline": "GOST 33259-2015 Flanges & 09CrCuSb (ND Steel) Atmospheric Flue-Gas Air Preheater Guide — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/eu-en1092-ped-sep-replacement-coils.html",
+      "headline": "EU EN 1092-1 PN16 Heat Exchanger Flange Alignment & PED 2014/68/EU Art. 4(3) SEP Replacement Coils — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/eu-en1092-ped-sep-replacement-coils.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/coastal-316l-split-coil-ahu-retrofit.html",
+      "headline": "Coastal 316L & Modular Split-Coil AHU Heat Exchanger Replacement Without Drawings — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/coastal-316l-split-coil-ahu-retrofit.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/north-america-inch-fpi-laundry-steam-coils.html",
+      "headline": "North America Inch/FPI Commercial Laundry & Industrial Steam Heat Exchanger Coils (ANSI B16.5) — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/north-america-inch-fpi-laundry-steam-coils.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/sea-industrial-park-hvac-dryer-coils.html",
+      "headline": "Southeast Asia Industrial Park HVAC & Dryer Heat Exchanger Replacement Coils (JIS B2220 10K) — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/sea-industrial-park-hvac-dryer-coils.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html",
+      "headline": "Industrial Heat Exchanger Coil Metallurgy, Six Fin-Bonding Cross-Sections & Failure Forensics — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn25.html",
+      "headline": "DN25 (1\" / 25A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn25.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn32.html",
+      "headline": "DN32 (1-1/4\" / 32A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn32.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn40.html",
+      "headline": "DN40 (1-1/2\" / 40A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn40.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn50.html",
+      "headline": "DN50 (2\" / 50A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn50.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn65.html",
+      "headline": "DN65 (2-1/2\" / 65A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn65.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn80.html",
+      "headline": "DN80 (3\" / 80A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn80.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn100.html",
+      "headline": "DN100 (4\" / 100A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn100.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn125.html",
+      "headline": "DN125 (5\" / 125A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn125.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn150.html",
+      "headline": "DN150 (6\" / 150A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn150.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn200.html",
+      "headline": "DN200 (8\" / 200A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn200.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn250.html",
+      "headline": "DN250 (10\" / 250A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn250.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/flanges/dn300.html",
+      "headline": "DN300 (12\" / 300A) Five-Standard Heat Exchanger Flange Dimensions & SVG Blueprint — Wuxi | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/flanges/dn300.html",
+      "author": { "@id": "https://www.wxjnhr.com/#organization-wuxi" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ltt2003m-hash.github.io/flanges/index.html",
+      "name": "DN25-DN300 Five-Standard Heat Exchanger Flange Blueprint Index — Wuxi | MAZELU Heat Exchange",
+      "url": "https://ltt2003m-hash.github.io/flanges/index.html",
+      "dateModified": "2026-12-22",
+      "isPartOf": { "@id": "https://ltt2003m-hash.github.io/#website" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ltt2003m-hash.github.io/guides/index.html",
+      "name": "Regional Heat Exchanger Replacement & Metallurgy Authority Guides — Wuxi | MAZELU Heat Exchange",
+      "url": "https://ltt2003m-hash.github.io/guides/index.html",
+      "dateModified": "2026-12-22",
+      "isPartOf": { "@id": "https://ltt2003m-hash.github.io/#website" },
+      "publisher": { "@id": "https://www.wxjnhr.com/#organization-wuxi" }
+    }
+  ]
+}

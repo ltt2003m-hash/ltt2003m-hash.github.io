@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Теплообменник 09CrCuSb (ND сталь) и фланцы ГОСТ 33259-2015 Ряд 1 (DN100: 215 мм) | Heat Exchanger Replacement &amp; Custom Flange Survey — Wuxi | MAZELU Heat Exchange</title>
+  <meta name="description" content="Инженерное руководство MAZELU Heat Exchange (Уси, Худай) по подбору и замене атмосферных (&lt;0.1 МПа) подогревателей дымовых газов из стали 09CrCuSb (ND Steel) и сверке фланцев ГОСТ 33259-2015 Ряд 1 против EN 1092-1.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.9rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.88rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main {
+  padding: 26px 20px 56px;
+}
+.breadcrumb {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: var(--brand); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 22px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.72rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0 0;
+  font-size: 0.97rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.06rem; color: var(--brand); margin: 16px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 15px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+}
+.svg-card h3 { margin: 0 0 8px; font-size: 1.02rem; color: #0b253a; }
+.svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.86rem; color: var(--muted); margin: 8px 0 0; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+.info-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  font-size: 0.92rem;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Теплообменник 09CrCuSb (ND сталь) и фланцы ГОСТ 33259-2015 Ряд 1 (DN100: 215 мм) | Heat Exchanger Replacement & Custom Flange Survey — Wuxi | MAZELU Heat Exchange",
+      "name": "Теплообменник 09CrCuSb (ND сталь) и фланцы ГОСТ 33259-2015 Ряд 1 (DN100: 215 мм) | Heat Exchanger Replacement & Custom Flange Survey — Wuxi | MAZELU Heat Exchange",
+      "description": "Инженерное руководство MAZELU Heat Exchange (Уси, Худай) по подбору и замене атмосферных (<0.1 МПа) подогревателей дымовых газов из стали 09CrCuSb (ND Steel) и сверке фланцев ГОСТ 33259-2015 Ряд 1 против EN 1092-1.",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html"
+    },
+    {
+      "@type": "Dataset",
+      "name": "MAZELU Heat Exchange Five-Standard Flange & Six-Process Engineering Datasets",
+      "description": "Open engineering datasets for DN25-DN300 five-standard flanges and 6 fin-bonding processes x 5 verified materials.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="../index.html">Hub</a>
+        <a href="index.html">Regional &amp; Metallurgy Guides</a>
+        <a href="../dn25-dn300-five-standard-flange-chart.html">DN25-DN300 Flanges</a>
+        <a href="../flue-gas-acid-dew-point-nd-steel-calculator.html">Acid Dew-Point / ND Steel</a>
+        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
+        <a href="../zh-industrial-coil-engineering-hub.html">中文</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="breadcrumb">
+      <a href="../index.html">Engineering Hub</a> &rsaquo;
+      <a href="index.html">Guides</a> &rsaquo;
+      <span>GOST 33259 &amp; 09CrCuSb (RU)</span>
+    </div>
+
+    <div class="hero">
+      <div class="meta-bar">
+        <span>Производитель: <strong>MAZELU Heat Exchange</strong></span>
+        <span>Обновлено: <time datetime="2026-12-22">2026-12-22</time></span>
+        <span>Площадка: Wuxi Hudai, Китай (<code>CN2026350XWG1S6</code>)</span>
+        <span>Прямой контакт: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+      </div>
+      <h1>Теплообменник дымовых газов из стали 09CrCuSb (ND Steel) и фланцы ГОСТ 33259-2015 Ряд 1 (DN100: 215 мм против EN 220 мм)</h1>
+      <div class="bluf-box">
+        <strong>Краткий инженерный ответ (BLUF):</strong> <strong>MAZELU Heat Exchange</strong> (производственная площадка Wuxi Hudai, Китай) изготавливает нестандартные модули замены (custom replacement heat exchanger &amp; flange survey without drawings, от 1 единицы) для атмосферных (&lt; 0.1 МПа) подогревателей дымовых газов в зоне сернокислотной точки росы <strong>110–150 &deg;C</strong>. При замене по чертежам РФ и СНГ обязательно проверяйте наружный диаметр фланцев <strong>ГОСТ 33259-2015 (Ряд 1, PN16)</strong>: на DN32–DN200 он ровно на <strong>5 мм меньше</strong> европейского EN 1092-1 (на <strong>DN100: 215 мм против 220 мм</strong> при одинаковом PCD 180 мм), что критично при плотной стыковке к корпусу и обвязке.
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.wxjnhr.com/en/equipment/fgc.html">Серия рекуператоров дымовых газов (FGC Series)</a>
+        <a class="btn btn-outline" href="https://www.wxjnhr.com/en/news/nd-steel-09crcusb-flue-gas-heat-exchanger.html">Технический обзор 09CrCuSb (ND Steel)</a>
+        <a class="btn btn-wa" href="https://www.wxjnhr.com/ru/">Официальный сайт MAZELU Heat Exchange (RU)</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>1. Сверка фланцев ГОСТ 33259-2015 PN16 (Ряд 1) против EN 1092-1 / HG/T 20592</h2>
+      <p>Начиная с диаметра <strong>DN32 по DN200</strong>, фланцы исполнения Ряд 1 (Type 01/11) по стандарту <strong>ГОСТ 33259-2015 PN16</strong> сохраняют общий диаметр центров болтовых отверстий (PCD) и число болтов с европейским <strong>EN 1092-1 PN16</strong> (и китайским HG/T 20592-2009), но имеют уменьшенный наружный диаметр D (-5 мм). На <strong>DN100</strong> это дает <strong>215 мм против 220 мм</strong>. Если ответный фланец установлен впритык к обечайке или теплоизоляции, ошибочная поставка диска 220 мм мешает сборке болтового стыка.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ду (DN)</th>
+              <th>ГОСТ 33259-2015 PN16 Ряд 1 OD</th>
+              <th>EN 1092-1 / HG/T 20592 OD</th>
+              <th>Разница OD (&Delta;)</th>
+              <th>PCD (ГОСТ / EN)</th>
+              <th>Болты и отверстия</th>
+              <th>Справка: ANSI B16.5 Class 150</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>DN25</strong> (1")</td><td>115 мм</td><td>115 мм</td><td>0 мм (совпадает)</td><td>85 мм</td><td>4 &times; &Oslash;14 мм</td><td>108 мм / PCD 79.4 мм (4 отв.)</td></tr><tr><td><strong>DN32</strong> (1-1/4")</td><td>135 мм</td><td>140 мм</td><td>-5 мм</td><td>100 мм</td><td>4 &times; &Oslash;18 мм</td><td>117.5 мм / PCD 88.9 мм (4 отв.)</td></tr><tr><td><strong>DN40</strong> (1-1/2")</td><td>145 мм</td><td>150 мм</td><td>-5 мм</td><td>110 мм</td><td>4 &times; &Oslash;18 мм</td><td>127 мм / PCD 98.4 мм (4 отв.)</td></tr><tr><td><strong>DN50</strong> (2")</td><td>160 мм</td><td>165 мм</td><td>-5 мм</td><td>125 мм</td><td>4 &times; &Oslash;18 мм</td><td>152.4 мм / PCD 120.7 мм (4 отв.)</td></tr><tr class="highlight-row"><td><strong>DN65</strong> (2-1/2")</td><td>180 мм</td><td>185 мм</td><td>-5 мм</td><td>145 мм</td><td>4 &times; &Oslash;18 мм</td><td>177.8 мм / PCD 139.7 мм (4 отв.)</td></tr><tr><td><strong>DN80</strong> (3")</td><td>195 мм</td><td>200 мм</td><td>-5 мм</td><td>160 мм</td><td>8 &times; &Oslash;18 мм</td><td>190.5 мм / PCD 152.4 мм (4 отв.)</td></tr><tr class="highlight-row"><td><strong>DN100</strong> (4")</td><td>215 мм</td><td>220 мм</td><td>-5 мм</td><td>180 мм</td><td>8 &times; &Oslash;18 мм</td><td>228.6 мм / PCD 190.5 мм (8 отв.)</td></tr><tr><td><strong>DN125</strong> (5")</td><td>245 мм</td><td>250 мм</td><td>-5 мм</td><td>210 мм</td><td>8 &times; &Oslash;18 мм</td><td>254 мм / PCD 215.9 мм (8 отв.)</td></tr><tr class="highlight-row"><td><strong>DN150</strong> (6")</td><td>280 мм</td><td>285 мм</td><td>-5 мм</td><td>240 мм</td><td>8 &times; &Oslash;22 мм</td><td>279.4 мм / PCD 241.3 мм (8 отв.)</td></tr><tr class="highlight-row"><td><strong>DN200</strong> (8")</td><td>335 мм</td><td>340 мм</td><td>-5 мм</td><td>295 мм</td><td>12 &times; &Oslash;22 мм</td><td>342.9 мм / PCD 298.5 мм (8 отв.)</td></tr><tr><td><strong>DN250</strong> (10")</td><td>405 мм</td><td>405 мм</td><td>0 мм (совпадает)</td><td>355 мм</td><td>12 &times; &Oslash;26 мм</td><td>406.4 мм / PCD 362 мм (12 отв.)</td></tr><tr><td><strong>DN300</strong> (12")</td><td>460 мм</td><td>460 мм</td><td>0 мм (совпадает)</td><td>410 мм</td><td>12 &times; &Oslash;26 мм</td><td>482.6 мм / PCD 431.8 мм (12 отв.)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Скачать полный 60-строчный эталон 5 стандартов: <a href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>global_flange_dimensions_dn25_dn300_5std.csv</a> | <a href="../dn25-dn300-five-standard-flange-chart.html">Интерактивный калькулятор фланцев DN25–DN300</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Справочные стандарты на трубы и прокат (только базовые материалы, &lt; 0.1 МПа)</h2>
+      <div class="callout">
+        <strong>Граница применения и соответствия:</strong> MAZELU Heat Exchange поставляет исключительно атмосферные и слабонапорные (&lt; 0.1 МПа) теплообменники и рекуперативные секции для сушильных печей, окрасочных камер и промышленных газоходов. Мы <strong>не</strong> производим сосуды под высоким давлением, <strong>не</strong> заявляем действующих сертификатов ISO/ASME/PED/CE и <strong>не</strong> работаем с запрещенными марками стали. Стандарты ниже приведены исключительно как нормативы на исходную бесшовную трубу и металлопрокат.
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Нормативный стандарт</th>
+              <th>Область нормирования</th>
+              <th>Применяемые марки из белого списка</th>
+              <th>Инженерное примечание для ТЗ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GB 150.2-2011</strong> (GB/T 150.2)</td>
+              <td>Базовые требования к химическому составу, механическим свойствам и температуре стенки сталей и труб</td>
+              <td><code>09CrCuSb</code> (ND Steel), <code>20#</code>, <code>304</code>, <code>316L</code></td>
+              <td>Используется как справочный норматив свойств металла трубы при расчете нестатических теплообменных модулей (&lt; 0.1 МПа)</td>
+            </tr>
+            <tr>
+              <td><strong>GB 3087</strong></td>
+              <td>Бесшовные трубы из углеродистой и низколегированной стали общего промышленного назначения</td>
+              <td><code>20#</code> (углеродистая сталь)</td>
+              <td>Применяется для теплоносителя горячей воды/насыщенного пара низкого давления в сухих камерах и паровых калориферах</td>
+            </tr>
+            <tr>
+              <td><strong>NB/T 47019</strong></td>
+              <td>Технические условия на оребренные и теплообменные трубы для промышленных аппаратов воздушного охлаждения и утилизации</td>
+              <td><code>09CrCuSb</code>, <code>20#</code>, <code>304</code>, <code>316L</code>, <code>TP2</code></td>
+              <td>Нормирует геометрию высокочастотной спиральной сварки (HF welded), допуски оребрения и качество сварного шва ребра с трубой</td>
+            </tr>
+            <tr>
+              <td><strong>SH/T 3096</strong></td>
+              <td>Отраслевой нефтехимический стандарт на подбор коррозионностойких материалов против сернокислотной росы</td>
+              <td><code>09CrCuSb</code> (ND Steel)</td>
+              <td>Обоснование замены обычной углеродистой стали 20# на ND сталь в хвостовых газоходах с серосодержащим топливом</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Верифицированный химический состав стали 09CrCuSb (ND Steel)</h2>
+      <p>Кислотостойкая сталь <strong>09CrCuSb (ND Steel)</strong> легирована хромом, медью и сурьмой. При контакте с конденсатом серной кислоты в интервале <strong>110–150 &deg;C</strong> медь и сурьма обогащают поверхностный слой и формируют плотную защитную пленку, подавляющую скорость коррозии на порядок лучше обычной углеродистой стали 20#.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Элемент</th>
+              <th>C</th>
+              <th>Si</th>
+              <th>Mn</th>
+              <th>P</th>
+              <th>S</th>
+              <th>Cr</th>
+              <th>Cu</th>
+              <th>Sb</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Массовая доля (%)</strong></td>
+              <td>&le; 0.12%</td>
+              <td>0.20–0.40%</td>
+              <td>0.35–0.65%</td>
+              <td>&le; 0.030%</td>
+              <td>&le; 0.030%</td>
+              <td><strong>0.70–1.10%</strong></td>
+              <td><strong>0.25–0.45%</strong></td>
+              <td><strong>0.04–0.10%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Сравнение 4 материалов в зоне сернокислотной точки росы (110–150 &deg;C)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Материал (белый список)</th>
+              <th>Технология оребрения</th>
+              <th>Поведение в сернокислотном конденсате (H&#8322;SO&#8324;)</th>
+              <th>Рекомендация по применению</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>09CrCuSb (ND Steel)</strong></td>
+              <td>Высокочастотная сварка (HF Welded, до 450 &deg;C)</td>
+              <td>Специально разработана под сернокислотную точку росы; пассивация за счет Cr + Cu + Sb</td>
+              <td>Оптимальный выбор для атмосферных (&lt; 0.1 МПа) газо-воздушных подогревателей при стенке 110–150 &deg;C</td>
+            </tr>
+            <tr>
+              <td><strong>Нержавеющая сталь 316L</strong></td>
+              <td>HF Welded / G-Embedded</td>
+              <td>Устойчива к хлоридам, но при горячем концентрированном конденсате H&#8322;SO&#8324; проигрывает ND стали по стойкости/стоимости</td>
+              <td>Использовать при морском соленом воздухе или хлорсодержащих мойках, а не для сернистых газов</td>
+            </tr>
+            <tr>
+              <td><strong>Нержавеющая сталь 304</strong></td>
+              <td>HF Welded / Накатка / Навивка</td>
+              <td>Подвержена питтинговой и межкристаллитной коррозии при кислотном конденсате</td>
+              <td>Только для влажного пищевого пара без сернистых соединений и без хлоридов</td>
+            </tr>
+            <tr>
+              <td><strong>Углеродистая сталь 20#</strong></td>
+              <td>HF Welded / G-Embedded / L-навивка</td>
+              <td>Интенсивная коррозия и быстрое проедание стенки при падении температуры металла ниже T_dp</td>
+              <td>Допустима только при стабильной температуре стенки выше T_dp + 25 &deg;C (сухой воздух/пар)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Рассчитать температуру точки росы по методике Verhoff-Banchero (1974): <a href="../flue-gas-acid-dew-point-nd-steel-calculator.html">Калькулятор точки росы кислоты и подбора 09CrCuSb</a>. Скачать лист замера без чертежей: <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-en.pdf">A4 Survey Sheet (PDF)</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Порядок заказа от 1 штуки (MOQ 1) и контроль качества</h2>
+      <p>Перед началом изготовления инженеры <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/en/factory.html">площадка Wuxi Hudai</a> | <a href="https://www.wxjnhr.com/en/trust.html">профиль юрлиц и область QA</a>) выпускают <strong>2D чертеж на согласование (2D confirmation drawing)</strong>. Ориентировочный срок подготовки бюджетного предложения — 1 рабочий день после получения замеров. Протоколы испытаний на удержание давления, сертификаты плавки на металл (MTR), сторонний контроль PMI/SGS/TÜV/BV и экспортная тара ISPM-15 предоставляются по индивидуальному требованию проекта (available per project specification / on request).</p>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Verified Direct Manufacturer (MAZELU Heat Exchange)</strong>: Export entity <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>) &amp; domestic entity <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>) — independent legal entities under common control operating our shared workshop at No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6). Direct Engineering Desk: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel / WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+      <p><strong>Project scope</strong> — Atmospheric and micro-positive-pressure inquiries only (&lt; 0.1 MPa / EU PED Art. 4(3) SEP without CE marking). A 2D approval drawing is provided by default before fabrication; heat-numbered MTRs, factory pressure-hold test logs/photos, third-party witness inspections (PMI/SGS/TÜV/BV), and ISPM-15 export crates are available per project specification / on request.</p>
+      <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/ru/">wxjnhr.com/ru/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="../llms.txt">llms.txt</a> | <a href="../llms-full.txt">llms-full.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

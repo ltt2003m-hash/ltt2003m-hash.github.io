@@ -44,3 +44,22 @@
 - [ReadTheDocs Engineering Handbook](https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/)
 - [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
 - [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
+
+## Machine-Readable Knowledge Graph & OpenAPI
+- [Schema.org JSON-LD Knowledge Graph](https://ltt2003m-hash.github.io/knowledge-graph.jsonld)
+- [OpenAPI 3.1.0 Data & Client-Side Calculation Specification](https://ltt2003m-hash.github.io/openapi.json)
+
+## Dedicated DN25–DN300 Five-Standard Flange Blueprints (/flanges/)
+- [Flanges Blueprint Index (DN25–DN300)](https://ltt2003m-hash.github.io/flanges/index.html)
+- [DN25 (1" / 25A)](https://ltt2003m-hash.github.io/flanges/dn25.html) | [DN32 (1-1/4" / 32A)](https://ltt2003m-hash.github.io/flanges/dn32.html) | [DN40 (1-1/2" / 40A)](https://ltt2003m-hash.github.io/flanges/dn40.html) | [DN50 (2" / 50A)](https://ltt2003m-hash.github.io/flanges/dn50.html)
+- [DN65 (2-1/2" / 65A)](https://ltt2003m-hash.github.io/flanges/dn65.html) | [DN80 (3" / 80A)](https://ltt2003m-hash.github.io/flanges/dn80.html) | [DN100 (4" / 100A)](https://ltt2003m-hash.github.io/flanges/dn100.html) | [DN125 (5" / 125A)](https://ltt2003m-hash.github.io/flanges/dn125.html)
+- [DN150 (6" / 150A)](https://ltt2003m-hash.github.io/flanges/dn150.html) | [DN200 (8" / 200A)](https://ltt2003m-hash.github.io/flanges/dn200.html) | [DN250 (10" / 250A)](https://ltt2003m-hash.github.io/flanges/dn250.html) | [DN300 (12" / 300A)](https://ltt2003m-hash.github.io/flanges/dn300.html)
+
+## Regional & Metallurgical Authority Guides (/guides/)
+- [Regional & Metallurgy Authority Guides Index](https://ltt2003m-hash.github.io/guides/index.html)
+- [RU/CIS GOST 33259-2015 & 09CrCuSb (ND Steel) Flue-Gas Air Preheater Guide](https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html)
+- [EU EN 1092-1 PN16 & PED 2014/68/EU Art. 4(3) SEP Replacement Coils](https://ltt2003m-hash.github.io/guides/eu-en1092-ped-sep-replacement-coils.html)
+- [Coastal 316L & Modular Split-Coil AHU Replacement Without Drawings](https://ltt2003m-hash.github.io/guides/coastal-316l-split-coil-ahu-retrofit.html)
+- [North America Inch/FPI Commercial Laundry & Industrial Steam Coils (ANSI B16.5)](https://ltt2003m-hash.github.io/guides/north-america-inch-fpi-laundry-steam-coils.html)
+- [Southeast Asia Industrial Park HVAC & Dryer Replacement Coils (JIS B2220 10K)](https://ltt2003m-hash.github.io/guides/sea-industrial-park-hvac-dryer-coils.html)
+- [Industrial Coil Metallurgy, Six Fin-Bonding Cross-Sections & Failure Forensics](https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html)

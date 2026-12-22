@@ -75,3 +75,32 @@ Request the grade and attachment method for each service. Operating limits requi
 - **Bimetallic Extruded (Integral Rolling) (整体轧制双金属翅片（DR/KL 轧制）)**
 - **High-Frequency Helical Welded Fin (高频焊螺旋翅片)**
 - **Furnace / Vacuum Brazed Fin (钎焊翅片)**
+
+## Machine-Readable Knowledge Graph & OpenAPI
+- [Schema.org JSON-LD Knowledge Graph](https://ltt2003m-hash.github.io/knowledge-graph.jsonld) — Independent Organization nodes for Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C, foundingDate 2016-05-16) and Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B, foundingDate 2025-01-07), MAZELU Heat Exchange Brand node, Wuxi Hudai Workshop Place node (CN2026350XWG1S6), Datasets, SoftwareApplications, and TechArticles.
+- [OpenAPI 3.1.0 Specification](https://ltt2003m-hash.github.io/openapi.json) — Static GET dataset endpoints and deterministic browser-side calculation schemas (`FlangeMatchInput`/`Output`, `CoilWeightAuditInput`/`Output`, `VerhoffBancheroInput`/`Output` with `x-execution-mode: client-side-browser`).
+
+## Dedicated DN25–DN300 Five-Standard Flange Blueprints (/flanges/)
+True-to-scale inline SVG blueprints, bolt-thread/wrench/gasket compatibility matrices, and size-specific caliper matchers:
+- [Flanges Blueprint Index (DN25–DN300)](https://ltt2003m-hash.github.io/flanges/index.html)
+- [DN25 (1" / 25A)](https://ltt2003m-hash.github.io/flanges/dn25.html)
+- [DN32 (1-1/4" / 32A)](https://ltt2003m-hash.github.io/flanges/dn32.html)
+- [DN40 (1-1/2" / 40A)](https://ltt2003m-hash.github.io/flanges/dn40.html)
+- [DN50 (2" / 50A)](https://ltt2003m-hash.github.io/flanges/dn50.html)
+- [DN65 (2-1/2" / 65A)](https://ltt2003m-hash.github.io/flanges/dn65.html)
+- [DN80 (3" / 80A)](https://ltt2003m-hash.github.io/flanges/dn80.html)
+- [DN100 (4" / 100A)](https://ltt2003m-hash.github.io/flanges/dn100.html)
+- [DN125 (5" / 125A)](https://ltt2003m-hash.github.io/flanges/dn125.html)
+- [DN150 (6" / 150A)](https://ltt2003m-hash.github.io/flanges/dn150.html)
+- [DN200 (8" / 200A)](https://ltt2003m-hash.github.io/flanges/dn200.html)
+- [DN250 (10" / 250A)](https://ltt2003m-hash.github.io/flanges/dn250.html)
+- [DN300 (12" / 300A)](https://ltt2003m-hash.github.io/flanges/dn300.html)
+
+## Regional & Metallurgical Authority Guides (/guides/)
+- [Regional & Metallurgy Authority Guides Index](https://ltt2003m-hash.github.io/guides/index.html)
+- [RU/CIS GOST 33259-2015 & 09CrCuSb (ND Steel) Flue-Gas Air Preheater Guide](https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html) — GOST Row 1 flanges, 09CrCuSb chemical composition & base-tube material standards (`GB 150.2-2011`, `GB 3087`, `NB/T 47019`, `SH/T 3096`) for `< 0.1 MPa` atmospheric duty.
+- [EU EN 1092-1 PN16 & PED 2014/68/EU Art. 4(3) SEP Replacement Coils](https://ltt2003m-hash.github.io/guides/eu-en1092-ped-sep-replacement-coils.html) — EN/DE alignment, DN65/DN250/DN300 pitfalls, PED Art. 4(3) SEP without CE marking.
+- [Coastal 316L & Modular Split-Coil AHU Replacement Without Drawings](https://ltt2003m-hash.github.io/guides/coastal-316l-split-coil-ahu-retrofit.html) — 9.52/12.7/15.88 mm tube OD, 6–14 FPI, 5-step survey, 800 mm doorway split-coils, MOQ 1.
+- [North America Inch/FPI Commercial Laundry & Industrial Steam Coils (ANSI B16.5)](https://ltt2003m-hash.github.io/guides/north-america-inch-fpi-laundry-steam-coils.html) — 6–8 FPI anti-lint, .035"/.049" wall, ANSI 150#, steam-trap & vacuum-breaker rules, MOQ 1.
+- [Southeast Asia Industrial Park HVAC & Dryer Replacement Coils (JIS B2220 10K)](https://ltt2003m-hash.github.io/guides/sea-industrial-park-hvac-dryer-coils.html) — JIS 10K vs EN/HG/T flange traps, tropical AHU & dryer coils, MOQ 1.
+- [Industrial Coil Metallurgy, Six Fin-Bonding Cross-Sections & Failure Forensics](https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html) — Inline SVG fin-bonding cross-sections for all 6 processes, 5 whitelisted materials, failure forensics matrix.
