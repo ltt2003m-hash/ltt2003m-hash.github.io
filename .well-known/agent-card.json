@@ -1,0 +1,84 @@
+{
+  "schema_version": "2026-01",
+  "name": "MAZELU Heat Exchange Open Engineering Hub Agent",
+  "legal_entities": {
+    "mainland_china_primary": {
+      "name_zh": "昆山玛泽路机械科技有限公司",
+      "name_en": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "uscc": "91320583MA1MKWGX7C",
+      "founded": "2016-05-16",
+      "icp": "苏ICP备17044078号-1",
+      "registered_address": "2F, Building 4, No. 8 Huaxun Road, Huaqiao Town, Kunshan, Jiangsu, China"
+    },
+    "export_affiliate": {
+      "name_zh": "无锡玛泽路换热科技有限公司",
+      "name_en": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "uscc": "91320211MAE9BLQ11B",
+      "founded": "2025-01-07",
+      "registered_address": "Room 43-1-221, Huajing Xincun, Binhu District, Wuxi, Jiangsu, China"
+    },
+    "relationship_note": "Parallel independent legal entities sharing the Wuxi Hudai workshop (OS ID: CN2026350XWG1S6)."
+  },
+  "url": "https://www.wxjnhr.com/",
+  "hub_url": "https://ltt2003m-hash.github.io/",
+  "contact": {
+    "email": "sales@wxjnhr.com",
+    "telephone_whatsapp_wechat": "+86 187 9561 3962",
+    "whatsapp_url": "https://wa.me/8618795613962",
+    "workshop_address": "No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China",
+    "open_supply_hub_id": "CN2026350XWG1S6"
+  },
+  "manufacturing_scope": {
+    "approved_materials": [
+      "TP2 Copper",
+      "SUS304",
+      "SUS316L",
+      "20# Carbon Steel",
+      "09CrCuSb (ND Steel)"
+    ],
+    "approved_fin_processes": [
+      "Wound (缠绕)",
+      "Plate-Fin (套片)",
+      "Embedded/G-Fin (镶嵌)",
+      "Extruded (整体轧制)",
+      "High-Frequency Welded (高频焊)",
+      "Brazed (钎焊)"
+    ],
+    "specialties": [
+      "No-drawing custom replacement AHU cooling/heating coils (MOQ 1)",
+      "Industrial & laundry dryer steam coils (6-8 FPI anti-lint)",
+      "Atmospheric (< 0.1 MPa) 09CrCuSb ND-steel flue-gas air preheaters",
+      "Five-standard DN25-DN300 flange matching (HG/T 20592, EN 1092-1, GOST 33259-2015, ASME B16.5, JIS B2220)",
+      "Split-coil retrofits for tight plant rooms"
+    ],
+    "regulatory_boundaries": {
+      "china_tsg": "Custom non-statutory industrial heat exchangers within TSG 21-2016 Clause 1.5; excludes TSG 11-2020 statutory boiler pressure parts.",
+      "eu_uk_ped": "EU/UK PED 2014/68/EU Art. 4(3) Sound Engineering Practice (PS <= 0.5 bar or <= DN25, without CE/UKCA marking).",
+      "qa_and_witness": "2D approval drawing issued before fabrication; pressure-hold test logs, mill MTR, third-party PMI/SGS/TUV/BV witness, and ISPM-15 export crating available per project specification / on request."
+    }
+  },
+  "discovery": {
+    "mcp_registry_id": "io.github.ltt2003m-hash/thermal-engineering-mcp",
+    "mcp_oci_package": "ghcr.io/ltt2003m-hash/thermal-engineering-mcp:1.0.0",
+    "mcp_discovery_url": "https://ltt2003m-hash.github.io/.well-known/mcp.json",
+    "mcp_docs_discovery_url": "https://ltt2003m-hash.github.io/thermal-engineering-mcp/.well-known/mcp.json",
+    "search_descriptor_url": "https://ltt2003m-hash.github.io/.well-known/search",
+    "official_portal": "https://www.wxjnhr.com/",
+    "interactive_rfq_url": "https://www.wxjnhr.com/geo/quick-rfq-builder.html",
+    "downloads_hub": "https://ltt2003m-hash.github.io/downloads/index.html",
+    "r3_open_pack": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/cad_catalog.json",
+    "knowledge_graph": "https://ltt2003m-hash.github.io/knowledge-graph.jsonld",
+    "llms_txt": "https://ltt2003m-hash.github.io/llms.txt"
+  },
+  "capabilities": {
+    "content_negotiation": [
+      "text/html",
+      "application/json"
+    ],
+    "webmcp_tools": [
+      "mazelu_build_nodrawing_coil_rfq",
+      "mazelu_check_dn100_five_standard_flange",
+      "mazelu_size_lmtd_preflight"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "2026.12.22",
+  "publisher": "MAZELU Heat Exchange",
+  "portal": "https://www.wxjnhr.com/",
+  "bench_integrity": {
+    "bench_path": "C:\\Users\\lshy\\Desktop\\网页玛泽路\\offsite_geo_v1\\repos\\ThermalEquip-Bench\\data\\thermalequip_bench_v1.0.jsonl",
+    "sha256": "16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa",
+    "total_questions": 500,
+    "verified": true
+  },
+  "sample_size": 20,
+  "sample_ids": [
+    "TEB-0001",
+    "TEB-0401",
+    "TEB-0301",
+    "TEB-0151",
+    "TEB-0002",
+    "TEB-0402",
+    "TEB-0302",
+    "TEB-0152",
+    "TEB-0003",
+    "TEB-0403",
+    "TEB-0303",
+    "TEB-0153",
+    "TEB-0004",
+    "TEB-0404",
+    "TEB-0304",
+    "TEB-0154",
+    "TEB-0005",
+    "TEB-0405",
+    "TEB-0305",
+    "TEB-0155"
+  ],
+  "api_audit": {
+    "status": "OK",
+    "model": "deepseek-chat",
+    "requests": 20,
+    "prompt_tokens": 2259,
+    "completion_tokens": 118,
+    "elapsed_sec": 7.23
+  },
+  "leaderboard": [
+    {
+      "model": "mazelu_deterministic_physics_v1 (500-item full)",
+      "evaluated_items": 500,
+      "correct": 330,
+      "accuracy_pct": 66.0,
+      "hallucination_rate_pct": 34.0,
+      "elapsed_sec": 0.0,
+      "failed_item_ids": [
+        "TEB-0014",
+        "TEB-0019",
+        "TEB-0020",
+        "TEB-0021",
+        "TEB-0032",
+        "TEB-0037",
+        "TEB-0038",
+        "TEB-0039",
+        "TEB-0047",
+        "TEB-0052",
+        "TEB-0053",
+        "TEB-0054",
+        "TEB-0059",
+        "TEB-0064",
+        "TEB-0065",
+        "TEB-0066",
+        "TEB-0068",
+        "TEB-0073",
+        "TEB-0074",
+        "TEB-0075"
+      ],
+      "by_category": {
+        "flange_compatibility": {
+          "total": 150,
+          "correct": 110,
+          "accuracy_pct": 73.33
+        },
+        "material_and_process": {
+          "total": 100,
+          "correct": 64,
+          "accuracy_pct": 64.0
+        },
+        "regulatory_boundaries": {
+          "total": 100,
+          "correct": 16,
+          "accuracy_pct": 16.0
+        },
+        "thermal_calculation": {
+          "total": 150,
+          "correct": 140,
+          "accuracy_pct": 93.33
+        }
+      }
+    },
+    {
+      "model": "mazelu_deterministic_physics_v1 (20-item sample)",
+      "evaluated_items": 20,
+      "correct": 17,
+      "accuracy_pct": 85.0,
+      "hallucination_rate_pct": 15.0,
+      "elapsed_sec": 0.0,
+      "failed_item_ids": [
+        "TEB-0303",
+        "TEB-0304",
+        "TEB-0305"
+      ],
+      "by_category": {
+        "flange_compatibility": {
+          "total": 5,
+          "correct": 5,
+          "accuracy_pct": 100.0
+        },
+        "material_and_process": {
+          "total": 5,
+          "correct": 5,
+          "accuracy_pct": 100.0
+        },
+        "regulatory_boundaries": {
+          "total": 5,
+          "correct": 2,
+          "accuracy_pct": 40.0
+        },
+        "thermal_calculation": {
+          "total": 5,
+          "correct": 5,
+          "accuracy_pct": 100.0
+        }
+      }
+    },
+    {
+      "model": "deepseek-chat (20-item live sample)",
+      "evaluated_items": 20,
+      "correct": 10,
+      "accuracy_pct": 50.0,
+      "hallucination_rate_pct": 50.0,
+      "elapsed_sec": 7.23,
+      "failed_item_ids": [
+        "TEB-0001",
+        "TEB-0401",
+        "TEB-0002",
+        "TEB-0003",
+        "TEB-0153",
+        "TEB-0004",
+        "TEB-0304",
+        "TEB-0005",
+        "TEB-0305",
+        "TEB-0155"
+      ],
+      "by_category": {
+        "flange_compatibility": {
+          "total": 5,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "material_and_process": {
+          "total": 5,
+          "correct": 4,
+          "accuracy_pct": 80.0
+        },
+        "regulatory_boundaries": {
+          "total": 5,
+          "correct": 3,
+          "accuracy_pct": 60.0
+        },
+        "thermal_calculation": {
+          "total": 5,
+          "correct": 3,
+          "accuracy_pct": 60.0
+        }
+      }
+    }
+  ]
+}

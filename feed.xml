@@ -126,4 +126,18 @@
     <updated>2026-12-22T08:00:00Z</updated>
     <summary>Physics-based bare-core metal weight and surface area auditor across all 5 whitelisted materials (zero pricing formulas).</summary>
   </entry>
+  <entry>
+    <title>R2 6-Language Industrial Heat Exchanger Solution Guides (30 Pages: EN, RU, DE, ES, VI, ZH)</title>
+    <link href="https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html" rel="alternate"/>
+    <id>urn:mazelu-hx:feed:r2-solutions-30</id>
+    <updated>2026-12-22T08:00:00Z</updated>
+    <summary>Deep technical solution pages covering 6-8 FPI dryer coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel drawers, coastal 316L split coils, and &lt;0.1 MPa boundaries.</summary>
+  </entry>
+  <entry>
+    <title>R3 Open Pack: 42 Parametric CAD (DXF/STL), 3,000-Row Thermal Dataset &amp; ThermalEquip-Bench Leaderboard</title>
+    <link href="https://ltt2003m-hash.github.io/downloads/index.html#r3-open-pack" rel="alternate"/>
+    <id>urn:mazelu-hx:feed:r3-open-pack</id>
+    <updated>2026-12-22T08:00:00Z</updated>
+    <summary>Zero-login release of 42 parametric coil/flange DXF+STL models, 3,000-row IAPWS-IF97 &amp; Verhoff-Banchero dataset, and ThermalEquip-Bench v1.0 leaderboard.</summary>
+  </entry>
 </feed>

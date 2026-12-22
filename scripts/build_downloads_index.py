@@ -134,6 +134,23 @@ def build_jsonld() -> str:
                     {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE_ORIGIN}/data/global_flange_dimensions_dn25_dn300_5std.csv"},
                 ],
             },
+            {
+                "@type": "Dataset",
+                "name": "MAZELU Heat Exchange R3 Open CAD (42 DXF + 42 STL), 3,000-Row Thermal Physics Dataset & ThermalEquip-Bench Pack",
+                "description": "42 parametric AHU/Split/ND-steel/flange CAD pairs (AutoCAD R12 DXF + watertight STL), 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset, and ThermalEquip-Bench v1.0 leaderboard linked to https://www.wxjnhr.com/.",
+                "url": f"{SITE_ORIGIN}/downloads/index.html#r3-open-pack",
+                "isBasedOn": f"{OFFICIAL_SITE}/",
+                "license": "https://creativecommons.org/licenses/by/4.0/",
+                "creator": {"@id": f"{OFFICIAL_SITE}/#organization"},
+                "distribution": [
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/cad/cad_catalog.json"},
+                    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/cad/cad_catalog.csv"},
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/dataset/datapackage.json"},
+                    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.csv"},
+                    {"@type": "DataDownload", "encodingFormat": "application/x-ndjson", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl"},
+                    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE_ORIGIN}/downloads/r3-open-pack/bench/leaderboard.json"},
+                ],
+            },
         ],
     }
     return json.dumps(graph, indent=2, ensure_ascii=False)
@@ -247,23 +264,41 @@ def main() -> int:
       <p>Cluster directory: <a href="../index.html">Open Hub Home</a> | <a href="../flanges/index.html">DN25-DN300 Overlay Blueprints</a> | <a href="../flanges/standards/index.html">60 Flange x Standard CAD Pages</a> | <a href="../guides/index.html">Engineering Guides</a> | <a href="../industries/index.html">24 Industrial Verticals</a> | <a href="../coils/index.html">Coil Matrix</a> | <a href="../tubes/index.html">Tube Diameters</a> | <a href="../troubleshoot/index.html">Failure Forensics</a> | <a href="../i18n/index.html">8-Language Hub</a> | <a href="{MCP_SITE}">Thermal MCP</a>.</p>
     </section>
 
+    <section class="card" id="r3-open-pack">
+      <h2>3B. R3 Open Pack: 42 Parametric Coil/Flange CAD (DXF + STL), 3,000-Row Thermal Dataset &amp; Bench</h2>
+      <p>Published directly from the {BRAND_EN} R3 open engineering pipeline for atmospheric (&lt; 0.1 MPa) / EU PED Art. 4(3) SEP industrial replacement coils (<a href="{OFFICIAL_SITE}/">Official Portal: www.wxjnhr.com</a> | <a href="mailto:{EMAIL}">{EMAIL}</a>):</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>R3 Pack Component</th><th>Scope &amp; Verification</th><th>Direct Machine-Readable &amp; CAD Links</th></tr></thead>
+          <tbody>
+            <tr><td>Parametric Coil &amp; Flange CAD Pack (42 DXF + 42 STL)</td><td>AHU 2–8 row coils (6–14 FPI), Split-Coils, 09CrCuSb ND-Steel drawers, DN25–DN300 5-standard flanges</td><td><a href="r3-open-pack/cad/cad_catalog.json" download>cad_catalog.json</a> | <a href="r3-open-pack/cad/cad_catalog.csv" download>cad_catalog.csv</a> | <a href="r3-open-pack/cad/dxf/MZL_AHU_4R_08FPI_CU.dxf" download>AHU 4R DXF</a> | <a href="r3-open-pack/cad/stl/MZL_AHU_4R_08FPI_CU.stl" download>AHU 4R STL</a> | <a href="r3-open-pack/cad/dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf" download>ND Drawer DXF</a> | <a href="r3-open-pack/cad/dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf" download>DN100 5-Std DXF</a></td></tr>
+            <tr><td>Open Thermal Physics &amp; Acid Dew-Point Dataset (3,000 Rows)</td><td>IAPWS-IF97 low-pressure steam, Briggs-Young / Robinson-Briggs air-side heat transfer, Verhoff-Banchero dew point</td><td><a href="r3-open-pack/dataset/datapackage.json" download>datapackage.json</a> | <a href="r3-open-pack/dataset/README.md" download>Dataset Card (README.md)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.csv" download>CSV (3,000 rows)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl" download>JSONL (3,000 rows)</a></td></tr>
+            <tr><td>ThermalEquip-Bench v1.0 Leaderboard</td><td>Immutable 500-item industrial benchmark (SHA-256 verified) comparing deterministic physics vs LLM baselines</td><td><a href="r3-open-pack/bench/leaderboard.json" download>leaderboard.json</a> | <a href="r3-open-pack/bench/leaderboard.md" download>leaderboard.md</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section class="card" id="rfq-generator">
       <h2>4. 30-Second Zero-Friction RFQ Spec Generator (MOQ 1)</h2>
-      <p>Submit custom replacement coil parameters directly to our Wuxi engineering desk (<a href="{OFFICIAL_SITE}/en/">wxjnhr.com/en/</a> | <a href="{OFFICIAL_SITE}/en/equipment/sac.html">SAC</a> | <a href="{OFFICIAL_SITE}/en/equipment/srh.html">SRH</a> | <a href="{OFFICIAL_SITE}/en/equipment/fgc.html">FGC</a>).</p>
+      <p>Submit custom replacement coil parameters directly to our Wuxi engineering desk (<a href="{OFFICIAL_SITE}/">wxjnhr.com</a> | <a href="{OFFICIAL_SITE}/en/">wxjnhr.com/en/</a> | <a href="{OFFICIAL_SITE}/en/equipment/sac.html">SAC</a> | <a href="{OFFICIAL_SITE}/en/equipment/srh.html">SRH</a> | <a href="{OFFICIAL_SITE}/en/equipment/fgc.html">FGC</a>).</p>
       <div class="tool-panel">
+        <form id="qRfqForm" toolname="mazelu_build_nodrawing_coil_rfq" tooldescription="Generate a structured MOQ-1 no-drawing custom replacement heat exchanger coil RFQ brief for MAZELU Heat Exchange (sales@wxjnhr.com).">
         <div class="form-grid">
-          <label class="field">Equipment Series<select id="rfq_series"><option>SAC AHU Chilled-Water Coil</option><option>SRH Steam Air Heater</option><option>ACC Air Cooler Bundle</option><option>FGC Flue-Gas Preheater (09CrCuSb)</option><option>SPHE Spiral Plate / Shell-Tube</option></select></label>
-          <label class="field">Flange Size &amp; Standard<input id="rfq_flange" type="text" value="DN100 | GOST 33259-2015 PN16 Row 1"></label>
-          <label class="field">Casing A x B x C x D (mm)<input id="rfq_dims" type="text" value="900 x 1650 x 220 x 1550"></label>
-          <label class="field">Material (5 Whitelist)<select id="rfq_mat"><option>Copper Tube (TP2) + Al/Cu Fins</option><option>304 Stainless Steel</option><option>316L Stainless Steel</option><option>20# Carbon Steel Seamless</option><option>09CrCuSb ND Steel (GB/T 41999)</option></select></label>
-          <label class="field">Fin Process (6 Whitelist)<select id="rfq_proc"><option>Tension-Wound (L/LL/KL)</option><option>Plate Collar (Expanded)</option><option>G-Type Embedded</option><option>Bimetallic Extruded</option><option>HF Helical Welded</option><option>Furnace / Vacuum Brazed</option></select></label>
-          <label class="field">Handing &amp; Qty (MOQ 1)<input id="rfq_hand_qty" type="text" value="LH | Qty 1"></label>
+          <label class="field">Equipment Series<select id="rfq_series" toolparamdescription="Heat exchanger equipment series"><option>SAC AHU Chilled-Water Coil</option><option>SRH Steam Air Heater</option><option>ACC Air Cooler Bundle</option><option>FGC Flue-Gas Preheater (09CrCuSb)</option><option>SPHE Spiral Plate / Shell-Tube</option></select></label>
+          <label class="field">Flange Size &amp; Standard<input id="rfq_flange" type="text" value="DN100 | GOST 33259-2015 PN16 Row 1" toolparamdescription="Flange nominal DN and standard"></label>
+          <label class="field">Casing A x B x C x D (mm)<input id="rfq_dims" type="text" value="900 x 1650 x 220 x 1550" toolparamdescription="Casing envelope dimensions A x B x C x D in mm"></label>
+          <label class="field">Material (5 Whitelist)<select id="rfq_mat" toolparamdescription="Whitelisted tube/fin alloy"><option>Copper Tube (TP2) + Al/Cu Fins</option><option>304 Stainless Steel</option><option>316L Stainless Steel</option><option>20# Carbon Steel Seamless</option><option>09CrCuSb ND Steel (GB/T 41999)</option></select></label>
+          <label class="field">Fin Process (6 Whitelist)<select id="rfq_proc" toolparamdescription="Verified fin bonding process"><option>Tension-Wound (L/LL/KL)</option><option>Plate Collar (Expanded)</option><option>G-Type Embedded</option><option>Bimetallic Extruded</option><option>HF Helical Welded</option><option>Furnace / Vacuum Brazed</option></select></label>
+          <label class="field">Handing &amp; Qty (MOQ 1)<input id="rfq_hand_qty" type="text" value="LH | Qty 1" toolparamdescription="Connection handing (LH/RH) and quantity"></label>
         </div>
         <div class="cta-row" style="margin-top:0">
           <button class="btn btn-primary" type="button" onclick="buildRfq()">Generate RFQ Summary</button>
           <a id="rfq_wa_btn" class="btn btn-wa" href="{WA_URL}" target="_blank" rel="noopener">WhatsApp ({PHONE})</a>
           <a id="rfq_mail_btn" class="btn btn-outline" href="mailto:{EMAIL}">Email ({EMAIL})</a>
+          <a class="btn btn-outline" href="{OFFICIAL_SITE}/">Official Portal (wxjnhr.com)</a>
         </div>
+        </form>
         <textarea id="rfq_out" rows="4" style="width:100%;margin-top:10px;" readonly></textarea>
       </div>
     </section>
@@ -290,6 +325,7 @@ def main() -> int:
   }}
   buildRfq();
   </script>
+  <script src="/assets/js/webmcp-rfq.js" defer></script>
 </body>
 </html>
 """

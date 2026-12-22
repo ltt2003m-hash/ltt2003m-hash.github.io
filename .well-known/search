@@ -1,0 +1,56 @@
+{
+  "schema_version": "2026-01",
+  "provider": "MAZELU Heat Exchange",
+  "site_url": "https://ltt2003m-hash.github.io/",
+  "official_portal": "https://www.wxjnhr.com/",
+  "contact": {
+    "email": "sales@wxjnhr.com",
+    "phone": "+86 187 9561 3962"
+  },
+  "discovery": {
+    "sitemap_index_url": "https://ltt2003m-hash.github.io/sitemap-index.xml",
+    "sitemap_url": "https://ltt2003m-hash.github.io/sitemap.xml",
+    "llms_txt_url": "https://ltt2003m-hash.github.io/llms.txt",
+    "llms_full_url": "https://ltt2003m-hash.github.io/llms-full.txt",
+    "knowledge_graph_url": "https://ltt2003m-hash.github.io/knowledge-graph.jsonld",
+    "openapi_url": "https://ltt2003m-hash.github.io/openapi.json",
+    "agent_card_url": "https://ltt2003m-hash.github.io/.well-known/agent.json",
+    "mcp_discovery_url": "https://ltt2003m-hash.github.io/.well-known/mcp.json"
+  },
+  "open_datasets_and_packs": [
+    {
+      "name": "R3 Open CAD Catalog (42 DXF + 42 STL)",
+      "url": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/cad_catalog.json"
+    },
+    {
+      "name": "R3 Open Thermal Physics & Acid Dew-Point Dataset (3,000 Rows)",
+      "url": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/datapackage.json"
+    },
+    {
+      "name": "ThermalEquip-Bench v1.0 Leaderboard",
+      "url": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/bench/leaderboard.json"
+    }
+  ],
+  "interactive_endpoints": [
+    {
+      "name": "Open Hub 30-Sec No-Drawing Coil RFQ Builder",
+      "url": "https://ltt2003m-hash.github.io/#quick-rfq",
+      "webmcp_tool": "mazelu_build_nodrawing_coil_rfq"
+    },
+    {
+      "name": "Downloads Hub 30-Sec RFQ Spec Generator",
+      "url": "https://ltt2003m-hash.github.io/downloads/index.html#rfq-generator",
+      "webmcp_tool": "mazelu_build_nodrawing_coil_rfq"
+    },
+    {
+      "name": "Official Portal 30-Sec No-Drawing Coil RFQ Builder",
+      "url": "https://www.wxjnhr.com/geo/quick-rfq-builder.html",
+      "webmcp_tool": "mazelu_build_nodrawing_coil_rfq"
+    },
+    {
+      "name": "DN25-DN300 Five-Standard Flange Caliper Matcher",
+      "url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
+      "webmcp_tool": "mazelu_check_dn100_five_standard_flange"
+    }
+  ]
+}

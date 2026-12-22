@@ -3139,6 +3139,501 @@
       "encodingFormat": "model/stl",
       "contentUrl": "https://ltt2003m-hash.github.io/downloads/cad3d/finned-tube-bundle-25mm-nd09-flue.stl",
       "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ltt2003m-hash.github.io/#dataset-r3-open-pack",
+      "name": "MAZELU Heat Exchange R3 Open Pack: 42 Parametric CAD (DXF/STL), 3,000-Row Thermal Dataset & ThermalEquip-Bench",
+      "description": "42 parametric AHU/Split/ND-steel/flange CAD pairs (R12 DXF + watertight STL), 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset, and ThermalEquip-Bench v1.0 leaderboard.",
+      "url": "https://ltt2003m-hash.github.io/downloads/index.html#r3-open-pack",
+      "isBasedOn": "https://www.wxjnhr.com/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-12-22",
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/cad_catalog.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/cad_catalog.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/datapackage.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/bench/leaderboard.json"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/de/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "Atmosphärische Wärmetauscherkerne vs. TSG 11-2020 Kessel-Druckteile: Abgrenzung und Spezifikationssicherheit — Wuxi Atmospheric Heat Exchanger Compliance | MAZELU Heat Exchange",
+      "inLanguage": "de",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/de/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/de/coastal-316l-split-coil-retrofit.html",
+      "headline": "Mehrteilige SUS316L-Split-Coils für Küsten-AHU-Nachrüstung — Wuxi Coastal SUS316L Split-Coil AHU | MAZELU Heat Exchange",
+      "inLanguage": "de",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/de/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/de/dn100-gost-en-flange-adapter.html",
+      "headline": "DN100-GOST-33259-2015-PN16-Adapterflansch für Retrofit-Spools — Wuxi DN100 Flange & Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "de",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/de/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/de/laundry-dryer-anti-clog-coil.html",
+      "headline": "Dampf- und Thermoöl-Trockenschlangen für industrielle Wäschetrockner: 6–8 FPI Lamellenabstand und Gehäusemaße — Wuxi Heat Exchanger & Steam Dryer Coil | MAZELU Heat Exchange",
+      "inLanguage": "de",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/de/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/de/nd-steel-acid-dew-point-drawer.html",
+      "headline": "ND-Stahl-Kaltendmodul für Säuretaupunkt-Korrosion in Abgasvorwärmern — Wuxi 09CrCuSb ND Steel Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "de",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/de/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/en/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "Atmospheric vs. Boiler Boundary: Non-Statutory Thermal Core Separation — Wuxi Atmospheric Heat Exchanger Compliance | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/en/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/en/coastal-316l-split-coil-retrofit.html",
+      "headline": "Bolted SUS316L Split-Coil Retrofit for Coastal AHU — Wuxi Coastal SUS316L Split-Coil AHU | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/en/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/en/dn100-gost-en-flange-adapter.html",
+      "headline": "DN100 GOST 33259-2015 PN16 Flange Retrofit: OD Delta and Bolt Circle Compatibility — Wuxi DN100 Flange & Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/en/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html",
+      "headline": "Laundry Dryer Steam & Thermal-Oil Coil: 6–8 FPI Lint Control and Envelope Handing — Wuxi Heat Exchanger & Steam Dryer Coil | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/en/nd-steel-acid-dew-point-drawer.html",
+      "headline": "ND Steel Cold-End Modular Drawer for Acid Dew Point Corrosion in FGC Air Preheaters — Wuxi 09CrCuSb ND Steel Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/en/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/es/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "Frontera entre intercambiadores atmosféricos y partes a presión de calderas: criterios de delimitación normativa — Wuxi Atmospheric Heat Exchanger Compliance | MAZELU Heat Exchange",
+      "inLanguage": "es",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/es/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/es/coastal-316l-split-coil-retrofit.html",
+      "headline": "Retrofit de baterías split-coil en SUS316L para AHU costeros — Wuxi Coastal SUS316L Split-Coil AHU | MAZELU Heat Exchange",
+      "inLanguage": "es",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/es/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/es/dn100-gost-en-flange-adapter.html",
+      "headline": "Brida DN100 GOST 33259-2015 PN16 vs EN 1092-1 y ASME B16.5: Adaptación y Espaciador de Retrofit — Wuxi DN100 Flange & Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "es",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/es/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/es/laundry-dryer-anti-clog-coil.html",
+      "headline": "Batería de vapor y aceite térmico para secadoras industriales de lavandería: aleta 6-8 FPI y envolvente A×B×C×D — Wuxi Heat Exchanger & Steam Dryer Coil | MAZELU Heat Exchange",
+      "inLanguage": "es",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/es/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/es/nd-steel-acid-dew-point-drawer.html",
+      "headline": "Módulos extraíbles de acero ND 09CrCuSb para puntos de rocío ácido en precalentadores de aire de combustión — Wuxi 09CrCuSb ND Steel Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "es",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/es/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/ru/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "Граница применения: атмосферные теплообменники и заменяющие ядра против элементов котлов под давлением — Wuxi Atmospheric Heat Exchanger Compliance | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/ru/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/ru/coastal-316l-split-coil-retrofit.html",
+      "headline": "Раздельная катушка SUS316L для прибрежных приточных установок: замена без разрушения стен и защита от гальванической коррозии — Wuxi Coastal SUS316L Split-Coil AHU | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/ru/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/ru/dn100-gost-en-flange-adapter.html",
+      "headline": "Переходной патрубок DN100: совместимость фланцев ГОСТ 33259-2015 PN16 и EN 1092-1 — Wuxi DN100 Flange & Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/ru/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/ru/laundry-dryer-anti-clog-coil.html",
+      "headline": "Паровая и термомасляная сушильная катушка для промышленных сушильных машин: шаг рёбер 6–8 FPI и контроль зеркальности — Wuxi Heat Exchanger & Steam Dryer Coil | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/ru/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/ru/nd-steel-acid-dew-point-drawer.html",
+      "headline": "Модульные выдвижные кассеты холодного конца из стали 09CrCuSb для воздухоподогревателей уходящего тепла — Wuxi 09CrCuSb ND Steel Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/ru/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/vi/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "Ranh giới kỹ thuật giữa lõi nhiệt khí quyển và bộ phận chịu áp lò hơi theo TSG 11-2020 — Wuxi Atmospheric Heat Exchanger Compliance | MAZELU Heat Exchange",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/vi/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/vi/coastal-316l-split-coil-retrofit.html",
+      "headline": "Cải tạo dàn lạnh AHU ven biển bằng dàn ống chia đoạn SUS316L — Wuxi Coastal SUS316L Split-Coil AHU | MAZELU Heat Exchange",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/vi/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/vi/dn100-gost-en-flange-adapter.html",
+      "headline": "Mặt bích DN100 GOST 33259-2015 PN16 so với EN 1092-1 và ASME B16.5: Dung sai đường kính ngoài và giải pháp ống nối chuyển đổi — Wuxi DN100 Flange & Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/vi/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/vi/laundry-dryer-anti-clog-coil.html",
+      "headline": "Cuộn gia nhiệt sấy công nghiệp giặt là: Chống bám xơ và tinh bột bằng bước cánh 6–8 FPI — Wuxi Heat Exchanger & Steam Dryer Coil | MAZELU Heat Exchange",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/vi/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/vi/nd-steel-acid-dew-point-drawer.html",
+      "headline": "Bộ ngăn kéo lạnh ND-APH cho điểm sương axit trong bộ gia nhiệt sơ bộ không khí — Wuxi 09CrCuSb ND Steel Heat Exchanger | MAZELU Heat Exchange",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/vi/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html",
+      "headline": "常压与锅炉承压边界：非受监管换热芯体的工程界定 — 无锡 常压余热换热器与特种设备边界 | 玛泽路换热",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/zh/coastal-316l-split-coil-retrofit.html",
+      "headline": "沿海AHU分体式SUS316L盘管改造：耐氯腐蚀与通道吊装方案 — 无锡 沿海SUS316L分片式表冷器替换 | 玛泽路换热",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/coastal-316l-split-coil-retrofit.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/zh/dn100-gost-en-flange-adapter.html",
+      "headline": "DN100法兰接口兼容性与改造短节：GOST 33259-2015 PN16与EN 1092-1、ASME B16.5、JIS 10K的尺寸对比 — 无锡 五国DN100法兰与换热器接管 | 玛泽路换热",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/dn100-gost-en-flange-adapter.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/zh/laundry-dryer-anti-clog-coil.html",
+      "headline": "工业烘干机蒸汽/导热油翅片盘管：6–8 FPI 防绒毛淀粉桥接与 A×B×C×D 接管方位防错 — 无锡 工业烘干蒸汽盘管换热器 | 玛泽路换热",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/laundry-dryer-anti-clog-coil.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/solutions/zh/nd-steel-acid-dew-point-drawer.html",
+      "headline": "09CrCuSb ND钢冷端抽屉式换热模块：酸露点腐蚀控制与可更换设计 — 无锡 09CrCuSb耐酸露点ND钢余热换热器 | 玛泽路换热",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/nd-steel-acid-dew-point-drawer.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
     }
   ]
 }

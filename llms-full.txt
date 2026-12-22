@@ -12,10 +12,12 @@
 - Public national standards reference for 09CrCuSb (ND Steel): GB/T 41999, GB 150.2-2011, GB 3087, NB/T 47019, SH/T 3096 (50% H2SO4 at 70°C immersion evaluation method).
 - Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
 - Atom 1.0 Feed: https://ltt2003m-hash.github.io/feed.xml
-- Sharded Sitemap Index (6 child sitemaps covering 298 HTML pages + 207 assets): https://ltt2003m-hash.github.io/sitemap-index.xml
+- Sharded Sitemap Index (6 child sitemaps covering 328 HTML pages + 300+ engineering assets): https://ltt2003m-hash.github.io/sitemap-index.xml
+- Agent & MCP Discovery Endpoints: https://ltt2003m-hash.github.io/.well-known/agent.json | https://ltt2003m-hash.github.io/.well-known/mcp.json | https://ltt2003m-hash.github.io/.well-known/search
 
-## 8-Language Global Matrix (/i18n/ — 97 Pages)
+## 8-Language Global Matrix (/i18n/ — 97 Pages) & R2 Solutions (/solutions/ — 30 Pages)
 - [8-Language Engineering Hub Index](https://ltt2003m-hash.github.io/i18n/index.html) — Symmetric bidirectional hreflang across `en`, `ru`, `es`, `de`, `fr`, `ja`, `vi`, `zh-Hans` (`x-default` -> `en`), 12 localized technical pages per language.
+- [R2 6-Language Industrial Retrofit Solutions (/solutions/)](https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html) — 30 engineering solution pages across `en`, `ru`, `de`, `es`, `vi`, `zh` covering laundry dryer 6-8 FPI coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel cold-end drawers, coastal 316L split coils, and `< 0.1 MPa` atmospheric boundaries.
 
 ## Industrial Verticals, Coils, Tubes & Forensics (108 Pages)
 - [24 Industrial Verticals (/industries/)](https://ltt2003m-hash.github.io/industries/index.html) — Textile stenters, commercial laundries, pharma cleanrooms, coastal petrochemical air coolers, kilns, data centers, cold-chain blast freezers.
@@ -154,3 +156,30 @@ True-to-scale inline SVG blueprints, bolt-thread/wrench/gasket compatibility mat
   - `https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/`
   - `https://ltt2003m-hash.github.io/ThermalEquip-Bench/`
 - **Machine-Readable Endpoints**: `sitemap-index.xml`, `feed.xml` (Atom 1.0), `knowledge-graph.jsonld` (200+ `@graph` nodes), `openapi.json` (3.1.0).
+## 298-Page Hub Clusters & Zero-Login Digital Asset Factory (R3 Expansion)
+- **8-Language Matrix (/i18n/)**: 97 HTML pages (`i18n/index.html` + 12 pages × 8 languages: `en`, `ru`, `es`, `de`, `fr`, `ja`, `vi`, `zh`) with symmetric bidirectional `hreflang` (`x-default` -> `en`) and localized 30-Sec RFQ generators.
+- **24 Industrial Verticals (/industries/)**: 25 HTML pages covering textile stenters, commercial laundries, pharma cleanrooms, coastal petrochemical air coolers, paper mill hood recovery, paint ovens, food freeze-drying, electroplating exhaust, timber kilns, tobacco barns, data centers, mining/steel, marine engine rooms, PV/lithium dry rooms, cement/ceramics kilns, rubber/plastics, greenhouses, cold-chain blast freezers, solvent condensers, grain tower dryers, and power-plant auxiliary lube/air coolers (`< 0.1 MPa`).
+- **38 Functional Coils, Material×Process & Non-OEM Surveys (/coils/)**: 7 functional coil architectures + 18 valid material×process pages + 12 Independent Aftermarket / Non-OEM Field-Survey Dimensional Reference pages.
+- **14 Standard Tube Diameters & Hydraulics (/tubes/)**: 9.52 mm, 12.7 mm, 15.88 mm, 19.05 mm, 25 mm, 32 mm, 38 mm OD + wall gauges (`.035"`, `.049"`, `.065"`), fin-root contact thermal resistance, circuiting, velocity erosion limits.
+- **31 Failure Forensics Pages (/troubleshoot/)**: Condensate corrosion (`corrosive-agents-in-condensate.html`), SCC (`stress-corrosion-cracking.html`), air-side plugging (`air-side-plugging.html`), tube-side plugging (`tube-side-plugging.html`), waterhammer, ND steel acid dew-point perforation (`GB/T 41999`, `50% H2SO4 at 70°C`), GOST -5 mm OD trap, DN65 4-vs-8 bolt trap, DN150 1.3 mm PCD binding, DN250/300 PN10-vs-PN16 trap.
+- **61 Single Flange×Standard CAD Pages (/flanges/standards/)**: Dedicated inline SVG, exact OD/PCD/bolt/wrench/gasket specs, and direct `.dxf`, `.stl`, `.scad` downloads for all 60 DN25–DN300 × 5-standard combinations.
+- **Zero-Login Downloads Hub (/downloads/index.html)**:
+  - 72 pure-Python ASCII AutoCAD R12 (`AC1009`) DXF files (`downloads/dxf/`)
+  - 63 watertight closed 2-manifold 3D ASCII `.stl` + 63 OpenSCAD `.scad` files (`downloads/cad3d/`)
+  - 2 live-formula Excel `.xlsx` workbooks (`downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx`, `mazelu-hx-engineering-suite-zh.xlsx`)
+  - 3 printable workshop PDF wall charts (`downloads/pdf/mazelu-dn25-dn300-five-standard-flange-wall-chart-a3.pdf`, `mazelu-ahu-no-drawing-5step-survey-form-a4.pdf`, `mazelu-5materials-6processes-selection-wall-chart-a3.pdf`)
+- **Companion Open-Source Repositories & MCP**:
+  - `https://ltt2003m-hash.github.io/thermal-engineering-mcp/` (`sitemap.xml` indexed in `robots.txt`)
+  - `https://ltt2003m-hash.github.io/five-standard-flange-dxf-converter/`
+  - `https://ltt2003m-hash.github.io/nd-steel-acid-dew-point-calculator/`
+  - `https://ltt2003m-hash.github.io/custom-ahu-coil-field-survey-kit/`
+  - `https://ltt2003m-hash.github.io/finned-tube-weight-quote-auditor/`
+  - `https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/`
+  - `https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/`
+  - `https://ltt2003m-hash.github.io/ThermalEquip-Bench/`
+- **Machine-Readable Endpoints**: `sitemap-index.xml`, `feed.xml` (Atom 1.0), `knowledge-graph.jsonld` (230+ `@graph` nodes), `openapi.json` (3.1.0), `.well-known/agent.json`, `.well-known/mcp.json`, `.well-known/search`.
+- **R2 Multilingual Solutions (/solutions/)**: 30 localized technical solution pages (`en`, `ru`, `de`, `es`, `vi`, `zh` × 5 core industrial retrofit topics) registered in `sitemap-i18n.xml`.
+- **R3 Open Pack (/downloads/r3-open-pack/)**:
+  - `cad/cad_catalog.json` & `.csv`: 42 parametric AHU, Split-Coil, ND-Steel Drawer, and DN25–DN300 flange R12 DXF + watertight STL files.
+  - `dataset/datapackage.json`: 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset (`thermal_physics_dataset_3000.csv`/`.jsonl`).
+  - `bench/leaderboard.json`: Immutable 500-item ThermalEquip-Bench v1.0 evaluation baseline (`SHA-256: 16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa`).

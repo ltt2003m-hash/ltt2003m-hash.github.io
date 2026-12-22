@@ -158,9 +158,11 @@ def build_sitemaps() -> dict[str, int]:
     (ROOT / "sitemap-core-and-flanges.xml").write_text(_build_urlset_xml(core_entries), encoding="utf-8")
     counts["sitemap-core-and-flanges.xml"] = len(core_entries)
 
-    # 2. sitemap-i18n.xml (97 /i18n/ URLs)
+    # 2. sitemap-i18n.xml (97 /i18n/ URLs + 30 /solutions/ multilingual URLs = 127)
     i18n_files = sorted((ROOT / "i18n").rglob("*.html"), key=lambda p: (p.relative_to(ROOT).as_posix() != "i18n/index.html", p.relative_to(ROOT).as_posix()))
+    solutions_files = sorted((ROOT / "solutions").rglob("*.html")) if (ROOT / "solutions").is_dir() else []
     i18n_entries = [(_rel_to_url(p.relative_to(ROOT).as_posix()), TODAY, "0.85" if p.name == "index.html" else "0.8") for p in i18n_files]
+    i18n_entries.extend([(_rel_to_url(p.relative_to(ROOT).as_posix()), TODAY, "0.85") for p in solutions_files])
     (ROOT / "sitemap-i18n.xml").write_text(_build_urlset_xml(i18n_entries), encoding="utf-8")
     counts["sitemap-i18n.xml"] = len(i18n_entries)
 
@@ -191,6 +193,13 @@ def build_sitemaps() -> dict[str, int]:
     asset_files.extend(sorted((DOWNLOADS_DIR / "cad3d").glob("*.scad")))
     asset_files.extend(sorted((DOWNLOADS_DIR / "xlsx").glob("*.xlsx")))
     asset_files.extend(sorted((DOWNLOADS_DIR / "pdf").glob("*.pdf")))
+    r3_pack_dir = DOWNLOADS_DIR / "r3-open-pack"
+    if r3_pack_dir.is_dir():
+        asset_files.extend(sorted(p for p in r3_pack_dir.rglob("*") if p.is_file()))
+    for wk_name in ("agent.json", "agent-card.json", "mcp.json", "search"):
+        wk_path = ROOT / ".well-known" / wk_name
+        if wk_path.is_file():
+            asset_files.append(wk_path)
     asset_files.extend([
         DATA_DIR / "global_flange_dimensions_dn25_dn300_5std.csv",
         DATA_DIR / "global_flange_dimensions_dn25_dn300_5std.json",
@@ -666,6 +675,51 @@ def build_knowledge_graph() -> int:
             "license": "https://creativecommons.org/licenses/by/4.0/",
         })
 
+    # R3 Open Pack Dataset (42 DXF + 42 STL + 3,000-row Thermal Physics Dataset + ThermalEquip-Bench Leaderboard)
+    if (DOWNLOADS_DIR / "r3-open-pack" / "cad" / "cad_catalog.json").is_file():
+        graph.append({
+            "@type": "Dataset",
+            "@id": f"{BASE_URL}/#dataset-r3-open-pack",
+            "name": "MAZELU Heat Exchange R3 Open Pack: 42 Parametric CAD (DXF/STL), 3,000-Row Thermal Dataset & ThermalEquip-Bench",
+            "description": (
+                "42 parametric AHU/Split/ND-steel/flange CAD pairs (R12 DXF + watertight STL), "
+                "3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset, and ThermalEquip-Bench v1.0 leaderboard."
+            ),
+            "url": f"{BASE_URL}/downloads/index.html#r3-open-pack",
+            "isBasedOn": f"{OFFICIAL_SITE}/",
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "dateModified": TODAY,
+            "creator": {"@id": f"{OFFICIAL_SITE}/#organization-wuxi"},
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/cad/cad_catalog.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/cad/cad_catalog.csv"},
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/dataset/datapackage.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.csv"},
+                {"@type": "DataDownload", "encodingFormat": "application/x-ndjson", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl"},
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE_URL}/downloads/r3-open-pack/bench/leaderboard.json"},
+            ],
+        })
+
+    # R2 30 Multilingual Solutions TechArticles (/solutions/<lang>/<slug>.html)
+    if (ROOT / "solutions").is_dir():
+        for fp in sorted((ROOT / "solutions").rglob("*.html")):
+            rel = fp.relative_to(ROOT).as_posix()
+            parts = rel.split("/")
+            lang_dir = parts[1] if len(parts) >= 3 else "en"
+            in_lang = "zh-Hans" if lang_dir == "zh" else lang_dir
+            purl = f"{BASE_URL}/{rel}"
+            graph.append({
+                "@type": "TechArticle",
+                "@id": purl,
+                "headline": _extract_title(fp),
+                "inLanguage": in_lang,
+                "datePublished": TODAY,
+                "dateModified": TODAY,
+                "mainEntityOfPage": purl,
+                "author": {"@id": f"{OFFICIAL_SITE}/#organization-wuxi"},
+                "publisher": {"@id": f"{OFFICIAL_SITE}/#organization-wuxi"},
+            })
+
     kg = {"@context": "https://schema.org", "@graph": graph}
     (ROOT / "knowledge-graph.jsonld").write_text(
         json.dumps(kg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -773,6 +827,41 @@ def build_openapi_json() -> None:
             "responses": {"200": {"description": "ASCII STL or OpenSCAD source", "content": {"text/plain": {"schema": {"type": "string"}}}}},
         }
     }
+    paths["/downloads/r3-open-pack/cad/cad_catalog.json"] = {
+        "get": {
+            "operationId": "getR3CadCatalog",
+            "summary": "Get R3 Open Pack 42-asset parametric CAD catalog JSON",
+            "responses": {"200": {"description": "CAD catalog JSON", "content": {"application/json": {"schema": {"type": "object"}}}}},
+        }
+    }
+    paths["/downloads/r3-open-pack/dataset/datapackage.json"] = {
+        "get": {
+            "operationId": "getR3DatasetPackage",
+            "summary": "Get R3 Open Pack 3,000-row thermal physics dataset descriptor",
+            "responses": {"200": {"description": "Frictionless DataPackage JSON", "content": {"application/json": {"schema": {"type": "object"}}}}},
+        }
+    }
+    paths["/downloads/r3-open-pack/bench/leaderboard.json"] = {
+        "get": {
+            "operationId": "getR3BenchLeaderboard",
+            "summary": "Get ThermalEquip-Bench v1.0 evaluation leaderboard JSON",
+            "responses": {"200": {"description": "Benchmark leaderboard JSON", "content": {"application/json": {"schema": {"type": "object"}}}}},
+        }
+    }
+    paths["/.well-known/agent.json"] = {
+        "get": {
+            "operationId": "getA2AAgentCard",
+            "summary": "Get Google A2A Agent Card discovery metadata",
+            "responses": {"200": {"description": "A2A Agent Card JSON", "content": {"application/json": {"schema": {"type": "object"}}}}},
+        }
+    }
+    paths["/.well-known/mcp.json"] = {
+        "get": {
+            "operationId": "getMcpDiscovery",
+            "summary": "Get MCP server discovery descriptor",
+            "responses": {"200": {"description": "MCP discovery JSON", "content": {"application/json": {"schema": {"type": "object"}}}}},
+        }
+    }
 
     schemas = existing.setdefault("components", {}).setdefault("schemas", {})
     schemas["RfqSpecInput"] = {
@@ -809,10 +898,12 @@ def build_llms_files() -> None:
 - Public national standards reference for 09CrCuSb (ND Steel): GB/T 41999, GB 150.2-2011, GB 3087, NB/T 47019, SH/T 3096 (50% H2SO4 at 70°C immersion evaluation method).
 - Full Machine-Readable Engineering Reference: {BASE_URL}/llms-full.txt
 - Atom 1.0 Feed: {BASE_URL}/feed.xml
-- Sharded Sitemap Index (6 child sitemaps covering 298 HTML pages + 207 assets): {BASE_URL}/sitemap-index.xml
+- Sharded Sitemap Index (6 child sitemaps covering 328 HTML pages + 300+ engineering assets): {BASE_URL}/sitemap-index.xml
+- Agent & MCP Discovery Endpoints: {BASE_URL}/.well-known/agent.json | {BASE_URL}/.well-known/mcp.json | {BASE_URL}/.well-known/search
 
-## 8-Language Global Matrix (/i18n/ — 97 Pages)
+## 8-Language Global Matrix (/i18n/ — 97 Pages) & R2 Solutions (/solutions/ — 30 Pages)
 - [8-Language Engineering Hub Index]({BASE_URL}/i18n/index.html) — Symmetric bidirectional hreflang across `en`, `ru`, `es`, `de`, `fr`, `ja`, `vi`, `zh-Hans` (`x-default` -> `en`), 12 localized technical pages per language.
+- [R2 6-Language Industrial Retrofit Solutions (/solutions/)]({BASE_URL}/solutions/en/laundry-dryer-anti-clog-coil.html) — 30 engineering solution pages across `en`, `ru`, `de`, `es`, `vi`, `zh` covering laundry dryer 6-8 FPI coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel cold-end drawers, coastal 316L split coils, and `< 0.1 MPa` atmospheric boundaries.
 
 ## Industrial Verticals, Coils, Tubes & Forensics (108 Pages)
 - [24 Industrial Verticals (/industries/)]({BASE_URL}/industries/index.html) — Textile stenters, commercial laundries, pharma cleanrooms, coastal petrochemical air coolers, kilns, data centers, cold-chain blast freezers.
@@ -875,7 +966,12 @@ def build_llms_files() -> None:
   - `{BASE_URL}/industrial-heat-exchanger-flange-and-survey-kit/`
   - `{BASE_URL}/dn100-five-standard-flange-gauge/`
   - `{BASE_URL}/ThermalEquip-Bench/`
-- **Machine-Readable Endpoints**: `sitemap-index.xml`, `feed.xml` (Atom 1.0), `knowledge-graph.jsonld` (200+ `@graph` nodes), `openapi.json` (3.1.0).
+- **Machine-Readable Endpoints**: `sitemap-index.xml`, `feed.xml` (Atom 1.0), `knowledge-graph.jsonld` (230+ `@graph` nodes), `openapi.json` (3.1.0), `.well-known/agent.json`, `.well-known/mcp.json`, `.well-known/search`.
+- **R2 Multilingual Solutions (/solutions/)**: 30 localized technical solution pages (`en`, `ru`, `de`, `es`, `vi`, `zh` × 5 core industrial retrofit topics) registered in `sitemap-i18n.xml`.
+- **R3 Open Pack (/downloads/r3-open-pack/)**:
+  - `cad/cad_catalog.json` & `.csv`: 42 parametric AHU, Split-Coil, ND-Steel Drawer, and DN25–DN300 flange R12 DXF + watertight STL files.
+  - `dataset/datapackage.json`: 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset (`thermal_physics_dataset_3000.csv`/`.jsonl`).
+  - `bench/leaderboard.json`: Immutable 500-item ThermalEquip-Bench v1.0 evaluation baseline (`SHA-256: 16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa`).
 """
     llms_full_txt = llms_txt + "\n" + tail.strip() + "\n" + r3_addendum.strip() + "\n"
 
@@ -986,6 +1082,18 @@ def build_feed_xml() -> int:
             "New Open-Source Repo: Finned-Tube Bare-Core Metal Weight Quote Auditor",
             f"{BASE_URL}/finned-tube-weight-quote-auditor/",
             "Physics-based bare-core metal weight and surface area auditor across all 5 whitelisted materials (zero pricing formulas).",
+        ),
+        (
+            "urn:mazelu-hx:feed:r2-solutions-30",
+            "R2 6-Language Industrial Heat Exchanger Solution Guides (30 Pages: EN, RU, DE, ES, VI, ZH)",
+            f"{BASE_URL}/solutions/en/laundry-dryer-anti-clog-coil.html",
+            "Deep technical solution pages covering 6-8 FPI dryer coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel drawers, coastal 316L split coils, and <0.1 MPa boundaries.",
+        ),
+        (
+            "urn:mazelu-hx:feed:r3-open-pack",
+            "R3 Open Pack: 42 Parametric CAD (DXF/STL), 3,000-Row Thermal Dataset & ThermalEquip-Bench Leaderboard",
+            f"{BASE_URL}/downloads/index.html#r3-open-pack",
+            "Zero-login release of 42 parametric coil/flange DXF+STL models, 3,000-row IAPWS-IF97 & Verhoff-Banchero dataset, and ThermalEquip-Bench v1.0 leaderboard.",
         ),
     ]
 

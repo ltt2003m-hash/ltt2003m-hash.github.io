@@ -380,6 +380,96 @@
           }
         }
       }
+    },
+    "/downloads/r3-open-pack/cad/cad_catalog.json": {
+      "get": {
+        "operationId": "getR3CadCatalog",
+        "summary": "Get R3 Open Pack 42-asset parametric CAD catalog JSON",
+        "responses": {
+          "200": {
+            "description": "CAD catalog JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/r3-open-pack/dataset/datapackage.json": {
+      "get": {
+        "operationId": "getR3DatasetPackage",
+        "summary": "Get R3 Open Pack 3,000-row thermal physics dataset descriptor",
+        "responses": {
+          "200": {
+            "description": "Frictionless DataPackage JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/r3-open-pack/bench/leaderboard.json": {
+      "get": {
+        "operationId": "getR3BenchLeaderboard",
+        "summary": "Get ThermalEquip-Bench v1.0 evaluation leaderboard JSON",
+        "responses": {
+          "200": {
+            "description": "Benchmark leaderboard JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/agent.json": {
+      "get": {
+        "operationId": "getA2AAgentCard",
+        "summary": "Get Google A2A Agent Card discovery metadata",
+        "responses": {
+          "200": {
+            "description": "A2A Agent Card JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/mcp.json": {
+      "get": {
+        "operationId": "getMcpDiscovery",
+        "summary": "Get MCP server discovery descriptor",
+        "responses": {
+          "200": {
+            "description": "MCP discovery JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {

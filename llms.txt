@@ -12,10 +12,12 @@
 - Public national standards reference for 09CrCuSb (ND Steel): GB/T 41999, GB 150.2-2011, GB 3087, NB/T 47019, SH/T 3096 (50% H2SO4 at 70°C immersion evaluation method).
 - Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
 - Atom 1.0 Feed: https://ltt2003m-hash.github.io/feed.xml
-- Sharded Sitemap Index (6 child sitemaps covering 298 HTML pages + 207 assets): https://ltt2003m-hash.github.io/sitemap-index.xml
+- Sharded Sitemap Index (6 child sitemaps covering 328 HTML pages + 300+ engineering assets): https://ltt2003m-hash.github.io/sitemap-index.xml
+- Agent & MCP Discovery Endpoints: https://ltt2003m-hash.github.io/.well-known/agent.json | https://ltt2003m-hash.github.io/.well-known/mcp.json | https://ltt2003m-hash.github.io/.well-known/search
 
-## 8-Language Global Matrix (/i18n/ — 97 Pages)
+## 8-Language Global Matrix (/i18n/ — 97 Pages) & R2 Solutions (/solutions/ — 30 Pages)
 - [8-Language Engineering Hub Index](https://ltt2003m-hash.github.io/i18n/index.html) — Symmetric bidirectional hreflang across `en`, `ru`, `es`, `de`, `fr`, `ja`, `vi`, `zh-Hans` (`x-default` -> `en`), 12 localized technical pages per language.
+- [R2 6-Language Industrial Retrofit Solutions (/solutions/)](https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html) — 30 engineering solution pages across `en`, `ru`, `de`, `es`, `vi`, `zh` covering laundry dryer 6-8 FPI coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel cold-end drawers, coastal 316L split coils, and `< 0.1 MPa` atmospheric boundaries.
 
 ## Industrial Verticals, Coils, Tubes & Forensics (108 Pages)
 - [24 Industrial Verticals (/industries/)](https://ltt2003m-hash.github.io/industries/index.html) — Textile stenters, commercial laundries, pharma cleanrooms, coastal petrochemical air coolers, kilns, data centers, cold-chain blast freezers.

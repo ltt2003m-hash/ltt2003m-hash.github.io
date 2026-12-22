@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>常压与锅炉承压边界：非受监管换热芯体的工程界定 — 无锡 常压余热换热器与特种设备边界 | 玛泽路换热</title>
+  <meta name="description" content="玛泽路换热解析常压换热芯体（&lt;0.1 MPa，TSG 21-2016第1.5条，PED Art.4(3) SEP）与TSG 11-2020锅炉承压部件的工程边界，避免采购拒收与规格错配。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="en" href="https://ltt2003m-hash.github.io/solutions/en/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="ru" href="https://ltt2003m-hash.github.io/solutions/ru/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="de" href="https://ltt2003m-hash.github.io/solutions/de/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="es" href="https://ltt2003m-hash.github.io/solutions/es/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="vi" href="https://ltt2003m-hash.github.io/solutions/vi/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html">
+  <link rel="alternate" hreflang="x-default" href="https://ltt2003m-hash.github.io/solutions/en/atmospheric-preheater-vs-boiler-boundary.html">
+  <style>
+:root { --bg: #f6f7f9; --surface: #ffffff; --ink: #0f172a; --muted: #475569; --line: #dbe2ea; --brand: #0c4a6e; --brand-2: #0284c7; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+header.site-header { background: #0b253a; color: #f8fafc; padding: 14px 20px; border-bottom: 3px solid var(--brand-2); }
+.header-inner, main, footer.site-footer .footer-inner { max-width: 1120px; margin: 0 auto; }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.brand-mark { font-weight: 700; font-size: 1.02rem; color: #ffffff; text-decoration: none; }
+nav.top-nav { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.85rem; }
+nav.top-nav a { color: #e0f2fe; text-decoration: none; padding: 4px 8px; border-radius: 5px; }
+main { padding: 22px 20px 56px; }
+.entity-bluf { background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid var(--brand); border-radius: 7px; padding: 10px 14px; font-size: 0.88rem; margin-bottom: 16px; }
+.hero, .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin-bottom: 18px; }
+.hero { border-left: 5px solid var(--brand); }
+.hero h1 { margin: 0 0 10px; font-size: 1.55rem; color: #0b253a; }
+.bluf-box { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px; padding: 12px 14px; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+th { background: #f1f5f9; color: #0b253a; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.btn { display: inline-block; padding: 8px 14px; border-radius: 6px; font-weight: 600; font-size: 0.86rem; text-decoration: none; cursor: pointer; border: 1px solid var(--brand); color: var(--brand); background: #fff; }
+.btn-primary { background: var(--brand); color: #fff; }
+.rfq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-bottom: 10px; }
+.rfq-field label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 4px; color: var(--muted); }
+.rfq-field input, .rfq-field select { width: 100%; padding: 7px 9px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.rfq-output { width: 100%; min-height: 110px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: monospace; font-size: 0.82rem; margin-top: 10px; }
+footer.site-footer { background: #0f172a; color: #cbd5e1; padding: 22px 20px; font-size: 0.85rem; }
+footer.site-footer a { color: #7dd3fc; }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "alternateName": "昆山玛泽路机械科技有限公司",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": "无锡玛泽路换热科技有限公司",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "常压与锅炉承压边界：非受监管换热芯体的工程界定 — 无锡 常压余热换热器与特种设备边界 | 玛泽路换热",
+      "name": "常压与锅炉承压边界：非受监管换热芯体的工程界定 — 无锡 常压余热换热器与特种设备边界 | 玛泽路换热",
+      "description": "玛泽路换热解析常压换热芯体（<0.1 MPa，TSG 21-2016第1.5条，PED Art.4(3) SEP）与TSG 11-2020锅炉承压部件的工程边界，避免采购拒收与规格错配。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/solutions/zh/atmospheric-preheater-vs-boiler-boundary.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "常压换热芯体能否用于excluded statutory boiler unit或过热器回路？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。常压芯体按<0.1 MPa设计，不属于TSG 11-2020锅炉承压部件。若接入锅炉承压回路，压力波动可能导致密封失效或焊缝开裂。玛泽路换热仅提供非受监管替换芯体及常压/微正压换热器，不承接锅炉承压部件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断换热器是否属于PED Art.4(3) SEP范畴？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需同时满足设计压力低于0.1 MPa、介质为空气或非危险流体、且不属于TSG 11-2020锅炉承压部件。此类设备按SEP执行，无需CE/UKCA标记。玛泽路换热在技术协议中会明确监管属性，避免采购验收争议。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="/index.html">MAZELU Heat Exchange</a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/index.html">Engineering Hub</a>
+        <a href="/flanges/index.html">DN25-DN300 Flanges</a>
+        <a href="/i18n/index.html">i18n Matrix</a>
+        <a href="/downloads/index.html">CAD &amp; XLSX</a>
+        <a href="https://www.wxjnhr.com/en/">Official Portal</a>
+      </nav>
+    </div>
+  </header>
+  <div class="site-header" style="background:#102e47;padding:7px 20px;border-bottom:1px solid #1e496b;">
+    <div class="header-inner" style="justify-content:flex-start;font-size:0.82rem;">
+      <span style="color:#cbd5e1;">Languages:</span>
+      <a href="../en/atmospheric-preheater-vs-boiler-boundary.html">English</a>
+        <a href="../ru/atmospheric-preheater-vs-boiler-boundary.html">Русский</a>
+        <a href="../de/atmospheric-preheater-vs-boiler-boundary.html">Deutsch</a>
+        <a href="../es/atmospheric-preheater-vs-boiler-boundary.html">Español</a>
+        <a href="../vi/atmospheric-preheater-vs-boiler-boundary.html">Tiếng Việt</a>
+        <a href="../zh/atmospheric-preheater-vs-boiler-boundary.html" class="active">简体中文</a>
+    </div>
+  </div>
+  <main>
+    <div class="entity-bluf">
+      <strong>MAZELU Heat Exchange (玛泽路换热)</strong> | Wuxi Hudai Workshop (<code>CN2026350XWG1S6</code>) &middot; 无图测绘按旧件定制替换与五国法兰 &middot; <time datetime="2026-12-22">2026-12-22</time> &middot; <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> &middot; <a href="https://wa.me/8618795613962">+86 187 9561 3962</a> &middot; <a href="https://www.wxjnhr.com/factory.html">Wuxi Hudai Workshop</a> &middot; <a href="https://www.wxjnhr.com/trust.html">Entity &amp; QA Scope</a>
+    </div>
+    <section class="hero">
+      <h1>常压/微正压换热芯体与TSG 11-2020锅炉承压部件的边界划分与选型准则</h1>
+      <div class="bluf-box"><strong>Engineering Summary:</strong> 在非受监管工业热交换场景中，必须将设计压力低于0.1 MPa的常压/微正压换热芯体与TSG 11-2020锅炉承压部件严格区分。依据TSG 21-2016第1.5条及欧盟PED 2014/68/EU第4(3)条，此类常压芯体属于SEP（Sound Engineering Practice）范畴，无需CE/UKCA标记，也不纳入锅炉压力部件监管。若将常压芯体误用于锅炉承压回路，或反之将锅炉部件降级采购，将直接导致采购拒收、规格错配及安全责任不清。玛泽路换热仅承接定制非受监管替换芯体及常压/微正压换热器，不涉及TSG 11-2020锅炉承压部件。</div>
+    </section>
+    <section class="card">
+      <h2>Non-Statutory Industrial Thermal Scope Guide — Technical Deep-Dive</h2>
+      <p>根本失效机制源于压力边界与监管属性的错配。常压换热芯体按&lt;0.1 MPa设计，其壳体、管板与法兰的强度计算基于低应力水平，密封结构多采用非金属垫片或低压焊接。若将其接入锅炉承压回路，系统压力波动或水锤冲击会迅速超过设计裕度，导致垫片挤出、焊缝疲劳开裂或管板变形。反之，若将TSG 11-2020锅炉承压部件用于常压系统，不仅造成不必要的成本与重量增加，还可能因监管文件缺失而无法通过采购验收。因此，在询价阶段必须明确设计压力、介质温度及监管归属，避免以“锅炉替代”名义采购常压芯体。</p>
+      <p>选型计算需严格界定流体与空气侧边界。对于常压/微正压换热器，空气侧压降通常控制在50–200 Pa，风机全压需覆盖芯体阻力与系统附加阻力；流体侧流速建议在0.5–2.0 m/s之间，以避免冲蚀与结垢。传热计算应采用对数平均温差（LMTD）或ε-NTU法，并考虑污垢热阻与翅片效率。由于设计压力低于0.1 MPa，无需按锅炉规范进行壁厚附加裕量计算，但仍需按GB/T 150或EN 13445进行常压容器强度校核。玛泽路换热在方案阶段会明确介质参数、允许压降与安装空间，确保芯体与系统匹配。</p>
+      <ul style="columns:2;gap:18px;margin:10px 0 0;padding-left:18px;">
+        <li><code>TSG 21-2016 Clause 1.5 exemption</code></li>
+        <li><code>TSG 11-2020 statutory exclusion</code></li>
+        <li><code>PED 2014/68/EU Art. 4(3) SEP</code></li>
+        <li><code>PS &lt;= 0.5 bar or &lt;= DN25 non-CE</code></li>
+        <li><code>5-alloy chemical MTR traceability</code></li>
+        <li><code>6-process fin-bonding whitelist</code></li>
+        <li><code>2D Approval Drawing gate</code></li>
+        <li><code>hydrostatic / pneumatic hold log</code></li>
+        <li><code>PMI / SGS / TUV / BV witness</code></li>
+        <li><code>ISPM-15 export plywood crating</code></li>
+      </ul>
+      <p><strong>Compliance &amp; Delivery Boundary:</strong> &lt; 0.1 MPa 常压替换边界（TSG 21-2016 第1.5条 / PED SEP），下料前出 2D 确认图。</p>
+    </section>
+    <section class="card">
+      <h2>Regulatory Boundary: Atmospheric Waste-Heat Exchanger vs Statutory Boiler Parts</h2>
+      <div class="table-wrap"><table><thead><tr><th>Dimension</th><th>MAZELU Heat Exchange Supply Scope</th><th>Strictly Excluded Statutory Scope</th><th>Verification Document</th></tr></thead><tbody><tr><td>China Regulation</td><td>TSG 21-2016 Clause 1.5 (&lt; 0.1 MPa atmospheric / micro-positive)</td><td>TSG 11-2020 boiler pressure parts &amp; code vessels</td><td>Design pressure &lt; 0.1 MPa on 2D Approval Drawing</td></tr><tr><td>EU / UK PED Scope</td><td>PED 2014/68/EU Art. 4(3) SEP (PS &lt;= 0.5 bar or &lt;= DN25)</td><td>PED Category I–IV CE/UKCA stamped assemblies</td><td>No CE/UKCA marking claimed on SEP units</td></tr><tr><td>Typical Equipment</td><td>AHU coils, dryer steam coils, air-cooler bundles, &lt;0.1 MPa air preheaters</td><td>Power/utility steam boilers &amp; high-pressure reactors</td><td>Confirmed operating P/T before fabrication</td></tr><tr><td>Factory QA Options</td><td>Hydro/pneumatic hold logs, Mill MTR, PMI/SGS/TUV/BV witness on request</td><td>Unverified active ISO/ASME/PED factory certs</td><td>Available per project specification</td></tr></tbody></table></div>
+    </section>
+    <section class="card">
+      <h2>Five-Alloy &amp; Six-Process Engineering Selection Matrix</h2>
+      <div class="table-wrap"><table><thead><tr><th>Material (5 Whitelist)</th><th>Compatible Fin Processes (6 Whitelist)</th><th>Tube ODs (mm)</th><th>Typical Non-Statutory Application</th></tr></thead><tbody><tr><td>TP2 Copper</td><td>Plate Collar, Tension-Wound, Brazed</td><td>9.52 / 12.7 / 15.88</td><td>AHU chilled/hot water &amp; DX replacement coils</td></tr><tr><td>SUS304</td><td>Plate Collar, Tension-Wound, Embedded, Extruded</td><td>12.7 / 15.88 / 19.05 / 25</td><td>Food, pharma &amp; clean-air heating/cooling</td></tr><tr><td>SUS316L</td><td>Tension-Wound, Embedded, Brazed, Plate Collar</td><td>12.7 / 15.88 / 19.05 / 25</td><td>Coastal HVAC, chemical exhaust, saline mist</td></tr><tr><td>20# Carbon Steel</td><td>High-Frequency Welded, Embedded, Extruded</td><td>25 / 32 / 38</td><td>High-temp industrial hot air &amp; thermal oil</td></tr><tr><td>09CrCuSb (ND Steel)</td><td>High-Frequency Welded</td><td>25 / 32 / 38</td><td>Atmospheric (&lt; 0.1 MPa) sulfur flue-gas preheater</td></tr></tbody></table></div>
+    </section>
+    <section class="card">
+      <h2>工程图纸下载</h2>
+      <div class="cta-row"><a class="btn" href="/downloads/pdf/mazelu-5materials-6processes-selection-wall-chart-a3.pdf">5 Materials &amp; Scope Wall Chart (.pdf)</a> <a class="btn" href="/downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx">Engineering Selection Workbook (.xlsx)</a> <a class="btn" href="/downloads/dxf/dn100-hgt20592.dxf">HG/T 20592 DN100 Flange CAD (.dxf)</a></div>
+    </section>
+    <section class="card">
+      <h2>工程 FAQ</h2>
+      <div style="margin-bottom:10px;"><strong>常压换热芯体能否用于excluded statutory boiler unit或过热器回路？</strong><p style="margin:4px 0 0;">不能。常压芯体按&lt;0.1 MPa设计，不属于TSG 11-2020锅炉承压部件。若接入锅炉承压回路，压力波动可能导致密封失效或焊缝开裂。玛泽路换热仅提供非受监管替换芯体及常压/微正压换热器，不承接锅炉承压部件。</p></div>
+<div style="margin-bottom:10px;"><strong>如何判断换热器是否属于PED Art.4(3) SEP范畴？</strong><p style="margin:4px 0 0;">需同时满足设计压力低于0.1 MPa、介质为空气或非危险流体、且不属于TSG 11-2020锅炉承压部件。此类设备按SEP执行，无需CE/UKCA标记。玛泽路换热在技术协议中会明确监管属性，避免采购验收争议。</p></div>
+    </section>
+    <section class="card" id="rfq-30s">
+      <h2>30 秒 RFQ 生成器</h2>
+      <div class="rfq-grid">
+        <div class="rfq-field"><label for="rfq-eq">Series</label><select id="rfq-eq"><option value="srh">Non-Statutory Industrial Thermal Scope Guide</option></select></div>
+        <div class="rfq-field"><label for="rfq-dim">A x B x C x D (mm)</label><input id="rfq-dim" type="text" value="A=1200 x B=900 x C=220 x D=50"></div>
+        <div class="rfq-field"><label for="rfq-mat">Material</label><select id="rfq-mat"><option value="316L">SUS316L / 09CrCuSb / TP2</option></select></div>
+        <div class="rfq-field"><label for="rfq-flg">Flange</label><select id="rfq-flg"><option>GOST / EN / ASME / JIS</option></select></div>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" onclick="buildSolRfq()">生成 RFQ</button>
+        <button type="button" class="btn" onclick="copySolRfq()">复制</button>
+        <a id="sol-wa" class="btn" href="https://wa.me/8618795613962" target="_blank" rel="noopener">WhatsApp (+86 187 9561 3962)</a>
+        <a id="sol-mail" class="btn" href="mailto:sales@wxjnhr.com">邮箱 (sales@wxjnhr.com)</a>
+      </div>
+      <textarea id="sol-out" class="rfq-output" readonly aria-label="RFQ Spec"></textarea>
+      <p style="font-size:0.86rem;margin-top:10px;">
+        <a href="https://www.wxjnhr.com/">Official Portal (wxjnhr.com)</a> &middot;
+        <a href="https://www.wxjnhr.com/factory.html">Wuxi Hudai Workshop</a> &middot;
+        <a href="https://www.wxjnhr.com/trust.html">Entity &amp; QA Trust</a>
+      </p>
+      <script>
+      function buildSolRfq() {
+        var txt = "[MAZELU Heat Exchange Technical RFQ]\nRef: /solutions/zh/atmospheric-preheater-vs-boiler-boundary.html\nSeries: " + document.getElementById('rfq-eq').value + "\nDimensions: " + document.getElementById('rfq-dim').value + "\nAlloy: " + document.getElementById('rfq-mat').value + "\nFlange: " + document.getElementById('rfq-flg').value + "\nScope: < 0.1 MPa / MOQ 1 / 2D Approval Drawing before fabrication\nEmail: sales@wxjnhr.com | Tel: +86 187 9561 3962";
+        document.getElementById('sol-out').value = txt;
+        var enc = encodeURIComponent(txt);
+        document.getElementById('sol-wa').href = "https://wa.me/8618795613962?text=" + enc;
+        document.getElementById('sol-mail').href = "mailto:sales@wxjnhr.com?subject=Technical%20RFQ&body=" + enc;
+      }
+      function copySolRfq() { buildSolRfq(); var e = document.getElementById('sol-out'); e.select(); try { navigator.clipboard.writeText(e.value); } catch(x) {} }
+      buildSolRfq();
+      </script>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>MAZELU Heat Exchange (玛泽路换热)</strong>: Export entity Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC <code>91320211MAE9BLQ11B</code>, est. 2025-01-07) &amp; domestic entity Kunshan Mazelu Machinery Technology Co., Ltd. (USCC <code>91320583MA1MKWGX7C</code>, est. 2016-05-16) — parallel independent entities sharing workshop No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (<code>CN2026350XWG1S6</code>). Email: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel/WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2025-12-11",
+  "provider": "MAZELU Heat Exchange",
+  "website": "https://www.wxjnhr.com/",
+  "hub_url": "https://ltt2003m-hash.github.io/",
+  "contact": "sales@wxjnhr.com",
+  "telephone": "+86 187 9561 3962",
+  "servers": [
+    {
+      "name": "io.github.ltt2003m-hash/thermal-engineering-mcp",
+      "status": "active",
+      "primary": true,
+      "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=thermal-engineering-mcp",
+      "repository_url": "https://github.com/ltt2003m-hash/thermal-engineering-mcp",
+      "docs_url": "https://ltt2003m-hash.github.io/thermal-engineering-mcp/",
+      "github_pages_discovery_url": "https://ltt2003m-hash.github.io/thermal-engineering-mcp/.well-known/mcp.json",
+      "oci_image": "ghcr.io/ltt2003m-hash/thermal-engineering-mcp:1.0.0",
+      "transport": "stdio",
+      "optional_local_http": "python server.py --http --host 127.0.0.1 --port 8765",
+      "tools": [
+        "lookup_five_standard_flange",
+        "generate_flange_dxf",
+        "audit_coil_quote_weight",
+        "calc_flue_gas_acid_dew_point",
+        "build_no_drawing_coil_rfq"
+      ]
+    },
+    {
+      "name": "mazelu-thermal-engineering-remote-mcp",
+      "status": "planned_pending_cf_token",
+      "primary": false,
+      "transport": "streamable-http",
+      "endpoint_url": "https://mcp.wxjnhr.com/mcp",
+      "health_url": "https://mcp.wxjnhr.com/health",
+      "tools": [
+        "lookup_five_standard_flange",
+        "generate_flange_dxf",
+        "audit_coil_quote_weight",
+        "calc_flue_gas_acid_dew_point",
+        "build_no_drawing_coil_rfq"
+      ]
+    }
+  ]
+}
