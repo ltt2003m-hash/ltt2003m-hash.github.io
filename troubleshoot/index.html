@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>30 Heat Exchanger Failure Forensics &amp; Troubleshooting Guides — Wuxi | MAZELU Heat Exchange</title>
+  <meta name="description" content="30 industrial coil failure forensic pages by MAZELU Heat Exchange (Wuxi Hudai): condensate corrosion, SCC, plugging, waterhammer, GOST -5mm, LH/RH handing, and physics formulas.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/troubleshoot/index.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+  --alert-bg: #fef2f2;
+  --alert-border: #dc2626;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.88rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main { padding: 24px 20px 56px; }
+.breadcrumb { font-size: 0.86rem; color: var(--muted); margin-bottom: 12px; }
+.breadcrumb a { color: var(--brand); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.hero h1 { margin: 8px 0 10px; font-size: 1.68rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.non-oem-banner {
+  background: #fffbeb;
+  border: 2px solid #d97706;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 14px 0;
+  font-size: 0.93rem;
+  color: #78350f;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.89rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 18px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.26rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.04rem; color: var(--brand); margin: 14px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 14px 0; }
+.stat-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.02em; }
+.stat-val { font-size: 1.02rem; font-weight: 700; color: #0b253a; margin-top: 2px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.01rem; }
+.tile p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+  margin: 12px 0;
+}
+.svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.badge-ok { background: #dcfce7; color: #166534; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.formula-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--brand-2);
+  border: 1px solid #cbd5e1;
+  border-left-width: 4px;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 12px 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.89rem;
+}
+.tree-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 12px 0;
+}
+.tree-box ol { margin: 6px 0 0; padding-left: 20px; }
+.tree-box li { margin-bottom: 6px; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+.rfq-box {
+  background: #f0f9ff;
+  border: 1px solid #7dd3fc;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.rfq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.rfq-field label { display: block; font-size: 0.8rem; font-weight: 600; color: #0b253a; margin-bottom: 3px; }
+.rfq-field input, .rfq-field select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  font-size: 0.88rem;
+  background: #fff;
+}
+.rfq-out {
+  width: 100%;
+  min-height: 112px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  font-size: 0.87rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "headline": "30 Heat Exchanger Failure Forensics & Troubleshooting Guides — Wuxi | MAZELU Heat Exchange",
+      "name": "30 Heat Exchanger Failure Forensics & Troubleshooting Guides — Wuxi | MAZELU Heat Exchange",
+      "description": "30 industrial coil failure forensic pages by MAZELU Heat Exchange (Wuxi Hudai): condensate corrosion, SCC, plugging, waterhammer, GOST -5mm, LH/RH handing, and physics formulas.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/troubleshoot/index.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/troubleshoot/index.html",
+      "about": "30 Heat Exchanger Failure Forensics & Troubleshooting Guides — Wuxi | MAZELU Heat Exchange"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="../index.html">Hub</a>
+        <a href="../industries/index.html">Industries (24)</a>
+        <a href="../coils/index.html">Coils &amp; Non-OEM</a>
+        <a href="../tubes/index.html">Tube ODs</a>
+        <a href="../troubleshoot/index.html">Troubleshoot (30)</a>
+        <a href="../flanges/index.html">Flanges</a>
+        <a href="../guides/index.html">Guides</a>
+        <a href="../downloads/index.html">Downloads</a>
+        <a href="../i18n/index.html">8 Languages</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="meta-bar">
+      <span><strong>MAZELU Heat Exchange</strong> | Wuxi Hudai Workshop</span>
+      <span><strong>custom</strong> <strong>replacement</strong> | <strong>no-drawing</strong> <strong>survey</strong> | flange &amp; handing</span>
+      <span><time datetime="2026-12-22">2026-12-22</time> | <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+    </div>
+    <div class="breadcrumb">
+      <a href="../index.html">Hub</a> &rsaquo;
+      <a href="index.html">Troubleshoot (30 Cases)</a> &rsaquo;
+      <span>All 30 Forensic Guides</span>
+    </div>
+
+    <div class="hero">
+      <h1>30 Industrial Coil &amp; Flange Failure Forensic Diagnosis Guides</h1>
+      <div class="bluf-box"><strong>Direct Answer:</strong> Ordering an identical replacement coil without diagnosing why the old one leaked or choked repeats the exact same failure in 12 months. <strong>MAZELU Heat Exchange</strong> documents <strong>30 field failure mechanisms</strong> with governing physics equations, decision trees, and verified countermeasure specs (MOQ 1).</div>
+    </div>
+    <section class="card">
+      <h2>All 30 Forensic Failure Pages</h2>
+      <div class="svg-card"><svg viewBox="0 0 740 190" role="img" aria-label="30 Heat Exchanger Failure Forensic Categories">
+  <title>30 Industrial Coil Failure Forensics — 4 Root-Cause Domains</title>
+  <rect x="0" y="0" width="740" height="190" fill="#f8fafc"/>
+  <text x="18" y="24" font-size="13" font-weight="700" fill="#0b253a">MAZELU Heat Exchange — 30-Case Failure Forensics &amp; Root-Cause Triage</text>
+  <rect x="20" y="45" width="165" height="110" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="102" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Metallurgy &amp; Chemistry</text>
+  <text x="102" y="95" text-anchor="middle" font-size="9.5" fill="#0f172a">Acid dew point, Cl- pitting</text>
+  <text x="102" y="114" text-anchor="middle" font-size="9.5" fill="#475569">SCC, Cu/Al galvanic, HAZ</text>
+  <rect x="200" y="45" width="165" height="110" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="282" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Steam &amp; Condensate</text>
+  <text x="282" y="95" text-anchor="middle" font-size="9.5" fill="#0f172a">Waterhammer, steam stall</text>
+  <text x="282" y="114" text-anchor="middle" font-size="9.5" fill="#475569">Vacuum collapse, freeze</text>
+  <rect x="380" y="45" width="165" height="110" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="462" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#0c4a6e">Fouling &amp; Hydraulics</text>
+  <text x="462" y="95" text-anchor="middle" font-size="9.5" fill="#0f172a">Air/tube plugging, lint</text>
+  <text x="462" y="114" text-anchor="middle" font-size="9.5" fill="#475569">Erosion, coking, gelation</text>
+  <rect x="560" y="45" width="160" height="110" rx="6" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="640" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Flange &amp; Survey Traps</text>
+  <text x="640" y="95" text-anchor="middle" font-size="9.5" fill="#0f172a">GOST -5mm, DN65 4/8</text>
+  <text x="640" y="114" text-anchor="middle" font-size="9.5" fill="#475569">LH/RH, doorway, thin wall</text>
+  <text x="18" y="176" font-size="9.5" fill="#475569">Every page includes governing physics formula, step-by-step decision tree, SVG diagram &amp; direct 30-Sec RFQ cure.</text>
+</svg></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Domain</th><th>Forensic Diagnosis Page</th><th>Observable Field Symptom</th><th>Verified Countermeasure</th></tr></thead>
+          <tbody><tr><td>1</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="corrosive-agents-in-condensate.html"><strong>Corrosive Agents in Steam &amp; Flue Condensate (CO2 / O2 / SOx / Cl-)</strong></a></td><td>Grooved internal thinning along tube bottom (carbonic acid) or uniform external wet-end pitting</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>2</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="stress-corrosion-cracking.html"><strong>Chloride &amp; Ammonia Stress Corrosion Cracking (SCC) in Coils</strong></a></td><td>Brittle spiderweb cracking near expanded U-bends, welded headers, or tube-sheet joints with zero wall thinning</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>3</td><td><span class="badge">Fouling &amp; Airflow</span></td><td><a href="air-side-plugging.html"><strong>Air-Side Fin Face Plugging, Dust Caking &amp; Fan Static Overload</strong></a></td><td>Airflow drops &gt; 30%, downstream static pressure collapses, fan motor amps spike or trip overload</td><td>304 Stainless Steel / 15.88 mm</td></tr><tr><td>4</td><td><span class="badge">Fouling &amp; Airflow</span></td><td><a href="tube-side-plugging.html"><strong>Tube-Side Scale, Bio-Slime &amp; Silt Plugging in Multi-Circuit Coils</strong></a></td><td>Uneven thermal strips across coil height (cold/warm bands), high water Delta-P, low flow rate</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>5</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="steam-waterhammer.html"><strong>Steam Coil Waterhammer, Bang Shock &amp; Split Return Bends</strong></a></td><td>Violent metallic banging on valve opening, crushed/ballooned return headers, split U-bends</td><td>20# Carbon Steel / 15.88 mm</td></tr><tr><td>6</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="condensate-pooling.html"><strong>Condensate Pooling, Steam Stall &amp; Cold Bottom-Row Stratification</strong></a></td><td>Bottom 30% of steam coil stays lukewarm (&lt; 45 °C) while top rows overheat air</td><td>20# Carbon Steel / 15.88 mm</td></tr><tr><td>7</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="nd-steel-acid-dew-point-perforation.html"><strong>Sulfuric Acid Dew-Point Perforation &amp; 09CrCuSb ND Steel Remedy (&lt; 0.1 MPa)</strong></a></td><td>Uniform honeycomb thinning and perforation strictly on the cold air-inlet flue-gas rows</td><td>09CrCuSb (ND Steel) / 25 mm</td></tr><tr><td>8</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="316l-chloride-pitting.html"><strong>Coastal Chloride Pitting on Cu/Al vs 304 vs 316L Coils</strong></a></td><td>Deep pinholes under wet tube-sheet collars &amp; crumbled white-oxide aluminum fins within 18 months</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>9</td><td><span class="badge">Hydraulics &amp; Sizing</span></td><td><a href="aspect-ratio-maldistribution.html"><strong>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)</strong></a></td><td>One corner or far half of coil achieves only 40% thermal transfer despite full pump/steam flow</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>10</td><td><span class="badge">Fouling &amp; Airflow</span></td><td><a href="laundry-lint-bridging.html"><strong>Commercial Laundry Lint Bridging &amp; Compressed-Air Fin Buckling</strong></a></td><td>Drying cycle time doubles from 32 min to 65 min; lint mat peels off coil face like felt carpet</td><td>20# Carbon Steel / 15.88 mm</td></tr><tr><td>11</td><td><span class="badge">Hydraulics &amp; Sizing</span></td><td><a href="pressure-drop-surging.html"><strong>Two-Phase Boiling / Condensing Pressure-Drop Surging &amp; Choking</strong></a></td><td>Oscillating outlet temperature, rhythmic pipe vibration, and alternating flood/starve cycles</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>12</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="gost-en-5mm-flange-od-mismatch.html"><strong>GOST 33259 vs EN 1092-1 5 mm Flange OD Mismatch (DN32–DN200)</strong></a></td><td>Replacement flange hits valve bonnet, insulation jacket, or adjacent flange rim despite identical PCD &amp; bolt count</td><td>20# Carbon Steel / 25 mm</td></tr><tr><td>13</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="reversed-lh-rh-handing.html"><strong>Reversed Left-Hand (LH) / Right-Hand (RH) Coil Handing Errors</strong></a></td><td>New coil arrives with supply/return headers on the wrong side of the AHU access corridor, blocking piping tie-in</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>14</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="winter-freeze-bursting.html"><strong>Winter Freeze Bursting in Sub-Zero Fresh-Air Preheaters &amp; Water Coils</strong></a></td><td>Bulged copper/steel return bends or longitudinal split cracks along air-entering bottom row after cold snaps</td><td>Copper (TP2) + Al/Cu Fins / 15.88 mm</td></tr><tr><td>15</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="vacuum-breaker-collapse.html"><strong>Sub-Atmospheric Steam Vacuum Collapse &amp; Crushed Return Headers</strong></a></td><td>Collapsed thin-wall tubes or stalled drainage whenever steam control valve shuts off abruptly</td><td>20# Carbon Steel / 15.88 mm</td></tr><tr><td>16</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="copper-aluminum-galvanic-corrosion.html"><strong>Copper-Aluminum Galvanic Fin Shedding in Wet &amp; Coastal Environments</strong></a></td><td>Aluminum fins crumble into white Al(OH)3 powder; fins spin freely on bare copper tubes</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>17</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="fin-collar-loosening.html"><strong>Thermal-Cycling Fin Collar Loosening &amp; Silent Capacity Loss</strong></a></td><td>Coil looks clean externally, steam pressure and airflow are normal, yet outlet air temperature drops 20%–35%</td><td>20# Carbon Steel / 19.05 mm</td></tr><tr><td>18</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="steam-trap-backpressure.html"><strong>Steam Trap Backpressure, Undersized Orifice &amp; Condensate Backing</strong></a></td><td>Coil heats well at startup then gradually loses capacity over 20 minutes; trap discharges continuously cold</td><td>20# Carbon Steel / 15.88 mm</td></tr><tr><td>19</td><td><span class="badge">Fouling &amp; Airflow</span></td><td><a href="moisture-carryover-high-face-velocity.html"><strong>Chilled-Water Moisture Carryover Into HEPA &amp; Bag Filters</strong></a></td><td>Downstream ductwork puddles with water, bag/HEPA filters saturate and tear, microbial mold grows</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>20</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="dn65-4-vs-8-bolt-hole-mismatch.html"><strong>DN65 PN16 4-Hole vs 8-Hole Flange Bolt-Pattern Trap</strong></a></td><td>Replacement DN65 coil arrives with 8 bolt holes while existing site piping has 4 bolt holes (or vice versa)</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>21</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="dn150-pcd-1-3mm-binding.html"><strong>DN150 (6&quot;) 240 mm vs 241.3 mm PCD 1.3 mm Bolt-Binding Trap</strong></a></td><td>First 4 bolts enter smoothly, final 4 bolts bind at half-thread and snap studs or crush gaskets asymmetrically</td><td>20# Carbon Steel / 25 mm</td></tr><tr><td>22</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="dn250-dn300-pn10-vs-pn16-trap.html"><strong>DN250 &amp; DN300 PN10 vs PN16 vs JIS 10K Bolt-Circle Trap</strong></a></td><td>Large DN250 (10&quot;) or DN300 (12&quot;) header flange misses mating holes by 5–10 mm or lacks 4 bolts</td><td>316L Stainless Steel / 19.05 mm</td></tr><tr><td>23</td><td><span class="badge">Hydraulics &amp; Sizing</span></td><td><a href="copper-water-velocity-erosion.html"><strong>Copper Tube-Side Water Velocity Erosion-Corrosion at Return Bends</strong></a></td><td>Horseshoe-shaped gouges inside copper U-bends and inlet tube ends within 12–24 months</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>24</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="non-condensable-air-binding.html"><strong>Non-Condensable Air &amp; Gas Binding in Steam and Water Coils</strong></a></td><td>Top tubes remain cold in hot-water coils, or steam coil stays 30 °C cooler than saturation pressure predicts</td><td>Copper (TP2) + Al/Cu Fins / 12.7 mm</td></tr><tr><td>25</td><td><span class="badge">Fouling &amp; Airflow</span></td><td><a href="thermal-oil-coking-fouling.html"><strong>Thermal-Oil Film Overheating, Coking &amp; Carbon Plugging</strong></a></td><td>Gradual rise in thermal-oil pump differential pressure and cold spots along stenter/curing oven zones</td><td>20# Carbon Steel / 19.05 mm</td></tr><tr><td>26</td><td><span class="badge">Hydraulics &amp; Sizing</span></td><td><a href="glycol-gelation-low-temp.html"><strong>Sub-Zero Glycol Viscosity Spike, Laminar Drop &amp; Gelation</strong></a></td><td>Cold-room / dry-room pre-cooler loses 40% capacity below -10 °C while pump amps climb</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>27</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="ahu-doorway-clearance-jam.html"><strong>Plant-Room Doorway, Lift &amp; Corridor Clearance Rigging Jam</strong></a></td><td>One-piece replacement coil arrives at loading dock but physically cannot pass through 800 mm corridor door or elevator</td><td>316L Stainless Steel / 12.7 mm</td></tr><tr><td>28</td><td><span class="badge">Flange &amp; Installation</span></td><td><a href="thin-wall-lightweight-quote-failure.html"><strong>Thin-Wall Lightweight Quote Failure (Quote Weight Audit Trap)</strong></a></td><td>Lowest-bid replacement coil looks identical on outside casing but fails by burst or fin collapse within 12 months</td><td>316L Stainless Steel / 15.88 mm</td></tr><tr><td>29</td><td><span class="badge">Metallurgy &amp; Chemistry</span></td><td><a href="weld-seam-crevice-corrosion.html"><strong>Header Weld-Seam Heat-Tint &amp; Tube-Sheet Crevice Corrosion</strong></a></td><td>Pinholes cluster exclusively along TIG weld heat-affected zones (HAZ) and behind rolled tube-sheet crevices</td><td>316L Stainless Steel / 19.05 mm</td></tr><tr><td>30</td><td><span class="badge">Steam &amp; Condensate</span></td><td><a href="header-thermal-expansion-fatigue.html"><strong>Header Thermal-Expansion Fatigue &amp; Tube-to-Sheet Weld Cracking</strong></a></td><td>Circumferential cracks right where top/bottom tubes join rigid fixed tube sheets on steam/oil coils</td><td>20# Carbon Steel / 19.05 mm</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="card">
+      <h2>4-Domain Triage Quick Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Failure Domain</th><th>Primary Physical Clue</th><th>Key Physics Check</th><th>Fastest Entry</th></tr></thead>
+          <tbody>
+            <tr><td>Metallurgy &amp; Chemistry</td><td>Dew-point thinning, pitting, or SCC cracks</td><td>Verhoff-Banchero T_dp &amp; PREN</td><td><a href="nd-steel-acid-dew-point-perforation.html">09CrCuSb Dew-Point Guide</a></td></tr>
+            <tr><td>Steam &amp; Condensate</td><td>Waterhammer banging, cold bottom rows, freeze burst</td><td>Joukowsky spike &amp; steam stall</td><td><a href="steam-waterhammer.html">Steam Waterhammer Guide</a></td></tr>
+            <tr><td>Fouling &amp; Hydraulics</td><td>Choked airflow, high water dP, erosion bends</td><td>Darcy D^-5 scaling &amp; Re floor</td><td><a href="air-side-plugging.html">Air-Side Plugging Guide</a></td></tr>
+            <tr><td>Flange &amp; Survey Traps</td><td>Bolt mismatch, mirrored headers, doorway jam</td><td>5-Std OD/PCD &amp; LH/RH datum</td><td><a href="gost-en-5mm-flange-od-mismatch.html">GOST -5 mm OD Guide</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="card" id="rfq-generator" data-ctx="30 Failure Forensics Hub">
+      <h2>30-Sec RFQ Spec Builder — 30 Failure Forensics Hub</h2>
+      <p>MOQ 1 (&lt; 0.1 MPa); pre-fab 2D drawing included. Ref: <a href="https://www.wxjnhr.com/en/equipment/srh.html">SRH Industrial Steam &amp; Thermal-Oil Air Heater</a> | <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a>.</p>
+      <div class="rfq-box">
+        <div class="rfq-grid">
+          <div class="rfq-field"><label for="rfq-series">Series</label><select id="rfq-series"><option value="sac">SAC</option>
+<option value="srh" selected>SRH</option>
+<option value="acc">ACC</option>
+<option value="fgc">FGC</option>
+<option value="sphe">SPHE</option></select></div>
+          <div class="rfq-field"><label for="rfq-mat">Alloy</label><select id="rfq-mat"><option value="TP2-Cu">TP2-Cu</option>
+<option value="SS304">SS304</option>
+<option value="SS316L" selected>SS316L</option>
+<option value="CS20">20#-CS</option>
+<option value="ND09">09CrCuSb</option></select></div>
+          <div class="rfq-field"><label for="rfq-proc">Fin Bond</label><select id="rfq-proc"><option value="Wound">Wound</option>
+<option value="Collar">Collar</option>
+<option value="G-Emb">G-Embedded</option>
+<option value="Extruded">Extruded</option>
+<option value="HF-Weld" selected>HF-Welded</option>
+<option value="Brazed">Brazed</option></select></div>
+          <div class="rfq-field"><label for="rfq-od">Tube OD (mm)</label><select id="rfq-od"><option value="9.52">9.52</option>
+<option value="12.7">12.7</option>
+<option value="15.88" selected>15.88</option>
+<option value="19.05">19.05</option>
+<option value="25">25</option>
+<option value="32">32</option>
+<option value="38">38</option></select></div>
+          <div class="rfq-field"><label for="rfq-fpi">Fin Pitch (FPI)</label><select id="rfq-fpi"><option value="6">6</option>
+<option value="8" selected>8</option>
+<option value="10">10</option>
+<option value="12">12</option>
+<option value="14">14</option></select></div>
+          <div class="rfq-field"><label for="rfq-flange">Connection</label><select id="rfq-flange"><option>EN1092-1</option><option>GOST33259</option><option>ASME-B16.5</option><option>JIS-B2220</option><option>HGT20592</option><option>NPT/BSP</option></select></div>
+          <div class="rfq-field"><label for="rfq-hand">Handing</label><select id="rfq-hand"><option>LH</option><option>RH</option><option>Sym</option></select></div>
+          <div class="rfq-field"><label for="rfq-dims">Envelope A&times;B&times;C&times;D (mm)</label><input id="rfq-dims" type="text" value="1200 x 1800 x 240 x 1320 mm"></div>
+          <div class="rfq-field"><label for="rfq-qty">Qty</label><input id="rfq-qty" type="number" min="1" value="1"></div>
+        </div>
+        <div class="cta-row" style="margin-bottom:10px;">
+          <button type="button" class="btn btn-primary" onclick="buildMazeluRfq()">Build Spec</button>
+          <button type="button" class="btn btn-outline" onclick="copyMazeluRfq()">Copy</button>
+          <a id="rfq-wa-link" class="btn btn-wa" href="https://wa.me/8618795613962" target="_blank" rel="noopener">WhatsApp (+86 187 9561 3962)</a>
+          <a id="rfq-mail-link" class="btn btn-outline" href="mailto:sales@wxjnhr.com">Email (sales@wxjnhr.com)</a>
+        </div>
+        <textarea id="rfq-output" class="rfq-out" readonly aria-label="RFQ Spec Summary"></textarea>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Verification &amp; Downloads (All 30 Forensic Guides)</h2>
+      <p><a href="https://www.wxjnhr.com/en/factory.html">Factory</a> | <a href="https://www.wxjnhr.com/en/trust.html">Trust</a> | <a href="../downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx" download>Suite.xlsx</a> | <a href="../downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf" download>Survey.pdf</a> | <a href="../downloads/dxf/dn100-gost-33259.dxf" download>DN100.dxf</a> | <a href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>Flanges.csv</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>MAZELU Heat Exchange</strong> — Export entity: <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>, 2025-01-07) &amp; domestic entity: <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>, 2016-05-16). Shared workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub: CN2026350XWG1S6). Email: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel/WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+      <p>Frozen Cross-Cluster Anchors: <a href="../index.html">Root Hub</a> | <a href="../i18n/index.html">Multilingual Matrix</a> | <a href="../flanges/index.html">DN25-DN300 Flanges</a> | <a href="../guides/index.html">Regional Guides</a> | <a href="../downloads/index.html">Downloads Repository</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal Engineering MCP</a></p>
+    </div>
+  </footer>
+  <script>
+  function buildMazeluRfq() {
+    var box = document.getElementById('rfq-generator');
+    if (!box) return;
+    var ctx = box.getAttribute('data-ctx') || 'Coil RFQ';
+    var s = document.getElementById('rfq-series').value;
+    var m = document.getElementById('rfq-mat').value;
+    var p = document.getElementById('rfq-proc').value;
+    var od = document.getElementById('rfq-od').value;
+    var fpi = document.getElementById('rfq-fpi').value;
+    var fl = document.getElementById('rfq-flange').value;
+    var hd = document.getElementById('rfq-hand').value;
+    var dm = document.getElementById('rfq-dims').value;
+    var q = Math.max(1, parseInt(document.getElementById('rfq-qty').value || '1', 10));
+    var txt = "RFQ TO: MAZELU Heat Exchange (Wuxi Hudai | sales@wxjnhr.com)\n"
+      + "Context: " + ctx + " | Series: " + s.toUpperCase() + "\n"
+      + "Spec: " + m + " | " + p + " | " + od + " mm / " + fpi + " FPI\n"
+      + "Conn: " + fl + " | Handing: " + hd + " | Envelope: " + dm + " | Qty: " + q;
+    document.getElementById('rfq-output').value = txt;
+    var enc = encodeURIComponent(txt);
+    document.getElementById('rfq-wa-link').href = "https://wa.me/8618795613962?text=" + enc;
+    document.getElementById('rfq-mail-link').href = "mailto:sales@wxjnhr.com?subject=" + encodeURIComponent("RFQ - " + ctx) + "&body=" + enc;
+  }
+  function copyMazeluRfq() {
+    buildMazeluRfq();
+    var el = document.getElementById('rfq-output');
+    el.select();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(el.value);
+    }
+  }
+  buildMazeluRfq();
+  </script>
+</body>
+</html>

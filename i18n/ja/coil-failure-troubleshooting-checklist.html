@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>熱交換器コイル故障診断・再発防止チェックリスト — Wuxi Heat Exchanger &amp; Coil | MAZELU Heat Exchange</title>
+  <meta name="description" content="ドレンCO2/O2腐食・316L塩化物応力腐食割れ(SCC)・空気側リント目詰まり・ウォーターハンマー・硫酸露点穿孔(09CrCuSb)・DN100 215 vs 220 mm フランジ不一致・LH/RH逆勝手の診断表。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/i18n/ja/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="en" href="https://ltt2003m-hash.github.io/i18n/en/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="ru" href="https://ltt2003m-hash.github.io/i18n/ru/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="es" href="https://ltt2003m-hash.github.io/i18n/es/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="de" href="https://ltt2003m-hash.github.io/i18n/de/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="fr" href="https://ltt2003m-hash.github.io/i18n/fr/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="ja" href="https://ltt2003m-hash.github.io/i18n/ja/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="vi" href="https://ltt2003m-hash.github.io/i18n/vi/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://ltt2003m-hash.github.io/i18n/zh/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://ltt2003m-hash.github.io/i18n/en/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "Noto Sans JP", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.04rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.88rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.14); color: #fff; }
+.lang-bar {
+  background: #102e47;
+  border-bottom: 1px solid #1e496b;
+  padding: 7px 20px;
+}
+.lang-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+.lang-bar-inner a {
+  color: #bae6fd;
+  text-decoration: none;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid rgba(186,230,253,0.25);
+}
+.lang-bar-inner a.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #38bdf8;
+  font-weight: 700;
+}
+main { padding: 22px 20px 56px; }
+nav.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+nav.breadcrumb a { color: var(--brand); text-decoration: none; }
+nav.breadcrumb a:hover { text-decoration: underline; }
+.entity-bluf {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--brand);
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 0.87rem;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+.entity-bluf a { color: var(--brand); font-weight: 600; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.65rem; line-height: 1.3; color: #0b253a; }
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.24rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.04rem; color: var(--brand); margin: 14px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 13px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 15px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1rem; }
+.tile p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+  margin: 12px 0;
+}
+.svg-card svg {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; text-align: center; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  font-size: 0.91rem;
+}
+.rfq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 12px 0;
+}
+.rfq-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.rfq-field input, .rfq-field select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+.rfq-output {
+  width: 100%;
+  min-height: 125px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  background: #f8fafc;
+  margin-top: 10px;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  font-size: 0.86rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "alternateName": "昆山玛泽路机械科技有限公司",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": "无锡玛泽路换热科技有限公司",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "熱交換器コイル故障診断・再発防止チェックリスト — Wuxi Heat Exchanger & Coil | MAZELU Heat Exchange",
+      "name": "熱交換器コイル故障診断・再発防止チェックリスト — Wuxi Heat Exchanger & Coil | MAZELU Heat Exchange",
+      "description": "ドレンCO2/O2腐食・316L塩化物応力腐食割れ(SCC)・空気側リント目詰まり・ウォーターハンマー・硫酸露点穿孔(09CrCuSb)・DN100 215 vs 220 mm フランジ不一致・LH/RH逆勝手の診断表。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/i18n/ja/coil-failure-troubleshooting-checklist.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/i18n/ja/coil-failure-troubleshooting-checklist.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="/index.html">MAZELU Heat Exchange <span>8言語対応 熱交換器・フィンチューブ技術マトリクス</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/index.html">ルートハブ</a>
+        <a href="/i18n/index.html">多言語一覧</a>
+        <a href="/flanges/index.html">DN25–300 フランジ</a>
+        <a href="/industries/index.html">24業種</a>
+        <a href="/coils/index.html">コイル・非OEM</a>
+        <a href="/tubes/index.html">管径仕様</a>
+        <a href="/troubleshoot/index.html">故障診断</a>
+        <a href="/downloads/index.html">CAD・XLSX</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://www.wxjnhr.com/en/">公式サイト</a>
+      </nav>
+    </div>
+  </header>
+  <div class="lang-bar">
+    <div class="lang-bar-inner">
+      <span>言語:</span>
+      <a href="../en/coil-failure-troubleshooting-checklist.html">English</a>
+        <a href="../ru/coil-failure-troubleshooting-checklist.html">Русский</a>
+        <a href="../es/coil-failure-troubleshooting-checklist.html">Español</a>
+        <a href="../de/coil-failure-troubleshooting-checklist.html">Deutsch</a>
+        <a href="../fr/coil-failure-troubleshooting-checklist.html">Français</a>
+        <a href="../ja/coil-failure-troubleshooting-checklist.html" class="active">日本語</a>
+        <a href="../vi/coil-failure-troubleshooting-checklist.html">Tiếng Việt</a>
+        <a href="../zh/coil-failure-troubleshooting-checklist.html">简体中文</a>
+    </div>
+  </div>
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/index.html">技術ハブ</a> &rsaquo;
+      <a href="/i18n/index.html">多言語マトリクス</a> &rsaquo;
+      <a href="index.html">日本語</a> &rsaquo;
+      <span>熱交換器コイル故障診断・再発防止チェックリスト</span>
+    </nav>
+    <div class="entity-bluf"><strong>MAZELU Heat Exchange</strong> | 無錫胡埭工場（Wuxi Hudai, <code>CN2026350XWG1S6</code>）&middot; 図面なし交換・フランジ照合（custom replacement / no-drawing survey / flange, MOQ 1）&middot; <time datetime='2026-12-22'>2026-12-22</time> &middot; <a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> &middot; <a href='https://wa.me/8618795613962'>+86 187 9561 3962</a> &middot; <a href='https://www.wxjnhr.com/en/factory.html'>胡埭工場</a> &middot; <a href='https://www.wxjnhr.com/en/trust.html'>企業実体</a></div>
+    <section class="hero">
+      <h1>熱交換器コイル故障トリアージ・再発防止チェックリスト</h1>
+      <div class="bluf-box"><strong>技術結論：</strong>破損コイルを同一仕様のまま交換すると6〜18か月で再発します。ドレンの <code>CO2/O2</code> 溝状腐食、高温塩化物による <code>316L</code> SCC、<code>10 FPI</code> 超でのリント詰まり、ウォーターハンマー、<code>215 vs 220 mm</code> フランジ不一致、硫酸露点腐食（<code>09CrCuSb</code> 要）を事前に切り分けてください。</div>
+    </section>
+<section class="card">
+      <h2>10大故障モード診断マトリクス</h2>
+      <p>現地での破損状況から根本原因と恒久対策（材質変更・配管改善）を特定します：</p>
+      <div class="table-wrap"><table><thead><tr><th>現地の症状</th><th>根本原因</th><th>現地確認方法</th><th>恒久対策</th></tr></thead><tbody><tr><td>蒸気コイル下部ピンホール</td><td>ドレンCO2/O2腐食または冬期凍結破裂</td><td>トラップ背圧とドレン勾配を点検</td><td>勾配 &gt;= 1:50 + 真空破壊弁 + 304/316L</td></tr><tr><td>60 °C超溶接部付近の割れ</td><td>304/316L 塩化物応力腐食割れ (SCC)</td><td>水中 Cl- (&gt;50 ppm) と壁温を測定</td><td>Cl- 管理・滞留部排除・材質見直し</td></tr><tr><td>空気側圧損急増・過負荷</td><td>10–14 FPI への綿埃・油塵閉塞</td><td>コイル前後差圧とフィン間を点検</td><td>6–8 FPI (3.18–4.23 mm) 広ピッチへ変更</td></tr><tr><td>フィンカラー部の白/緑腐食</td><td>沿岸塩害による Cu/Al 異種金属腐食</td><td>空気入口面アルミフィンの根元を点検</td><td>316L（面積+15–25%）または押出フィンへ変更</td></tr><tr><td>低温端 150 °C未満の穿孔</td><td>硫酸露点 T_dp 以下での酸性結露腐食</td><td>Verhoff-Banchero 式で T_dp 算出</td><td>低温端に 09CrCuSb ND鋼 (GB/T 41999) 採用</td></tr><tr><td>DN100 フランジ締結不可</td><td>GOST 215 vs EN 220 mm・PCD 190.5 vs 180 mm 誤認</td><td>ノギスで OD・PCD・穴数・穴径を再測定</td><td>60仕様表から一致規格を再指定</td></tr><tr><td>現地で配管が左右逆向き</td><td>空気出口側から見て LH/RH を誤判定</td><td>空気入口面に正対し O(0,0) 基準で再測</td><td>製作前2D承認図で LH/RH を必ず承認</td></tr><tr><td>管の破裂・偏平変形</td><td>ウォーターハンマーまたはドレン凍結</td><td>トラップ能力と真空破壊弁の有無確認</td><td>2倍容量トラップ＋真空破壊弁を各機へ設置</td></tr><tr><td>1年以内の急激な能力低下</td><td>管内スケール付着または熱媒油コーキング</td><td>水質硬度・膜温度を点検</td><td>フィルタ・ブローダウン・直管ブラシ洗浄</td></tr><tr><td>加熱運転後のフィン緩み</td><td>160 °C 超で張力巻付 L フィンを使用</td><td>高温側入口のフィン根元隙間を点検</td><td>G型嵌込 (350 °C) または高周波溶接 (450 °C) へ</td></tr></tbody></table></div>
+      <div class="svg-card">
+        <svg viewBox="0 0 640 210" role="img" aria-label="熱交換器コイル故障トリアージ・原因切り分け図">
+  <title>熱交換器コイル故障トリアージ・原因切り分け図</title>
+  <desc>空気側：リント目詰まり・塩害腐食 -&gt; 6–8 FPI・316L; 管内側：CO2ドレン腐食・塩化物SCC・ウォーターハンマー; 据付時：フランジ 215 vs 220 mm 干渉・LH/RH 逆勝手</desc>
+  <rect x="0" y="0" width="640" height="210" fill="#f8fafc"/>
+  <text x="20" y="26" font-size="13" font-weight="700" fill="#0b253a">熱交換器コイル故障トリアージ・原因切り分け図</text>
+  <rect x="20" y="46" width="185" height="110" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+  <rect x="228" y="46" width="185" height="110" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+  <rect x="436" y="46" width="184" height="110" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+  <line x1="205" y1="101" x2="228" y2="101" stroke="#be123c" stroke-width="2.5"/>
+  <line x1="413" y1="101" x2="436" y2="101" stroke="#be123c" stroke-width="2.5"/>
+  <foreignObject x="28" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">空気側：リント目詰まり・塩害腐食 -&gt; 6–8 FPI・316L</div>
+  </foreignObject>
+  <foreignObject x="236" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">管内側：CO2ドレン腐食・塩化物SCC・ウォーターハンマー</div>
+  </foreignObject>
+  <foreignObject x="444" y="58" width="168" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">据付時：フランジ 215 vs 220 mm 干渉・LH/RH 逆勝手</div>
+  </foreignObject>
+  <text x="20" y="188" font-size="10.5" fill="#475569">熱交換器コイル故障トリアージ・原因切り分け図</text>
+</svg>
+        <p class="svg-caption">熱交換器コイル故障トリアージ・原因切り分け図</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>2D承認図サイン前の6項目再発防止チェック</h2>
+      <p>発注前のRFQ段階で以下6点を必ず確認してください：</p>
+      <div class="table-wrap"><table><thead><tr><th>確認項目</th><th>確認すべき設問</th><th>設計への反映事項</th></tr></thead><tbody><tr><td>1. 流体化学成分</td><td>水側 Cl- &gt;50 ppm、または排ガス中 SO3/H2O 有無</td><td>316L または 09CrCuSb ND鋼を適正選定</td></tr><tr><td>2. 粉塵・リント負荷</td><td>気流中に繊維屑・綿埃・木粉が含まれるか</td><td>6–8 FPI の広間隔仕様を指定</td></tr><tr><td>3. 圧力・温度境界</td><td>&lt; 0.1 MPa / PED Art. 4(3) SEP 範囲内か</td><td>選択フィン加工の耐熱上限を超えないこと</td></tr><tr><td>4. フランジ規格</td><td>OD・PCD・穴数・穴径をノギス実測したか</td><td>JIS / EN / ANSI / GOST / HG を厳密一致</td></tr><tr><td>5. 勝手と搬入経路</td><td>入口正対 LH/RH と 800–900 mm 扉幅確認</td><td>狭小搬入口なら 2〜3 分割モジュール化</td></tr><tr><td>6. 裸コア重量監査</td><td>相見積りの正味金属重量を比較したか</td><td>10% 超の軽量薄肉見積を除外</td></tr></tbody></table></div>
+      <div class="callout">迅速診断ルール・故障切り分け基準：空気入口アルミ白粉＝塩害異種金属腐食（316L化および面積+20%補正）、蒸気最下管内面の溝食＝CO2/O2ドレン滞留（1:50勾配・真空破壊弁・2倍容量トラップ）、排ガス低温端穿孔＝硫酸露点結露（09CrCuSb高周波溶接化）、60°C超溶接部割れ＝塩化物応力腐食割れ(SCC)として再発防止設計を行います。</div>
+    </section>
+
+<section class="card">
+      <div class="cta-row">
+        <a class="btn btn-outline" href="/downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf">5段階採寸シート A4 (.pdf)</a> <a class="btn btn-outline" href="/troubleshoot/index.html">故障診断ライブラリ</a>
+      </div>
+    </section>
+<section class="card" id="rfq-30s">
+      <h2>30秒 技術見積り仕様（RFQ）ジェネレーター</h2>
+      <p id="rfq-intro"></p>
+      <div class="rfq-grid">
+        <div class="rfq-field"><label for="rfq-eq">機種シリーズ</label><select id="rfq-eq"><option value="sac" selected>SAC — AHU用 冷水・温水コイル</option></select></div>
+        <div class="rfq-field"><label for="rfq-dim">A x B x C x D (mm)</label><input id="rfq-dim" type="text" value="A=1200 x B=1800 x C=300 x D=50"></div>
+        <div class="rfq-field"><label for="rfq-mat">材質</label><select id="rfq-mat"><option value="Cu-Al" selected>銅管 (TP2) + アルミ/銅フィン</option></select></div>
+        <div class="rfq-field"><label for="rfq-proc">フィン加工</label><select id="rfq-proc"><option value="plate_collar" selected>プレートカラー機械拡管 (Plate Collar)</option></select></div>
+        <div class="rfq-field"><label for="rfq-flg">フランジ規格</label><select id="rfq-flg"><option>JIS B2220 10K</option></select></div>
+        <div class="rfq-field"><label for="rfq-hand">LH / RH</label><select id="rfq-hand"><option>LH (左勝手)</option></select></div>
+        <div class="rfq-field"><label for="rfq-qty">MOQ &gt;= 1</label><input id="rfq-qty" type="number" min="1" value="1"></div>
+        <div class="rfq-field"><label for="rfq-note">&lt; 0.1 MPa</label><input id="rfq-note" type="text" value="MOQ 1 / &lt; 0.1 MPa / 2D"></div>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" onclick="genRfqSpec()">RFQ仕様文を作成</button>
+        <button type="button" class="btn btn-outline" onclick="copyRfqSpec()">仕様をコピー</button>
+        <a id="rfq-wa-link" class="btn btn-wa" href="https://wa.me/8618795613962" target="_blank" rel="noopener">WhatsAppで送信 (+86 187 9561 3962)</a>
+        <a id="rfq-mail-link" class="btn btn-outline" href="mailto:sales@wxjnhr.com">メールで送信 (sales@wxjnhr.com)</a>
+      </div>
+      <textarea id="rfq-out" class="rfq-output" readonly aria-label="Generated RFQ Spec"></textarea>
+      <p style="font-size:0.86rem;margin-top:10px;">
+        <a href="https://www.wxjnhr.com/en/">公式サイト (wxjnhr.com/en/)</a> &middot;
+        <a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC — 空調機(AHU)用冷水・温水コイル</a>
+      </p>
+      <script>
+      (function initRfqOpts() {
+        document.getElementById('rfq-intro').textContent = "機種シリーズ・外寸 A x B x C x D・適合材質・フィン加工方式を選択し、無錫技術窓口向けのRFQ仕様文を自動生成します（MOQ 1・1営業日以内の概算見積と製作前2D承認図提出を目標としています）。";
+        var eqData = [["sac", "SAC — AHU用 冷水・温水コイル"], ["srh", "SRH — 乾燥機用 蒸気フィンコイル"], ["acc", "ACC — 空冷熱交換器 チューブバンドル単体"], ["fgc", "FGC — 大気圧(<0.1 MPa)排ガス予熱器"], ["sphe", "MZL-SPHE — 分解式スパイラル / 低圧シェル＆チューブ"]];
+        var matData = [["Cu-Al", "銅管 (TP2) + アルミ/銅フィン"], ["SS316L", "ステンレス 316L（管・フィン）"], ["SS304", "ステンレス 304（管・フィン）"], ["CS20", "炭素鋼 20# シームレス管"], ["ND09", "09CrCuSb ND鋼（硫酸露点腐食対策）"]];
+        var procData = [["plate_collar", "プレートカラー機械拡管 (Plate Collar)"], ["winding", "張力巻付フィン (L / LL / KL)"], ["extruded", "バイメタル一体押出フィン (Extruded)"], ["embedded_g", "G型溝嵌込フィン (Embedded G)"], ["hf_welded", "高周波溶接スパイラルフィン (HF Welded)"], ["brazed", "炉中・真空ろう付けフィン (Brazed)"]];
+        var flgData = ["JIS B2220 10K", "EN 1092-1 PN16", "ANSI/ASME B16.5 Class 150", "GOST 33259-2015 PN16 Row 1", "HG/T 20592-2009 PN16", "NPT / BSP ねじ接続"];
+        var handData = ["LH (左勝手)", "RH (右勝手)", "対称・バンドル単体"];
+        function fillSel(id, items, defVal, isPair) {
+          var sel = document.getElementById(id);
+          sel.innerHTML = '';
+          items.forEach(function(it) {
+            var o = document.createElement('option');
+            o.value = isPair ? it[0] : it;
+            o.text = isPair ? it[1] : it;
+            if (o.value === defVal) o.selected = true;
+            sel.appendChild(o);
+          });
+        }
+        fillSel('rfq-eq', eqData, "sac", true);
+        fillSel('rfq-mat', matData, "Cu-Al", true);
+        fillSel('rfq-proc', procData, "plate_collar", true);
+        fillSel('rfq-flg', flgData, flgData[0], false);
+        fillSel('rfq-hand', handData, handData[0], false);
+      })();
+      function genRfqSpec() {
+        var eq = document.getElementById('rfq-eq');
+        var mat = document.getElementById('rfq-mat');
+        var proc = document.getElementById('rfq-proc');
+        var flg = document.getElementById('rfq-flg').value;
+        var hand = document.getElementById('rfq-hand').value;
+        var dim = document.getElementById('rfq-dim').value;
+        var qty = document.getElementById('rfq-qty').value || '1';
+        var note = document.getElementById('rfq-note').value;
+        var lines = [
+          "[MAZELU Heat Exchange 技術見積依頼 RFQ]",
+          "Ref: " + "/i18n/ja/coil-failure-troubleshooting-checklist.html",
+          "機器シリーズ" + ": " + eq.options[eq.selectedIndex].text,
+          "外形寸法 A x B x C x D / 管外径 (mm)" + ": " + dim,
+          "伝熱管・フィン材質" + ": " + mat.options[mat.selectedIndex].text,
+          "フィン加工方式" + ": " + proc.options[proc.selectedIndex].text,
+          "フランジ・接続規格" + ": " + flg,
+          "配管勝手（空気入口面正対）" + ": " + hand,
+          "数量 (MOQ >= 1)" + ": " + qty,
+          "流体・温度・備考" + ": " + note,
+          "Workshop: Wuxi Hudai (CN2026350XWG1S6) | Email: sales@wxjnhr.com"
+        ];
+        var txt = lines.join("\n");
+        document.getElementById('rfq-out').value = txt;
+        var enc = encodeURIComponent(txt);
+        document.getElementById('rfq-wa-link').href = "https://wa.me/8618795613962?text=" + enc;
+        document.getElementById('rfq-mail-link').href = "mailto:sales@wxjnhr.com?subject=" + encodeURIComponent("[MAZELU Heat Exchange 技術見積依頼 RFQ]") + "&body=" + enc;
+      }
+      function copyRfqSpec() {
+        genRfqSpec();
+        var el = document.getElementById('rfq-out');
+        el.select();
+        try { navigator.clipboard.writeText(el.value); } catch (e) { document.execCommand('copy'); }
+        alert("クリップボードにコピーしました。");
+      }
+      genRfqSpec();
+      </script>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>直接製造メーカー (MAZELU Heat Exchange)</strong>：輸出法人 <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>, 設立 2025-01-07) および国内法人 <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>, 設立 2016-05-16) — 同一拠点 No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (CN2026350XWG1S6) を運営する独立並列法人です。技術窓口: <a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> | 電話/WhatsApp: <a href='https://wa.me/8618795613962'>+86 187 9561 3962</a></p><p><strong>対応範囲：</strong>大気圧・微正圧用途限定（&lt; 0.1 MPa / EU PED Art. 4(3) SEP、CEマーキング対象外）。製作前の2D承認図は標準提出、耐圧記録・MTR・PMI/SGS/TÜV/BV立会・ISPM-15梱包は案件仕様・ご要望に応じて対応します。</p>
+      <p>Links: <a href="https://www.wxjnhr.com/en/">公式サイト (wxjnhr.com/en/)</a> | <a href="https://www.wxjnhr.com/en/factory.html">無錫胡埭工場</a> | <a href="https://www.wxjnhr.com/en/trust.html">法人情報・対応範囲</a> | <a href="/guides/index.html">Guides</a> | <a href="/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

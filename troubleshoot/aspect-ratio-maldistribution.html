@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) — Forensic Coil Failure Guide | Wuxi | MAZELU Heat Exchange</title>
+  <meta name="description" content="Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) diagnosis by MAZELU Heat Exchange (Wuxi Hudai): One corner or far half of coil achieves only 40% thermal transfer despite full pump/steam flow; physics formula, diagnostic tree, and 316L Stainless Steel replacement spec.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/troubleshoot/aspect-ratio-maldistribution.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+  --alert-bg: #fef2f2;
+  --alert-border: #dc2626;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.88rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+main { padding: 24px 20px 56px; }
+.breadcrumb { font-size: 0.86rem; color: var(--muted); margin-bottom: 12px; }
+.breadcrumb a { color: var(--brand); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.hero h1 { margin: 8px 0 10px; font-size: 1.68rem; line-height: 1.3; color: #0b253a; }
+.meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.non-oem-banner {
+  background: #fffbeb;
+  border: 2px solid #d97706;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 14px 0;
+  font-size: 0.93rem;
+  color: #78350f;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.89rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 18px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.26rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.04rem; color: var(--brand); margin: 14px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 14px 0; }
+.stat-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.02em; }
+.stat-val { font-size: 1.02rem; font-weight: 700; color: #0b253a; margin-top: 2px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1.01rem; }
+.tile p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+  margin: 12px 0;
+}
+.svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.badge-warn { background: #fef3c7; color: #92400e; }
+.badge-ok { background: #dcfce7; color: #166534; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.formula-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--brand-2);
+  border: 1px solid #cbd5e1;
+  border-left-width: 4px;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 12px 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.89rem;
+}
+.tree-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 12px 0;
+}
+.tree-box ol { margin: 6px 0 0; padding-left: 20px; }
+.tree-box li { margin-bottom: 6px; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+.rfq-box {
+  background: #f0f9ff;
+  border: 1px solid #7dd3fc;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.rfq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.rfq-field label { display: block; font-size: 0.8rem; font-weight: 600; color: #0b253a; margin-bottom: 3px; }
+.rfq-field input, .rfq-field select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  font-size: 0.88rem;
+  background: #fff;
+}
+.rfq-out {
+  width: 100%;
+  min-height: 112px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  font-size: 0.87rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "昆山玛泽路机械科技有限公司",
+      "alternateName": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "无锡玛泽路换热科技有限公司",
+      "alternateName": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) — Forensic Coil Failure Guide | Wuxi | MAZELU Heat Exchange",
+      "name": "Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) — Forensic Coil Failure Guide | Wuxi | MAZELU Heat Exchange",
+      "description": "Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) diagnosis by MAZELU Heat Exchange (Wuxi Hudai): One corner or far half of coil achieves only 40% thermal transfer despite full pump/steam flow; physics formula, diagnostic tree, and 316L Stainless Steel replacement spec.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/troubleshoot/aspect-ratio-maldistribution.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/troubleshoot/aspect-ratio-maldistribution.html",
+      "about": "Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="../index.html">Hub</a>
+        <a href="../industries/index.html">Industries (24)</a>
+        <a href="../coils/index.html">Coils &amp; Non-OEM</a>
+        <a href="../tubes/index.html">Tube ODs</a>
+        <a href="../troubleshoot/index.html">Troubleshoot (30)</a>
+        <a href="../flanges/index.html">Flanges</a>
+        <a href="../guides/index.html">Guides</a>
+        <a href="../downloads/index.html">Downloads</a>
+        <a href="../i18n/index.html">8 Languages</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://www.wxjnhr.com/en/">Official Site</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="meta-bar">
+      <span><strong>MAZELU Heat Exchange</strong> | Wuxi Hudai Workshop</span>
+      <span><strong>custom</strong> <strong>replacement</strong> | <strong>no-drawing</strong> <strong>survey</strong> | flange &amp; handing</span>
+      <span><time datetime="2026-12-22">2026-12-22</time> | <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://wa.me/8618795613962">+86 187 9561 3962</a></span>
+    </div>
+    <div class="breadcrumb">
+      <a href="../index.html">Hub</a> &rsaquo;
+      <a href="index.html">Troubleshoot (30 Cases)</a> &rsaquo;
+      <span>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)</span>
+    </div>
+
+    <div class="hero">
+      <span class="badge">Hydraulics &amp; Sizing</span>
+      <h1>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)</h1>
+      <div class="bluf-box"><strong>Direct Answer:</strong> <strong>Symptom:</strong> One corner or far half of coil achieves only 40% thermal transfer despite full pump/steam flow. <strong>Physical Evidence:</strong> Finned length B &gt; 4x height A (or A &gt; 2.5 m with undersized header) causing uneven tube feed. Recommended cure at <strong>MAZELU Heat Exchange</strong>: <strong>316L Stainless Steel</strong> + <strong>Plate Collar (Mechanically Expanded)</strong> (<code>12.7 mm</code>, <code>10 FPI</code>).</div>
+    </div>
+
+    <section class="card">
+      <h2>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils): Forensic Physics &amp; Schematic</h2>
+      <div class="svg-card"><svg viewBox="0 0 740 220" role="img" aria-label="Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) Failure vs Remedy Diagram">
+  <title>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) — Forensic Failure vs Verified Replacement</title>
+  <desc>Left panel shows Small Header Starves Far Circuits (M &gt; 0.25); right panel shows Oversized Header + Balanced Serpentine using 316L Stainless Steel and Plate Collar (Mechanically Expanded).</desc>
+  <rect x="0" y="0" width="740" height="220" fill="#f8fafc"/>
+  <text x="18" y="24" font-size="13" font-weight="700" fill="#0b253a">Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)</text>
+  <!-- Left: Failure -->
+  <rect x="20" y="44" width="320" height="140" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="180" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991b1b">FAILURE MECHANISM (FIELD EVIDENCE)</text>
+  <line x1="45" y1="84" x2="315" y2="84" stroke="#fca5a5" stroke-width="1"/>
+  <circle cx="80" cy="122" r="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="80" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">FAIL</text>
+  <text x="205" y="114" text-anchor="middle" font-size="10.5" font-weight="600" fill="#7f1d1d">Small Header Starves Far Circuits (M &gt; 0.25)</text>
+  <text x="205" y="136" text-anchor="middle" font-size="9.5" fill="#991b1b">Check root cause before 1:1 swap</text>
+  <!-- Arrow -->
+  <line x1="348" y1="114" x2="388" y2="114" stroke="#0c4a6e" stroke-width="3"/>
+  <polygon points="384,107 398,114 384,121" fill="#0c4a6e"/>
+  <!-- Right: Verified Countermeasure -->
+  <rect x="400" y="44" width="320" height="140" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.8"/>
+  <text x="560" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">VERIFIED CURE (MAZELU Heat Exchange)</text>
+  <line x1="425" y1="84" x2="695" y2="84" stroke="#86efac" stroke-width="1"/>
+  <text x="560" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14532d">Oversized Header + Balanced Serpentine</text>
+  <text x="560" y="134" text-anchor="middle" font-size="10" fill="#166534">316L Stainless Steel</text>
+  <text x="560" y="152" text-anchor="middle" font-size="9.5" fill="#15803d">Plate Collar (Mechanically Expanded)</text>
+  <text x="18" y="205" font-size="9.5" fill="#475569">MAZELU Heat Exchange Forensic Diagnostics | Wuxi Hudai Workshop (MOQ 1 Custom Replacement)</text>
+</svg></div>
+      <p>Field investigations of <strong>aspect ratio maldistribution</strong> repeatedly confirm that swapping a damaged heat exchanger core 1:1 without correcting the underlying boundary condition reproduces failure inside 6–18 months. Document Circuit flow balance + glycol % + bend wall thickness using Ultrasonic clamp-on flowmeter, refractometer, pressure transducers prior to issuing a fabrication drawing.</p>
+      
+      <div class="formula-box">
+        <strong>Header-to-Tube Pressure Ratio Maldistribution Index:</strong><br>
+        <code>M_index = Delta_P_header / Delta_P_tubes &lt;= 0.10 (uniformity target &gt;= 95%)</code><br>
+        <span>If header friction drop reaches 30% of tube-circuit drop, far-end tubes receive &lt; 75% flow. Upsizing header ID &gt;= 1.5x sum of tube bores keeps M_index &lt;= 0.08.</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Diagnostic Decision Tree &amp; Forensic Matrix (Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils))</h2>
+      <div class="tree-box">
+        <ol><li>IF coil length B exceeds 2,800 mm on steam -&gt; supply steam from both ends or use an internal perforated distributing tube.</li><li>IF tall AHU coil &gt; 1,800 mm shows cold top circuits -&gt; upsize header diameter (e.g., DN65 -&gt; DN100) and verify top air-bleed vent.</li><li>IF water flow per circuit is &lt; 0.6 m/s -&gt; switch from 1:1 full-circuit to 0.5:1 half-serpentine to raise Delta_P_tubes.</li></ol>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Diagnostic Check</th><th>Failed Field State</th><th>Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils) Cure</th></tr></thead>
+          <tbody>
+            <tr><td>Primary Mechanism</td><td>Small Header Starves Far Circuits (M &gt; 0.25)</td><td>Oversized Header + Balanced Serpentine</td></tr>
+            <tr><td>Replacement Spec</td><td>Unverified 1:1 copy repeats failure</td><td>316L Stainless Steel / Plate Collar (Mechanically Expanded) (12.7 mm, 10 FPI)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Inspection Stage</th><th>Field Tooling (Hydraulics &amp; Sizing)</th><th>Target Measurement</th></tr></thead>
+          <tbody>
+            <tr><td>Site Measurement</td><td>Ultrasonic clamp-on flowmeter, refractometer, pressure transducers</td><td>Circuit flow balance + glycol % + bend wall thickness</td></tr>
+            <tr><td>Engineering Check</td><td><a href="../tubes/12.7mm.html">12.7 mm Tube Spec</a> &amp; <a href="../flanges/index.html">Flanges</a></td><td>Confirm wall gauge, velocity limit &amp; <a href="../industries/index.html">industry FPI</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="rfq-generator" data-ctx="Fix: Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)">
+      <h2>30-Sec RFQ Spec Builder — Fix: Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils)</h2>
+      <p>MOQ 1 (&lt; 0.1 MPa); pre-fab 2D drawing included. Ref: <a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC Surface Air Cooler / AHU Chilled-Water Coil</a> | <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a>.</p>
+      <div class="rfq-box">
+        <div class="rfq-grid">
+          <div class="rfq-field"><label for="rfq-series">Series</label><select id="rfq-series"><option value="sac" selected>SAC</option>
+<option value="srh">SRH</option>
+<option value="acc">ACC</option>
+<option value="fgc">FGC</option>
+<option value="sphe">SPHE</option></select></div>
+          <div class="rfq-field"><label for="rfq-mat">Alloy</label><select id="rfq-mat"><option value="TP2-Cu">TP2-Cu</option>
+<option value="SS304">SS304</option>
+<option value="SS316L" selected>SS316L</option>
+<option value="CS20">20#-CS</option>
+<option value="ND09">09CrCuSb</option></select></div>
+          <div class="rfq-field"><label for="rfq-proc">Fin Bond</label><select id="rfq-proc"><option value="Wound">Wound</option>
+<option value="Collar" selected>Collar</option>
+<option value="G-Emb">G-Embedded</option>
+<option value="Extruded">Extruded</option>
+<option value="HF-Weld">HF-Welded</option>
+<option value="Brazed">Brazed</option></select></div>
+          <div class="rfq-field"><label for="rfq-od">Tube OD (mm)</label><select id="rfq-od"><option value="9.52">9.52</option>
+<option value="12.7" selected>12.7</option>
+<option value="15.88">15.88</option>
+<option value="19.05">19.05</option>
+<option value="25">25</option>
+<option value="32">32</option>
+<option value="38">38</option></select></div>
+          <div class="rfq-field"><label for="rfq-fpi">Fin Pitch (FPI)</label><select id="rfq-fpi"><option value="6">6</option>
+<option value="8">8</option>
+<option value="10" selected>10</option>
+<option value="12">12</option>
+<option value="14">14</option></select></div>
+          <div class="rfq-field"><label for="rfq-flange">Connection</label><select id="rfq-flange"><option>EN1092-1</option><option>GOST33259</option><option>ASME-B16.5</option><option>JIS-B2220</option><option>HGT20592</option><option>NPT/BSP</option></select></div>
+          <div class="rfq-field"><label for="rfq-hand">Handing</label><select id="rfq-hand"><option>LH</option><option>RH</option><option>Sym</option></select></div>
+          <div class="rfq-field"><label for="rfq-dims">Envelope A&times;B&times;C&times;D (mm)</label><input id="rfq-dims" type="text" value="1200 x 1800 x 240 x 1320 mm"></div>
+          <div class="rfq-field"><label for="rfq-qty">Qty</label><input id="rfq-qty" type="number" min="1" value="1"></div>
+        </div>
+        <div class="cta-row" style="margin-bottom:10px;">
+          <button type="button" class="btn btn-primary" onclick="buildMazeluRfq()">Build Spec</button>
+          <button type="button" class="btn btn-outline" onclick="copyMazeluRfq()">Copy</button>
+          <a id="rfq-wa-link" class="btn btn-wa" href="https://wa.me/8618795613962" target="_blank" rel="noopener">WhatsApp (+86 187 9561 3962)</a>
+          <a id="rfq-mail-link" class="btn btn-outline" href="mailto:sales@wxjnhr.com">Email (sales@wxjnhr.com)</a>
+        </div>
+        <textarea id="rfq-output" class="rfq-out" readonly aria-label="RFQ Spec Summary"></textarea>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Verification &amp; Downloads (Extreme Aspect-Ratio Maldistribution (Long Narrow / Tall Square Coils))</h2>
+      <p><a href="https://www.wxjnhr.com/en/factory.html">Factory</a> | <a href="https://www.wxjnhr.com/en/trust.html">Trust</a> | <a href="../downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx" download>Suite.xlsx</a> | <a href="../downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf" download>Survey.pdf</a> | <a href="../downloads/dxf/dn100-gost-33259.dxf" download>DN100.dxf</a> | <a href="../data/global_flange_dimensions_dn25_dn300_5std.csv" download>Flanges.csv</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>MAZELU Heat Exchange</strong> — Export entity: <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>, 2025-01-07) &amp; domestic entity: <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>, 2016-05-16). Shared workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub: CN2026350XWG1S6). Email: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | Tel/WhatsApp: <a href="https://wa.me/8618795613962">+86 187 9561 3962</a>.</p>
+      <p>Frozen Cross-Cluster Anchors: <a href="../index.html">Root Hub</a> | <a href="../i18n/index.html">Multilingual Matrix</a> | <a href="../flanges/index.html">DN25-DN300 Flanges</a> | <a href="../guides/index.html">Regional Guides</a> | <a href="../downloads/index.html">Downloads Repository</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal Engineering MCP</a></p>
+    </div>
+  </footer>
+  <script>
+  function buildMazeluRfq() {
+    var box = document.getElementById('rfq-generator');
+    if (!box) return;
+    var ctx = box.getAttribute('data-ctx') || 'Coil RFQ';
+    var s = document.getElementById('rfq-series').value;
+    var m = document.getElementById('rfq-mat').value;
+    var p = document.getElementById('rfq-proc').value;
+    var od = document.getElementById('rfq-od').value;
+    var fpi = document.getElementById('rfq-fpi').value;
+    var fl = document.getElementById('rfq-flange').value;
+    var hd = document.getElementById('rfq-hand').value;
+    var dm = document.getElementById('rfq-dims').value;
+    var q = Math.max(1, parseInt(document.getElementById('rfq-qty').value || '1', 10));
+    var txt = "RFQ TO: MAZELU Heat Exchange (Wuxi Hudai | sales@wxjnhr.com)\n"
+      + "Context: " + ctx + " | Series: " + s.toUpperCase() + "\n"
+      + "Spec: " + m + " | " + p + " | " + od + " mm / " + fpi + " FPI\n"
+      + "Conn: " + fl + " | Handing: " + hd + " | Envelope: " + dm + " | Qty: " + q;
+    document.getElementById('rfq-output').value = txt;
+    var enc = encodeURIComponent(txt);
+    document.getElementById('rfq-wa-link').href = "https://wa.me/8618795613962?text=" + enc;
+    document.getElementById('rfq-mail-link').href = "mailto:sales@wxjnhr.com?subject=" + encodeURIComponent("RFQ - " + ctx) + "&body=" + enc;
+  }
+  function copyMazeluRfq() {
+    buildMazeluRfq();
+    var el = document.getElementById('rfq-output');
+    el.select();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(el.value);
+    }
+  }
+  buildMazeluRfq();
+  </script>
+</body>
+</html>

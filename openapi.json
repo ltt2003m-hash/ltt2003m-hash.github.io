@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "MAZELU Heat Exchange — Open Thermal Engineering Data & Client-Side Calculation API",
-    "version": "2026.12.22",
-    "summary": "Static CC-BY-4.0 engineering datasets and deterministic browser-side thermal/flange calculation schemas maintained by MAZELU Heat Exchange.",
+    "version": "2026.12.22-R3",
+    "summary": "Static CC-BY-4.0 engineering datasets, 203 zero-login CAD/Excel/PDF downloads, Atom feed, and deterministic browser-side thermal/flange/RFQ calculation schemas maintained by MAZELU Heat Exchange.",
     "description": "Machine-readable specification for static datasets hosted on https://ltt2003m-hash.github.io/ plus deterministic zero-backend browser-executed engineering calculators (x-execution-mode: client-side-browser). Maintained by MAZELU Heat Exchange (Export entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd., USCC 91320211MAE9BLQ11B; Domestic entity: Kunshan Mazelu Machinery Technology Co., Ltd., USCC 91320583MA1MKWGX7C; independent legal entities under common control sharing Wuxi Hudai Workshop CN2026350XWG1S6). Scope strictly covers atmospheric and micro-positive-pressure (< 0.1 MPa) heat-exchanger inquiries; neither entity holds active ISO, ASME, PED, SGS, or TÜV certification.",
     "contact": {
       "name": "MAZELU Heat Exchange Engineering Desk",
@@ -115,14 +115,265 @@
               "application/ld+json": {
                 "schema": {
                   "type": "object",
-                  "required": ["@context", "@graph"],
+                  "required": [
+                    "@context",
+                    "@graph"
+                  ],
                   "properties": {
-                    "@context": { "type": "string" },
+                    "@context": {
+                      "type": "string"
+                    },
                     "@graph": {
                       "type": "array",
-                      "items": { "type": "object" }
+                      "items": {
+                        "type": "object"
+                      }
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "operationId": "getAtomEngineeringFeed",
+        "summary": "Get Atom 1.0 engineering feed",
+        "description": "Returns the Atom 1.0 XML syndication feed indexing the 298-page hub, CAD/Excel/PDF assets, and companion repositories.",
+        "responses": {
+          "200": {
+            "description": "Atom 1.0 XML document",
+            "content": {
+              "application/atom+xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sitemap-index.xml": {
+      "get": {
+        "operationId": "getSitemapIndex",
+        "summary": "Get sharded XML sitemap index (6 child sitemaps)",
+        "responses": {
+          "200": {
+            "description": "XML Sitemap Index",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Get concise AI discovery index (llms.txt)",
+        "responses": {
+          "200": {
+            "description": "Markdown text index",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLlmsFullReference",
+        "summary": "Get full engineering specification facts (llms-full.txt)",
+        "responses": {
+          "200": {
+            "description": "Full Markdown engineering reference",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/index.html": {
+      "get": {
+        "operationId": "getDownloadsRepositoryIndex",
+        "summary": "Get zero-login CAD, Excel, and PDF downloads index",
+        "responses": {
+          "200": {
+            "description": "HTML download directory",
+            "content": {
+              "text/html": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx": {
+      "get": {
+        "operationId": "downloadEngineeringWorkbookEn",
+        "summary": "Download English live-formula Excel engineering suite (5 sheets)",
+        "responses": {
+          "200": {
+            "description": "XLSX workbook",
+            "content": {
+              "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/xlsx/mazelu-hx-engineering-suite-zh.xlsx": {
+      "get": {
+        "operationId": "downloadEngineeringWorkbookZh",
+        "summary": "Download Chinese live-formula Excel engineering suite (5 sheets)",
+        "responses": {
+          "200": {
+            "description": "XLSX workbook",
+            "content": {
+              "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/pdf/mazelu-dn25-dn300-five-standard-flange-wall-chart-a3.pdf": {
+      "get": {
+        "operationId": "downloadFlangeWallChartA3Pdf",
+        "summary": "Download DN25-DN300 five-standard flange workshop wall chart (A3 PDF)",
+        "responses": {
+          "200": {
+            "description": "PDF wall chart",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf": {
+      "get": {
+        "operationId": "downloadAhuSurveyFormA4Pdf",
+        "summary": "Download AHU no-drawing 5-step field survey form (A4 PDF)",
+        "responses": {
+          "200": {
+            "description": "PDF survey form",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/pdf/mazelu-5materials-6processes-selection-wall-chart-a3.pdf": {
+      "get": {
+        "operationId": "downloadMaterialsProcessesChartA3Pdf",
+        "summary": "Download 5 materials x 6 fin processes selection wall chart (A3 PDF)",
+        "responses": {
+          "200": {
+            "description": "PDF wall chart",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/dxf/{file_name}": {
+      "get": {
+        "operationId": "downloadFlangeDxfR12",
+        "summary": "Download ASCII AutoCAD R12 (AC1009) 2D flange DXF",
+        "parameters": [
+          {
+            "name": "file_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "dn100-gost-33259.dxf"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ASCII R12 DXF drawing",
+            "content": {
+              "application/dxf": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/downloads/cad3d/{file_name}": {
+      "get": {
+        "operationId": "downloadCad3dModel",
+        "summary": "Download watertight ASCII 3D STL or parametric OpenSCAD model",
+        "parameters": [
+          {
+            "name": "file_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "dn100-gost-33259.stl"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ASCII STL or OpenSCAD source",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
                 }
               }
             }
@@ -149,9 +400,18 @@
           "notes"
         ],
         "properties": {
-          "dn": { "type": "string", "example": "DN100" },
-          "dn_mm": { "type": "integer", "example": 100 },
-          "nps_inch": { "type": "string", "example": "4\"" },
+          "dn": {
+            "type": "string",
+            "example": "DN100"
+          },
+          "dn_mm": {
+            "type": "integer",
+            "example": 100
+          },
+          "nps_inch": {
+            "type": "string",
+            "example": "4\""
+          },
           "standard": {
             "type": "string",
             "enum": [
@@ -162,13 +422,33 @@
               "GOST 33259-2015"
             ]
           },
-          "pressure_class": { "type": "string", "example": "PN16 (Row 1)" },
-          "region": { "type": "string", "example": "CIS / Russia / Kazakhstan / EAEU" },
-          "od_mm": { "type": "number", "example": 215.0 },
-          "pcd_mm": { "type": "number", "example": 180.0 },
-          "bolt_count": { "type": "integer", "example": 8 },
-          "bolt_hole_mm": { "type": "number", "example": 18.0 },
-          "notes": { "type": "string" }
+          "pressure_class": {
+            "type": "string",
+            "example": "PN16 (Row 1)"
+          },
+          "region": {
+            "type": "string",
+            "example": "CIS / Russia / Kazakhstan / EAEU"
+          },
+          "od_mm": {
+            "type": "number",
+            "example": 215.0
+          },
+          "pcd_mm": {
+            "type": "number",
+            "example": 180.0
+          },
+          "bolt_count": {
+            "type": "integer",
+            "example": 8
+          },
+          "bolt_hole_mm": {
+            "type": "number",
+            "example": 18.0
+          },
+          "notes": {
+            "type": "string"
+          }
         }
       },
       "MaterialsAndProcessesCatalog": {
@@ -181,22 +461,58 @@
           "verified_fin_processes_6"
         ],
         "properties": {
-          "ssot_date": { "type": "string" },
-          "maintainer": { "type": "string" },
-          "official_website": { "type": "string", "format": "uri" },
+          "ssot_date": {
+            "type": "string"
+          },
+          "maintainer": {
+            "type": "string"
+          },
+          "official_website": {
+            "type": "string",
+            "format": "uri"
+          },
           "verified_materials_5": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["code", "name_en", "name_zh", "tube_density_kg_m3", "max_air_temp_c", "best_for", "avoid_for"],
+              "required": [
+                "code",
+                "name_en",
+                "name_zh",
+                "tube_density_kg_m3",
+                "max_air_temp_c",
+                "best_for",
+                "avoid_for"
+              ],
               "properties": {
-                "code": { "type": "string", "enum": ["Cu-Al", "SS304", "SS316L", "CS20", "ND09"] },
-                "name_en": { "type": "string" },
-                "name_zh": { "type": "string" },
-                "tube_density_kg_m3": { "type": "number" },
-                "max_air_temp_c": { "type": "number" },
-                "best_for": { "type": "string" },
-                "avoid_for": { "type": "string" }
+                "code": {
+                  "type": "string",
+                  "enum": [
+                    "Cu-Al",
+                    "SS304",
+                    "SS316L",
+                    "CS20",
+                    "ND09"
+                  ]
+                },
+                "name_en": {
+                  "type": "string"
+                },
+                "name_zh": {
+                  "type": "string"
+                },
+                "tube_density_kg_m3": {
+                  "type": "number"
+                },
+                "max_air_temp_c": {
+                  "type": "number"
+                },
+                "best_for": {
+                  "type": "string"
+                },
+                "avoid_for": {
+                  "type": "string"
+                }
               }
             }
           },
@@ -204,14 +520,41 @@
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["id", "name_en", "name_zh", "max_temp_c", "contact_resistance", "typical_duty"],
+              "required": [
+                "id",
+                "name_en",
+                "name_zh",
+                "max_temp_c",
+                "contact_resistance",
+                "typical_duty"
+              ],
               "properties": {
-                "id": { "type": "string", "enum": ["winding", "plate_collar", "embedded_g", "extruded", "hf_welded", "brazed"] },
-                "name_en": { "type": "string" },
-                "name_zh": { "type": "string" },
-                "max_temp_c": { "type": "number" },
-                "contact_resistance": { "type": "string" },
-                "typical_duty": { "type": "string" }
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "winding",
+                    "plate_collar",
+                    "embedded_g",
+                    "extruded",
+                    "hf_welded",
+                    "brazed"
+                  ]
+                },
+                "name_en": {
+                  "type": "string"
+                },
+                "name_zh": {
+                  "type": "string"
+                },
+                "max_temp_c": {
+                  "type": "number"
+                },
+                "contact_resistance": {
+                  "type": "string"
+                },
+                "typical_duty": {
+                  "type": "string"
+                }
               }
             }
           }
@@ -219,17 +562,40 @@
       },
       "DataPackageDescriptor": {
         "type": "object",
-        "required": ["profile", "name", "title", "version", "license", "homepage", "resources"],
+        "required": [
+          "profile",
+          "name",
+          "title",
+          "version",
+          "license",
+          "homepage",
+          "resources"
+        ],
         "properties": {
-          "profile": { "type": "string" },
-          "name": { "type": "string" },
-          "title": { "type": "string" },
-          "version": { "type": "string" },
-          "license": { "type": "string" },
-          "homepage": { "type": "string", "format": "uri" },
+          "profile": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "homepage": {
+            "type": "string",
+            "format": "uri"
+          },
           "resources": {
             "type": "array",
-            "items": { "type": "object" }
+            "items": {
+              "type": "object"
+            }
           }
         }
       },
@@ -238,13 +604,38 @@
         "x-execution-mode": "client-side-browser",
         "x-tool-url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
         "description": "Deterministic browser-side input schema for the DN25-DN300 five-standard flange caliper matcher (no server POST endpoint).",
-        "required": ["od_mm", "pcd_mm", "bolt_count", "bolt_hole_mm"],
+        "required": [
+          "od_mm",
+          "pcd_mm",
+          "bolt_count",
+          "bolt_hole_mm"
+        ],
         "properties": {
-          "od_mm": { "type": "number", "description": "Measured flange outside diameter in mm", "example": 215.0 },
-          "pcd_mm": { "type": "number", "description": "Measured bolt pitch circle diameter in mm", "example": 180.0 },
-          "bolt_count": { "type": "integer", "description": "Counted bolt holes N", "example": 8 },
-          "bolt_hole_mm": { "type": "number", "description": "Measured bolt hole diameter in mm", "example": 18.0 },
-          "dn_filter": { "type": "string", "default": "ALL", "example": "DN100" }
+          "od_mm": {
+            "type": "number",
+            "description": "Measured flange outside diameter in mm",
+            "example": 215.0
+          },
+          "pcd_mm": {
+            "type": "number",
+            "description": "Measured bolt pitch circle diameter in mm",
+            "example": 180.0
+          },
+          "bolt_count": {
+            "type": "integer",
+            "description": "Counted bolt holes N",
+            "example": 8
+          },
+          "bolt_hole_mm": {
+            "type": "number",
+            "description": "Measured bolt hole diameter in mm",
+            "example": 18.0
+          },
+          "dn_filter": {
+            "type": "string",
+            "default": "ALL",
+            "example": "DN100"
+          }
         }
       },
       "FlangeMatchOutput": {
@@ -252,21 +643,45 @@
         "x-execution-mode": "client-side-browser",
         "x-tool-url": "https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html",
         "description": "Ranked candidate standards produced client-side via penalty score |dOD| + 2.5*|dPCD| + 25*|dN| + 3*|dHole|.",
-        "required": ["candidates"],
+        "required": [
+          "candidates"
+        ],
         "properties": {
           "candidates": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["rank", "record", "penalty_score", "d_od_mm", "d_pcd_mm", "d_hole_mm", "exact_or_close_match"],
+              "required": [
+                "rank",
+                "record",
+                "penalty_score",
+                "d_od_mm",
+                "d_pcd_mm",
+                "d_hole_mm",
+                "exact_or_close_match"
+              ],
               "properties": {
-                "rank": { "type": "integer" },
-                "record": { "$ref": "#/components/schemas/FlangeRecord" },
-                "penalty_score": { "type": "number" },
-                "d_od_mm": { "type": "number" },
-                "d_pcd_mm": { "type": "number" },
-                "d_hole_mm": { "type": "number" },
-                "exact_or_close_match": { "type": "boolean" }
+                "rank": {
+                  "type": "integer"
+                },
+                "record": {
+                  "$ref": "#/components/schemas/FlangeRecord"
+                },
+                "penalty_score": {
+                  "type": "number"
+                },
+                "d_od_mm": {
+                  "type": "number"
+                },
+                "d_pcd_mm": {
+                  "type": "number"
+                },
+                "d_hole_mm": {
+                  "type": "number"
+                },
+                "exact_or_close_match": {
+                  "type": "boolean"
+                }
               }
             }
           }
@@ -291,18 +706,67 @@
           "fin_density_kg_m3"
         ],
         "properties": {
-          "finned_length_mm": { "type": "number", "example": 1500 },
-          "finned_height_mm": { "type": "number", "example": 1000 },
-          "tube_rows": { "type": "integer", "example": 4 },
-          "tube_pitch_mm": { "type": "number", "example": 50 },
-          "tube_od_mm": { "type": "number", "example": 25 },
-          "tube_wall_mm": { "type": "number", "example": 2.0 },
-          "tube_density_kg_m3": { "type": "number", "enum": [7850, 7930, 7980, 8960], "example": 7980 },
-          "fin_od_mm": { "type": "number", "example": 50 },
-          "fin_pitch_mm": { "type": "number", "example": 3.2 },
-          "fin_thickness_mm": { "type": "number", "example": 0.4 },
-          "fin_density_kg_m3": { "type": "number", "enum": [2700, 7850, 7930, 7980, 8960], "example": 7980 },
-          "design_airflow_m3h": { "type": "number", "example": 15000 }
+          "finned_length_mm": {
+            "type": "number",
+            "example": 1500
+          },
+          "finned_height_mm": {
+            "type": "number",
+            "example": 1000
+          },
+          "tube_rows": {
+            "type": "integer",
+            "example": 4
+          },
+          "tube_pitch_mm": {
+            "type": "number",
+            "example": 50
+          },
+          "tube_od_mm": {
+            "type": "number",
+            "example": 25
+          },
+          "tube_wall_mm": {
+            "type": "number",
+            "example": 2.0
+          },
+          "tube_density_kg_m3": {
+            "type": "number",
+            "enum": [
+              7850,
+              7930,
+              7980,
+              8960
+            ],
+            "example": 7980
+          },
+          "fin_od_mm": {
+            "type": "number",
+            "example": 50
+          },
+          "fin_pitch_mm": {
+            "type": "number",
+            "example": 3.2
+          },
+          "fin_thickness_mm": {
+            "type": "number",
+            "example": 0.4
+          },
+          "fin_density_kg_m3": {
+            "type": "number",
+            "enum": [
+              2700,
+              7850,
+              7930,
+              7980,
+              8960
+            ],
+            "example": 7980
+          },
+          "design_airflow_m3h": {
+            "type": "number",
+            "example": 15000
+          }
         }
       },
       "CoilWeightAuditOutput": {
@@ -319,13 +783,27 @@
           "total_dry_core_mass_kg"
         ],
         "properties": {
-          "tubes_per_row": { "type": "integer" },
-          "total_tubes": { "type": "integer" },
-          "external_surface_area_m2": { "type": "number" },
-          "tube_mass_kg": { "type": "number" },
-          "fin_mass_kg": { "type": "number" },
-          "total_dry_core_mass_kg": { "type": "number" },
-          "face_velocity_m_s": { "type": "number" }
+          "tubes_per_row": {
+            "type": "integer"
+          },
+          "total_tubes": {
+            "type": "integer"
+          },
+          "external_surface_area_m2": {
+            "type": "number"
+          },
+          "tube_mass_kg": {
+            "type": "number"
+          },
+          "fin_mass_kg": {
+            "type": "number"
+          },
+          "total_dry_core_mass_kg": {
+            "type": "number"
+          },
+          "face_velocity_m_s": {
+            "type": "number"
+          }
         }
       },
       "VerhoffBancheroInput": {
@@ -333,12 +811,33 @@
         "x-execution-mode": "client-side-browser",
         "x-tool-url": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html",
         "description": "Deterministic browser-side input schema for Verhoff & Banchero (1974) sulfuric-acid dew-point estimation in atmospheric (< 0.1 MPa) flue gas.",
-        "required": ["h2o_pct_vol", "so3_ppm_vol", "pressure_atm_abs", "coldest_wall_temp_c"],
+        "required": [
+          "h2o_pct_vol",
+          "so3_ppm_vol",
+          "pressure_atm_abs",
+          "coldest_wall_temp_c"
+        ],
         "properties": {
-          "h2o_pct_vol": { "type": "number", "description": "Flue-gas moisture content in % vol", "example": 8.0 },
-          "so3_ppm_vol": { "type": "number", "description": "Flue-gas SO3 concentration in ppm vol", "example": 10.0 },
-          "pressure_atm_abs": { "type": "number", "default": 1.0, "example": 1.0 },
-          "coldest_wall_temp_c": { "type": "number", "description": "Coldest tube-wall temperature in degrees C", "example": 125.0 }
+          "h2o_pct_vol": {
+            "type": "number",
+            "description": "Flue-gas moisture content in % vol",
+            "example": 8.0
+          },
+          "so3_ppm_vol": {
+            "type": "number",
+            "description": "Flue-gas SO3 concentration in ppm vol",
+            "example": 10.0
+          },
+          "pressure_atm_abs": {
+            "type": "number",
+            "default": 1.0,
+            "example": 1.0
+          },
+          "coldest_wall_temp_c": {
+            "type": "number",
+            "description": "Coldest tube-wall temperature in degrees C",
+            "example": 125.0
+          }
         }
       },
       "VerhoffBancheroOutput": {
@@ -346,11 +845,82 @@
         "x-execution-mode": "client-side-browser",
         "x-tool-url": "https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html",
         "description": "Sulfuric-acid dew point and material margin guidance computed client-side via 1000/T_dp(K) = 2.276 - 0.02943*ln(P_H2O) - 0.0858*ln(P_SO3) + 0.0062*ln(P_H2O)*ln(P_SO3).",
-        "required": ["acid_dew_point_c", "wall_margin_c", "metallurgical_guidance"],
+        "required": [
+          "acid_dew_point_c",
+          "wall_margin_c",
+          "metallurgical_guidance"
+        ],
         "properties": {
-          "acid_dew_point_c": { "type": "number", "example": 135.2 },
-          "wall_margin_c": { "type": "number", "example": -10.2 },
-          "metallurgical_guidance": { "type": "string" }
+          "acid_dew_point_c": {
+            "type": "number",
+            "example": 135.2
+          },
+          "wall_margin_c": {
+            "type": "number",
+            "example": -10.2
+          },
+          "metallurgical_guidance": {
+            "type": "string"
+          }
+        }
+      },
+      "RfqSpecInput": {
+        "type": "object",
+        "x-execution-mode": "client-side-browser",
+        "x-tool-url": "https://ltt2003m-hash.github.io/downloads/index.html#rfq-generator",
+        "description": "Deterministic browser-side 30-second RFQ spec summary generator for custom replacement heat-exchanger coils (MOQ 1, atmospheric < 0.1 MPa scope).",
+        "required": [
+          "series",
+          "flange_spec",
+          "casing_dims_mm",
+          "material",
+          "fin_process",
+          "handing_and_qty"
+        ],
+        "properties": {
+          "series": {
+            "type": "string",
+            "enum": [
+              "SAC",
+              "SRH",
+              "ACC",
+              "FGC",
+              "SPHE"
+            ]
+          },
+          "flange_spec": {
+            "type": "string",
+            "example": "DN100 | GOST 33259-2015 PN16 Row 1"
+          },
+          "casing_dims_mm": {
+            "type": "string",
+            "example": "900 x 1650 x 220 x 1550"
+          },
+          "material": {
+            "type": "string",
+            "enum": [
+              "TP2 Copper",
+              "304 Stainless",
+              "316L Stainless",
+              "20# Carbon Steel",
+              "09CrCuSb ND Steel (GB/T 41999)"
+            ]
+          },
+          "fin_process": {
+            "type": "string",
+            "enum": [
+              "Tension-Wound",
+              "Plate Collar",
+              "G-Embedded",
+              "Bimetallic Extruded",
+              "HF Helical Welded",
+              "Brazed"
+            ]
+          },
+          "handing_and_qty": {
+            "type": "string",
+            "example": "LH | Qty 1"
+          }
         }
       }
     }

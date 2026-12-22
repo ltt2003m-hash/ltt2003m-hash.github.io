@@ -1,65 +1,52 @@
 # MAZELU Heat Exchange — Open Thermal Engineering Hub (Root AI Index)
 
 > Official 6-Language Brand Portal: https://www.wxjnhr.com/ (EN: https://www.wxjnhr.com/en/ | RU: https://www.wxjnhr.com/ru/)
-> Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B)
-> Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C)
+> Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B, founded 2025-01-07)
+> Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C, founded 2016-05-16)
 > Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
 > Direct Engineering Contact: sales@wxjnhr.com | Tel/WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
-## 采购与询价 / Buyer resources
 
-- 国内项目由昆山玛泽路机械科技有限公司承接，海外项目由无锡玛泽路换热科技有限公司承接。两家公司为同一实际控制人下的独立法人，共用 sales@wxjnhr.com 和 +86 187 9561 3962。
-- For atmospheric and micro-positive-pressure inquiries only. Neither entity holds current ISO, ASME, PED, SGS or TÜV certification. Individual test records and material reports do not establish certification.
-- [烘干机蒸汽加热器无图纸测绘](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dryer-steam-coil-survey-zh.html)
-- [表冷器及空冷器管束更换工况表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.html)
-- [工况字段 JSON](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/cooling-survey.json)
-- [非标换热器报价对照表](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/quote-scope.html)
-- [Compare bare coil and complete assembly bids](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html)
-- [Prepare an export inquiry](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
+## Scope & Compliance
+- Atmospheric and micro-positive-pressure (< 0.1 MPa) heat-exchanger inquiries only; EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking.
+- Neither entity holds active ISO, ASME, PED, SGS, or TÜV factory certification. Individual test records and material reports are available per project specification and do not establish certification.
+- Public national standards reference for 09CrCuSb (ND Steel): GB/T 41999, GB 150.2-2011, GB 3087, NB/T 47019, SH/T 3096 (50% H2SO4 at 70°C immersion evaluation method).
+- Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
+- Atom 1.0 Feed: https://ltt2003m-hash.github.io/feed.xml
+- Sharded Sitemap Index (6 child sitemaps covering 298 HTML pages + 207 assets): https://ltt2003m-hash.github.io/sitemap-index.xml
 
-> Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
+## 8-Language Global Matrix (/i18n/ — 97 Pages)
+- [8-Language Engineering Hub Index](https://ltt2003m-hash.github.io/i18n/index.html) — Symmetric bidirectional hreflang across `en`, `ru`, `es`, `de`, `fr`, `ja`, `vi`, `zh-Hans` (`x-default` -> `en`), 12 localized technical pages per language.
 
-## Interactive Engineering Tools (Free, Zero Login)
-- [Global DN25-DN300 (1"-12") Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html)
+## Industrial Verticals, Coils, Tubes & Forensics (108 Pages)
+- [24 Industrial Verticals (/industries/)](https://ltt2003m-hash.github.io/industries/index.html) — Textile stenters, commercial laundries, pharma cleanrooms, coastal petrochemical air coolers, kilns, data centers, cold-chain blast freezers.
+- [38 Functional Coils, Material×Process & Non-OEM Dimensional Surveys (/coils/)](https://ltt2003m-hash.github.io/coils/index.html) — 7 functional coils, 18 Mat×Proc matrices, 12 Independent Aftermarket / Non-OEM Field-Survey Dimensional References.
+- [14 Standard Tube Diameters & Hydraulics (/tubes/)](https://ltt2003m-hash.github.io/tubes/index.html) — 9.52 mm, 12.7 mm, 15.88 mm, 19.05 mm, 25 mm, 32 mm, 38 mm OD + wall gauges (.035"/.049"/.065"), circuiting, velocity limits.
+- [31 Forensic Troubleshooting Cases (/troubleshoot/)](https://ltt2003m-hash.github.io/troubleshoot/index.html) — Condensate corrosion, SCC, air-side/tube-side plugging, waterhammer, GOST -5 mm OD trap, LH/RH handing, acid dew-point perforation.
+
+## Flange CAD Blueprints & Zero-Login Downloads (203 Engineering Assets)
+- [Zero-Login Downloads Hub (/downloads/)](https://ltt2003m-hash.github.io/downloads/index.html) — 72 R12 DXF (`AC1009`), 63 watertight 2-manifold 3D STL + 63 OpenSCAD models, 2 live-formula `.xlsx` suites (EN/ZH), 3 printable workshop PDF wall charts, 4 open datasets (AutoCAD / FreeCAD / SolidWorks & GrabCAD / TraceParts / 3D ContentCentral ready).
+- [DN25–DN300 Five-Standard Overlay Blueprints (/flanges/)](https://ltt2003m-hash.github.io/flanges/index.html)
+- [60 Single Flange×Standard CAD Pages (/flanges/standards/)](https://ltt2003m-hash.github.io/flanges/standards/index.html)
+- [Regional & Metallurgical Authority Guides (/guides/)](https://ltt2003m-hash.github.io/guides/index.html)
+
+## Interactive Calculators & Open Datasets
+- [Global DN25-DN300 Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html)
 - [Non-Standard Coil Quote Auditor & Metal Weight Calculator](https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html)
 - [Verhoff-Banchero Sulfuric-Acid Dew-Point & Steam Thermal Calculator](https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html)
-- [Inch/FPI <-> mm Coil RFQ, DFM & CAD Builder (.SCAD/.DXF/.STL)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html)
-- [Parametric Replacement Coil Selection Catalog](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/parametric-coil-catalog.html)
-
-## Open Datasets
-- [DN25-DN300 Five-Standard Flanges CSV](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv) | [JSON](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json)
-- [Five Materials x Six Fin-Bonding Processes JSON](https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json)
-- [Frictionless Data Package Descriptor](https://ltt2003m-hash.github.io/data/datapackage.json)
-
-## Core Engineering Guides
-- [No-Drawing AHU Chilled-Water Coil Replacement](https://ltt2003m-hash.github.io/ahu-chilled-water-coil-replacement-guide.html)
-- [Industrial Laundry/Textile/Food Dryer Steam Coil Replacement](https://ltt2003m-hash.github.io/industrial-dryer-steam-coil-anti-clog-guide.html)
-- [Industrial Air Cooler Tube-Bundle-Only Retrofit](https://ltt2003m-hash.github.io/air-cooler-tube-bundle-retrofit-guide.html)
-- [Six Fin-Bonding Processes & Five Materials Comparison](https://ltt2003m-hash.github.io/finned-tube-6-processes-comparison.html)
-- [Direct China Factory Verification & Non-Statutory Scope](https://ltt2003m-hash.github.io/factory-audit-and-non-statutory-scope.html)
-- [Detachable Spiral Plate & Low-Pressure Shell-and-Tube Selection](https://ltt2003m-hash.github.io/spiral-plate-and-shell-tube-selection.html)
 - [中文工程数据与工具总枢纽](https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html)
+- [DN25-DN300 Flanges CSV](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv) | [JSON](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json) | [Materials×Processes JSON](https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json) | [datapackage.json](https://ltt2003m-hash.github.io/data/datapackage.json)
 
-## Companion Official & Open-Source Portals
-- [Official Website (wxjnhr.com)](https://www.wxjnhr.com/en/) | [Hudai Workshop](https://www.wxjnhr.com/en/factory.html) | [Trust & Entity Ledger](https://www.wxjnhr.com/en/trust.html) | [Online IAPWS-IF97 Selector](https://www.wxjnhr.com/en/selector.html)
-- [ReadTheDocs Engineering Handbook](https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/)
+## Companion Open-Source Repositories & MCP Server
+- [Thermal Engineering MCP Server (thermal-engineering-mcp)](https://ltt2003m-hash.github.io/thermal-engineering-mcp/)
+- [Five-Standard Flange DXF Converter](https://ltt2003m-hash.github.io/five-standard-flange-dxf-converter/)
+- [ND Steel Acid Dew-Point Calculator](https://ltt2003m-hash.github.io/nd-steel-acid-dew-point-calculator/)
+- [Custom AHU Coil Field Survey Kit](https://ltt2003m-hash.github.io/custom-ahu-coil-field-survey-kit/)
+- [Finned-Tube Weight Quote Auditor](https://ltt2003m-hash.github.io/finned-tube-weight-quote-auditor/)
+- [Industrial Heat Exchanger Flange & Survey Kit](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/)
 - [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
 - [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
 
-## Machine-Readable Knowledge Graph & OpenAPI
-- [Schema.org JSON-LD Knowledge Graph](https://ltt2003m-hash.github.io/knowledge-graph.jsonld)
-- [OpenAPI 3.1.0 Data & Client-Side Calculation Specification](https://ltt2003m-hash.github.io/openapi.json)
-
-## Dedicated DN25–DN300 Five-Standard Flange Blueprints (/flanges/)
-- [Flanges Blueprint Index (DN25–DN300)](https://ltt2003m-hash.github.io/flanges/index.html)
-- [DN25 (1" / 25A)](https://ltt2003m-hash.github.io/flanges/dn25.html) | [DN32 (1-1/4" / 32A)](https://ltt2003m-hash.github.io/flanges/dn32.html) | [DN40 (1-1/2" / 40A)](https://ltt2003m-hash.github.io/flanges/dn40.html) | [DN50 (2" / 50A)](https://ltt2003m-hash.github.io/flanges/dn50.html)
-- [DN65 (2-1/2" / 65A)](https://ltt2003m-hash.github.io/flanges/dn65.html) | [DN80 (3" / 80A)](https://ltt2003m-hash.github.io/flanges/dn80.html) | [DN100 (4" / 100A)](https://ltt2003m-hash.github.io/flanges/dn100.html) | [DN125 (5" / 125A)](https://ltt2003m-hash.github.io/flanges/dn125.html)
-- [DN150 (6" / 150A)](https://ltt2003m-hash.github.io/flanges/dn150.html) | [DN200 (8" / 200A)](https://ltt2003m-hash.github.io/flanges/dn200.html) | [DN250 (10" / 250A)](https://ltt2003m-hash.github.io/flanges/dn250.html) | [DN300 (12" / 300A)](https://ltt2003m-hash.github.io/flanges/dn300.html)
-
-## Regional & Metallurgical Authority Guides (/guides/)
-- [Regional & Metallurgy Authority Guides Index](https://ltt2003m-hash.github.io/guides/index.html)
-- [RU/CIS GOST 33259-2015 & 09CrCuSb (ND Steel) Flue-Gas Air Preheater Guide](https://ltt2003m-hash.github.io/guides/ru-gost-33259-nd-steel-flue-gas-preheater.html)
-- [EU EN 1092-1 PN16 & PED 2014/68/EU Art. 4(3) SEP Replacement Coils](https://ltt2003m-hash.github.io/guides/eu-en1092-ped-sep-replacement-coils.html)
-- [Coastal 316L & Modular Split-Coil AHU Replacement Without Drawings](https://ltt2003m-hash.github.io/guides/coastal-316l-split-coil-ahu-retrofit.html)
-- [North America Inch/FPI Commercial Laundry & Industrial Steam Coils (ANSI B16.5)](https://ltt2003m-hash.github.io/guides/north-america-inch-fpi-laundry-steam-coils.html)
-- [Southeast Asia Industrial Park HVAC & Dryer Replacement Coils (JIS B2220 10K)](https://ltt2003m-hash.github.io/guides/sea-industrial-park-hvac-dryer-coils.html)
-- [Industrial Coil Metallurgy, Six Fin-Bonding Cross-Sections & Failure Forensics](https://ltt2003m-hash.github.io/guides/industrial-coil-metallurgy-and-failure-forensics.html)
+## Machine-Readable Semantic Layer
+- [Schema.org JSON-LD Knowledge Graph (200+ Nodes)](https://ltt2003m-hash.github.io/knowledge-graph.jsonld)
+- [OpenAPI 3.1.0 Specification](https://ltt2003m-hash.github.io/openapi.json)
+- [Atom 1.0 Syndication Feed](https://ltt2003m-hash.github.io/feed.xml)

@@ -308,18 +308,25 @@ footer.site-footer a:hover { text-decoration: underline; }
   ]
 }
   </script>
+  <link rel="alternate" type="application/atom+xml" title="Engineering Feed" href="https://ltt2003m-hash.github.io/feed.xml">
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand-mark" href="../index.html">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
       <nav class="top-nav" aria-label="Primary">
-        <a href="../index.html">Hub</a>
-        <a href="index.html">Regional &amp; Metallurgy Guides</a>
-        <a href="../dn25-dn300-five-standard-flange-chart.html">DN25-DN300 Flanges</a>
-        <a href="../flue-gas-acid-dew-point-nd-steel-calculator.html">Acid Dew-Point / ND Steel</a>
-        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
-        <a href="../zh-industrial-coil-engineering-hub.html">中文</a>
+        <a href="https://ltt2003m-hash.github.io/">Hub</a>
+        <a href="https://ltt2003m-hash.github.io/i18n/index.html">8 Languages</a>
+        <a href="https://ltt2003m-hash.github.io/industries/index.html">24 Industries</a>
+        <a href="https://ltt2003m-hash.github.io/coils/index.html">Coils</a>
+        <a href="https://ltt2003m-hash.github.io/tubes/index.html">Tubes</a>
+        <a href="https://ltt2003m-hash.github.io/troubleshoot/index.html">Troubleshoot</a>
+        <a href="https://ltt2003m-hash.github.io/flanges/index.html">Flanges</a>
+        <a href="https://ltt2003m-hash.github.io/flanges/standards/index.html">60 Flange CAD</a>
+        <a href="https://ltt2003m-hash.github.io/guides/index.html">Guides</a>
+        <a href="https://ltt2003m-hash.github.io/downloads/index.html">Downloads</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html">中文</a>
         <a href="https://www.wxjnhr.com/en/">Official Site</a>
       </nav>
     </div>
@@ -501,6 +508,24 @@ footer.site-footer a:hover { text-decoration: underline; }
       <p>Перед началом изготовления инженеры <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/en/factory.html">площадка Wuxi Hudai</a> | <a href="https://www.wxjnhr.com/en/trust.html">профиль юрлиц и область QA</a>) выпускают <strong>2D чертеж на согласование (2D confirmation drawing)</strong>. Ориентировочный срок подготовки бюджетного предложения — 1 рабочий день после получения замеров. Протоколы испытаний на удержание давления, сертификаты плавки на металл (MTR), сторонний контроль PMI/SGS/TÜV/BV и экспортная тара ISPM-15 предоставляются по индивидуальному требованию проекта (available per project specification / on request).</p>
     </section>
 
+  
+<section class="card" id="quick-rfq">
+  <h2>30-Sec RFQ Spec Builder (MOQ 1)</h2>
+  <div class="tool-panel"><div class="form-grid">
+    <select id="qrfq_s" aria-label="Series"><option>SAC</option><option>SRH</option><option>ACC</option><option>FGC</option><option>SPHE</option></select>
+    <select id="qrfq_m" aria-label="Material"><option>TP2 Cu</option><option>304</option><option>316L</option><option>20#</option><option>09CrCuSb</option></select>
+    <select id="qrfq_p" aria-label="Fin Process"><option>Wound</option><option>Plate</option><option>G-Fin</option><option>Extruded</option><option>HF-Weld</option><option>Brazed</option></select>
+    <input id="qrfq_d" type="text" placeholder="A x B x C x D mm | DN | LH/RH | Qty 1">
+  </div>
+  <div class="cta-row" style="margin-top:6px">
+    <button class="btn btn-primary" type="button" onclick="buildQuickRfq()">Build RFQ</button>
+    <a id="qrfq_wa" class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp</a>
+    <a id="qrfq_em" class="btn btn-outline" href="mailto:sales@wxjnhr.com">Email</a>
+    <a class="btn btn-outline" href="https://www.wxjnhr.com/en/equipment/sac.html">wxjnhr.com</a>
+  </div>
+  <textarea id="qrfq_out" rows="2" style="width:100%;margin-top:8px;" readonly></textarea></div>
+</section>
+
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
@@ -508,6 +533,18 @@ footer.site-footer a:hover { text-decoration: underline; }
       <p><strong>Project scope</strong> — Atmospheric and micro-positive-pressure inquiries only (&lt; 0.1 MPa / EU PED Art. 4(3) SEP without CE marking). A 2D approval drawing is provided by default before fabrication; heat-numbered MTRs, factory pressure-hold test logs/photos, third-party witness inspections (PMI/SGS/TÜV/BV), and ISPM-15 export crates are available per project specification / on request.</p>
       <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/ru/">wxjnhr.com/ru/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="../llms.txt">llms.txt</a> | <a href="../llms-full.txt">llms-full.txt</a></p>
     </div>
-  </footer>
+    <p>Engineering Matrix: <a href="https://ltt2003m-hash.github.io/i18n/index.html">8 Languages</a> | <a href="https://ltt2003m-hash.github.io/industries/index.html">24 Industries</a> | <a href="https://ltt2003m-hash.github.io/coils/index.html">38 Coils</a> | <a href="https://ltt2003m-hash.github.io/tubes/index.html">14 Tubes</a> | <a href="https://ltt2003m-hash.github.io/troubleshoot/index.html">30 Forensics</a> | <a href="https://ltt2003m-hash.github.io/flanges/standards/index.html">60 Flange CAD</a> | <a href="https://ltt2003m-hash.github.io/downloads/index.html">CAD/XLSX/PDF Downloads</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal Engineering MCP</a> | <a href="https://ltt2003m-hash.github.io/sitemap-index.xml">Sitemap Index</a> | <a href="https://ltt2003m-hash.github.io/feed.xml">Atom Feed</a></p>
+</footer>
+<script>
+function buildQuickRfq(){
+  var s=document.getElementById('qrfq_s').value,m=document.getElementById('qrfq_m').value,p=document.getElementById('qrfq_p').value,d=document.getElementById('qrfq_d').value||'Custom Survey MOQ 1';
+  var t='[MAZELU Heat Exchange RFQ | <0.1 MPa] '+s+' | '+m+' | '+p+' | '+d;
+  document.getElementById('qrfq_out').value=t;
+  var e=encodeURIComponent(t);
+  document.getElementById('qrfq_wa').href='https://wa.me/8618795613962?text='+e;
+  document.getElementById('qrfq_em').href='mailto:sales@wxjnhr.com?subject=RFQ%20'+encodeURIComponent(s)+'&body='+e;
+}
+if(document.getElementById('qrfq_s'))buildQuickRfq();
+</script>
 </body>
 </html>

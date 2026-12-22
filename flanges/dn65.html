@@ -326,6 +326,7 @@ footer.site-footer a:hover { text-decoration: underline; }
     }
   ]
 }</script>
+  <link rel="alternate" type="application/atom+xml" title="Engineering Feed" href="https://ltt2003m-hash.github.io/feed.xml">
 </head>
 <body>
   <header class="site-header">
@@ -333,11 +334,16 @@ footer.site-footer a:hover { text-decoration: underline; }
       <a class="brand-mark" href="https://ltt2003m-hash.github.io/">MAZELU Heat Exchange <span>Open Thermal Engineering Hub</span></a>
       <nav class="top-nav" aria-label="Primary">
         <a href="https://ltt2003m-hash.github.io/">Hub</a>
-        <a href="https://ltt2003m-hash.github.io/flanges/">DN25–DN300 Blueprints</a>
-        <a href="https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html">60-Row Matcher</a>
-        <a href="https://ltt2003m-hash.github.io/heat-exchanger-quote-weight-audit.html">Weight Audit</a>
-        <a href="https://ltt2003m-hash.github.io/flue-gas-acid-dew-point-nd-steel-calculator.html">ND Steel Calc</a>
-        <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/overseas-coil-rfq-builder.html">30-Sec RFQ &amp; CAD</a>
+        <a href="https://ltt2003m-hash.github.io/i18n/index.html">8 Languages</a>
+        <a href="https://ltt2003m-hash.github.io/industries/index.html">24 Industries</a>
+        <a href="https://ltt2003m-hash.github.io/coils/index.html">Coils</a>
+        <a href="https://ltt2003m-hash.github.io/tubes/index.html">Tubes</a>
+        <a href="https://ltt2003m-hash.github.io/troubleshoot/index.html">Troubleshoot</a>
+        <a href="https://ltt2003m-hash.github.io/flanges/index.html">Flanges</a>
+        <a href="https://ltt2003m-hash.github.io/flanges/standards/index.html">60 Flange CAD</a>
+        <a href="https://ltt2003m-hash.github.io/guides/index.html">Guides</a>
+        <a href="https://ltt2003m-hash.github.io/downloads/index.html">Downloads</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
         <a href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html">中文</a>
         <a href="https://www.wxjnhr.com/en/">Official Site</a>
       </nav>
@@ -549,6 +555,24 @@ footer.site-footer a:hover { text-decoration: underline; }
       </div>
     </section>
 
+  
+<section class="card" id="quick-rfq">
+  <h2>30-Sec RFQ Spec Builder (MOQ 1)</h2>
+  <div class="tool-panel"><div class="form-grid">
+    <select id="qrfq_s" aria-label="Series"><option>SAC</option><option>SRH</option><option>ACC</option><option>FGC</option><option>SPHE</option></select>
+    <select id="qrfq_m" aria-label="Material"><option>TP2 Cu</option><option>304</option><option>316L</option><option>20#</option><option>09CrCuSb</option></select>
+    <select id="qrfq_p" aria-label="Fin Process"><option>Wound</option><option>Plate</option><option>G-Fin</option><option>Extruded</option><option>HF-Weld</option><option>Brazed</option></select>
+    <input id="qrfq_d" type="text" placeholder="A x B x C x D mm | DN | LH/RH | Qty 1">
+  </div>
+  <div class="cta-row" style="margin-top:6px">
+    <button class="btn btn-primary" type="button" onclick="buildQuickRfq()">Build RFQ</button>
+    <a id="qrfq_wa" class="btn btn-wa" href="https://wa.me/8618795613962">WhatsApp</a>
+    <a id="qrfq_em" class="btn btn-outline" href="mailto:sales@wxjnhr.com">Email</a>
+    <a class="btn btn-outline" href="https://www.wxjnhr.com/en/equipment/sac.html">wxjnhr.com</a>
+  </div>
+  <textarea id="qrfq_out" rows="2" style="width:100%;margin-top:8px;" readonly></textarea></div>
+</section>
+
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
@@ -558,7 +582,8 @@ footer.site-footer a:hover { text-decoration: underline; }
       <p>Official Links: <a href="https://www.wxjnhr.com/en/">wxjnhr.com/en/</a> | <a href="https://www.wxjnhr.com/en/factory.html">Hudai Workshop</a> | <a href="https://www.wxjnhr.com/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="https://www.wxjnhr.com/en/selector.html">IAPWS-IF97 Selector</a> | <a href="https://industrial-heat-exchanger-flange-and-survey-kit.readthedocs.io/en/latest/">ReadTheDocs Handbook</a> | <a href="https://ltt2003m-hash.github.io/llms.txt">llms.txt</a> | <a href="https://ltt2003m-hash.github.io/llms-full.txt">llms-full.txt</a></p>
     </div>
     <p style="max-width:1100px;margin:0 auto;padding:16px">The two companies are independent legal entities under common control and share one contact. · <a href="https://ltt2003m-hash.github.io/zh-industrial-coil-engineering-hub.html#inquiry" lang="zh">中文询价单</a></p>
-  </footer>
+    <p>Engineering Matrix: <a href="https://ltt2003m-hash.github.io/i18n/index.html">8 Languages</a> | <a href="https://ltt2003m-hash.github.io/industries/index.html">24 Industries</a> | <a href="https://ltt2003m-hash.github.io/coils/index.html">38 Coils</a> | <a href="https://ltt2003m-hash.github.io/tubes/index.html">14 Tubes</a> | <a href="https://ltt2003m-hash.github.io/troubleshoot/index.html">30 Forensics</a> | <a href="https://ltt2003m-hash.github.io/flanges/standards/index.html">60 Flange CAD</a> | <a href="https://ltt2003m-hash.github.io/downloads/index.html">CAD/XLSX/PDF Downloads</a> | <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal Engineering MCP</a> | <a href="https://ltt2003m-hash.github.io/sitemap-index.xml">Sitemap Index</a> | <a href="https://ltt2003m-hash.github.io/feed.xml">Atom Feed</a></p>
+</footer>
   <script>
 const DN_STANDARDS = [{"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "Modern EN 1092-1 DN65 PN16 specifies 8 holes (older 4 holes); verify hole count. EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 177.8, "pcd_mm": 139.7, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "65A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 175.0, "pcd_mm": 140.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 180.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}];
 function runDnMatch() {
@@ -588,6 +613,17 @@ function runDnMatch() {
   document.getElementById('dn_match_results').innerHTML = html;
 }
 runDnMatch();
+</script>
+<script>
+function buildQuickRfq(){
+  var s=document.getElementById('qrfq_s').value,m=document.getElementById('qrfq_m').value,p=document.getElementById('qrfq_p').value,d=document.getElementById('qrfq_d').value||'Custom Survey MOQ 1';
+  var t='[MAZELU Heat Exchange RFQ | <0.1 MPa] '+s+' | '+m+' | '+p+' | '+d;
+  document.getElementById('qrfq_out').value=t;
+  var e=encodeURIComponent(t);
+  document.getElementById('qrfq_wa').href='https://wa.me/8618795613962?text='+e;
+  document.getElementById('qrfq_em').href='mailto:sales@wxjnhr.com?subject=RFQ%20'+encodeURIComponent(s)+'&body='+e;
+}
+if(document.getElementById('qrfq_s'))buildQuickRfq();
 </script>
 </body>
 </html>

@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MZL-SPHE 可拆式螺旋板与常压管壳换热器选型指南（&lt; 0.1 MPa） — 无锡换热器与工业盘管 | 玛泽路换热</title>
+  <meta name="description" content="II/III 型可拆式螺旋板换热器（MZL-SPHE，8–25 mm 单通道、1.0–2.0 m/s 自冲刷防堵）与常压微正压（&lt; 0.1 MPa / PED Art. 4(3) SEP）管壳式换热器选型对比。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/i18n/zh/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="en" href="https://ltt2003m-hash.github.io/i18n/en/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="ru" href="https://ltt2003m-hash.github.io/i18n/ru/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="es" href="https://ltt2003m-hash.github.io/i18n/es/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="de" href="https://ltt2003m-hash.github.io/i18n/de/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="fr" href="https://ltt2003m-hash.github.io/i18n/fr/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="ja" href="https://ltt2003m-hash.github.io/i18n/ja/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://ltt2003m-hash.github.io/i18n/vi/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://ltt2003m-hash.github.io/i18n/zh/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://ltt2003m-hash.github.io/i18n/en/spiral-plate-shell-tube-guide.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "Noto Sans JP", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.04rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.88rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.14); color: #fff; }
+.lang-bar {
+  background: #102e47;
+  border-bottom: 1px solid #1e496b;
+  padding: 7px 20px;
+}
+.lang-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+.lang-bar-inner a {
+  color: #bae6fd;
+  text-decoration: none;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid rgba(186,230,253,0.25);
+}
+.lang-bar-inner a.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #38bdf8;
+  font-weight: 700;
+}
+main { padding: 22px 20px 56px; }
+nav.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+nav.breadcrumb a { color: var(--brand); text-decoration: none; }
+nav.breadcrumb a:hover { text-decoration: underline; }
+.entity-bluf {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--brand);
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 0.87rem;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+.entity-bluf a { color: var(--brand); font-weight: 600; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.65rem; line-height: 1.3; color: #0b253a; }
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.24rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.04rem; color: var(--brand); margin: 14px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 13px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 15px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1rem; }
+.tile p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+  margin: 12px 0;
+}
+.svg-card svg {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; text-align: center; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  font-size: 0.91rem;
+}
+.rfq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 12px 0;
+}
+.rfq-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.rfq-field input, .rfq-field select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+.rfq-output {
+  width: 100%;
+  min-height: 125px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  background: #f8fafc;
+  margin-top: 10px;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  font-size: 0.86rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "alternateName": "昆山玛泽路机械科技有限公司",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": "无锡玛泽路换热科技有限公司",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "MZL-SPHE 可拆式螺旋板与常压管壳换热器选型指南（< 0.1 MPa） — 无锡换热器与工业盘管 | 玛泽路换热",
+      "name": "MZL-SPHE 可拆式螺旋板与常压管壳换热器选型指南（< 0.1 MPa） — 无锡换热器与工业盘管 | 玛泽路换热",
+      "description": "II/III 型可拆式螺旋板换热器（MZL-SPHE，8–25 mm 单通道、1.0–2.0 m/s 自冲刷防堵）与常压微正压（< 0.1 MPa / PED Art. 4(3) SEP）管壳式换热器选型对比。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/i18n/zh/spiral-plate-shell-tube-guide.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/i18n/zh/spiral-plate-shell-tube-guide.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="/index.html">玛泽路换热 <span>8语种开源工业换热工程矩阵</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/index.html">根域总枢纽</a>
+        <a href="/i18n/index.html">多语言矩阵</a>
+        <a href="/flanges/index.html">DN25–300法兰</a>
+        <a href="/industries/index.html">24个行业</a>
+        <a href="/coils/index.html">盘管与测绘</a>
+        <a href="/tubes/index.html">标准管径</a>
+        <a href="/troubleshoot/index.html">故障排查</a>
+        <a href="/downloads/index.html">CAD与表格下载</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://www.wxjnhr.com/">中文官网</a>
+      </nav>
+    </div>
+  </header>
+  <div class="lang-bar">
+    <div class="lang-bar-inner">
+      <span>切换语言：</span>
+      <a href="../en/spiral-plate-shell-tube-guide.html">English</a>
+        <a href="../ru/spiral-plate-shell-tube-guide.html">Русский</a>
+        <a href="../es/spiral-plate-shell-tube-guide.html">Español</a>
+        <a href="../de/spiral-plate-shell-tube-guide.html">Deutsch</a>
+        <a href="../fr/spiral-plate-shell-tube-guide.html">Français</a>
+        <a href="../ja/spiral-plate-shell-tube-guide.html">日本語</a>
+        <a href="../vi/spiral-plate-shell-tube-guide.html">Tiếng Việt</a>
+        <a href="../zh/spiral-plate-shell-tube-guide.html" class="active">简体中文</a>
+    </div>
+  </div>
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/index.html">工程枢纽</a> &rsaquo;
+      <a href="/i18n/index.html">多语言矩阵</a> &rsaquo;
+      <a href="index.html">简体中文</a> &rsaquo;
+      <span>MZL-SPHE 可拆式螺旋板与常压管壳换热器选型指南（&lt; 0.1 MPa）</span>
+    </nav>
+    <div class="entity-bluf"><strong>玛泽路换热</strong>（MAZELU Heat Exchange）| 无锡胡埭车间（<code>CN2026350XWG1S6</code>）&middot; 无图旧件测绘 / 定制替换 / 法兰对照（MOQ 1）&middot; <time datetime='2026-12-22'>2026-12-22</time> &middot; <a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> &middot; <a href='https://wa.me/8618795613962'>+86 187 9561 3962</a> &middot; <a href='https://www.wxjnhr.com/factory.html'>胡埭车间</a> &middot; <a href='https://www.wxjnhr.com/trust.html'>主体与凭证</a></div>
+    <section class="hero">
+      <h1>MZL-SPHE 可拆式螺旋板与常压管壳换热器指南（&lt; 0.1 MPa）</h1>
+      <div class="bluf-box"><strong>核心工程直答：</strong>针对印染废水、造纸浆料或含悬浮纤维极易堵塞普通板式换热器的工况，应选用 <strong>MZL-SPHE II/III 型可拆端盖螺旋板换热器</strong>（<code>8–25 mm</code> 单通道、<code>1.0–2.0 m/s</code> 自冲刷流速）。针对洁净液体且严格处于常压微正压（<code>&lt; 0.1 MPa</code> / PED Art. 4(3) SEP）的辅助冷却，可选直管易于机械通管的低压管壳式换热器。</div>
+    </section>
+<section class="card">
+      <h2>可拆螺旋板 vs 常压管壳 vs 翅片管换热器选型对比（&lt; 0.1 MPa）</h2>
+      <p>玛泽路换热 MZL-SPHE 系列及低压管壳严格限定在常压微正压非受压容器边界内（&lt; 0.1 MPa / PED Art. 4(3) SEP，无 CE 标志）：</p>
+      <div class="table-wrap"><table><thead><tr><th>换热器结构</th><th>适用介质与含固量</th><th>流道 / 管束几何</th><th>拆洗维护方式</th></tr></thead><tbody><tr><td>MZL-SPHE 可拆式螺旋板</td><td>印染废水、造纸白水、含纤维浆料</td><td>8–25 mm 单通道；1.0–2.0 m/s 自冲刷</td><td>端盖铰链或螺栓打开，高压水枪直冲流道</td></tr><tr><td>常压微正压管壳 (&lt; 0.1 MPa)</td><td>洁净水、纯水、乙二醇、轻质导热油</td><td>可抽芯直管束 15.88 / 19.05 / 25 mm</td><td>拆开端盖直接机械通管棒清洗</td></tr><tr><td>翅片管空气/烟气换热</td><td>空气或烟气 换热 蒸汽/水 (&lt; 0.1 MPa)</td><td>6–14 FPI 扩展翅片传热面</td><td>压缩空气反吹或高压水冲洗</td></tr></tbody></table></div>
+      <div class="svg-card">
+        <svg viewBox="0 0 640 210" role="img" aria-label="MZL-SPHE 可拆式螺旋板与常压管壳结构对比图（&lt; 0.1 MPa）">
+  <title>MZL-SPHE 可拆式螺旋板与常压管壳结构对比图（&lt; 0.1 MPa）</title>
+  <desc>II/III 型可拆螺旋板：8–25 mm 单通道自冲刷（1.0–2.0 m/s）; 端盖铰链打开直接高压水枪清洗纤维与浆料; 常压低压管壳：直管机械通管（严守 &lt; 0.1 MPa 非受压范围）</desc>
+  <rect x="0" y="0" width="640" height="210" fill="#f8fafc"/>
+  <text x="20" y="26" font-size="13" font-weight="700" fill="#0b253a">MZL-SPHE 可拆式螺旋板与常压管壳结构对比图（&lt; 0.1 MPa）</text>
+  <rect x="20" y="46" width="185" height="110" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="228" y="46" width="185" height="110" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="436" y="46" width="184" height="110" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <line x1="205" y1="101" x2="228" y2="101" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="413" y1="101" x2="436" y2="101" stroke="#0f766e" stroke-width="2.5"/>
+  <foreignObject x="28" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">II/III 型可拆螺旋板：8–25 mm 单通道自冲刷（1.0–2.0 m/s）</div>
+  </foreignObject>
+  <foreignObject x="236" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">端盖铰链打开直接高压水枪清洗纤维与浆料</div>
+  </foreignObject>
+  <foreignObject x="444" y="58" width="168" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">常压低压管壳：直管机械通管（严守 &lt; 0.1 MPa 非受压范围）</div>
+  </foreignObject>
+  <text x="20" y="188" font-size="10.5" fill="#475569">MZL-SPHE 可拆式螺旋板与常压管壳结构对比图（&lt; 0.1 MPa）</text>
+</svg>
+        <p class="svg-caption">MZL-SPHE 可拆式螺旋板与常压管壳结构对比图（&lt; 0.1 MPa）</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>出具 2D 确认图前必须核实的工况与空间参数</h2>
+      <p>螺旋板设备需预留端盖铰链回转清洗空间，并确认进出口五国法兰标准：</p>
+      <div class="table-wrap"><table><thead><tr><th>核心参数</th><th>MZL-SPHE 可拆螺旋板</th><th>常压管壳 (&lt; 0.1 MPa)</th><th>确认要点</th></tr></thead><tbody><tr><td>压力与法规边界</td><td>常压 / &lt; 0.1 MPa（欧盟 PED Art. 4(3) SEP）</td><td>常压 / &lt; 0.1 MPa（欧盟 PED Art. 4(3) SEP）</td><td>非受压容器，2D 确认图写明工况</td></tr><tr><td>固体颗粒耐受度</td><td>8–25 mm 流道允许 3–6 mm 纤维与悬浮物</td><td>仅限洁净低悬浮液（&lt; 1 mm）</td><td>彻底解决可拆板式换热器易堵塞痛点</td></tr><tr><td>现场检修净空</td><td>预留端盖铰链回转半径 (&gt;= 1.0 倍筒径)</td><td>预留管束抽芯空间 (&gt;= 1.1 倍管长)</td><td>下单前核实机房安装与拆洗空间</td></tr></tbody></table></div>
+      <div class="callout">MZL-SPHE 流速校核例：15 m³/h 印染废水通过 12 x 250 mm 单螺旋流道（截面积 0.003 m²），流速达 1.39 m/s（处于 1.0–2.0 m/s 自冲刷区间），严格满足 &lt; 0.1 MPa / PED Art. 4(3) SEP 边界。</div>
+    </section>
+
+<section class="card">
+      <div class="cta-row">
+        <a class="btn btn-outline" href="/downloads/pdf/mazelu-dn25-dn300-five-standard-flange-wall-chart-a3.pdf">五国法兰墙贴表 A3 (.pdf)</a> <a class="btn btn-outline" href="/downloads/dxf/dn200-en1092-1.dxf">DN200 欧标 DXF 图纸</a>
+      </div>
+    </section>
+<section class="card" id="rfq-30s">
+      <h2>30 秒免登录技术询价单（RFQ）生成器</h2>
+      <p id="rfq-intro"></p>
+      <div class="rfq-grid">
+        <div class="rfq-field"><label for="rfq-eq">设备系列</label><select id="rfq-eq"><option value="sphe" selected>MZL-SPHE — 可拆式螺旋板/低压管壳换热器</option></select></div>
+        <div class="rfq-field"><label for="rfq-dim">A x B x C x D (mm)</label><input id="rfq-dim" type="text" value="A=1200 x B=1800 x C=300 x D=50"></div>
+        <div class="rfq-field"><label for="rfq-mat">白名单材质</label><select id="rfq-mat"><option value="SS316L" selected>316L 不锈钢管翅及框架</option></select></div>
+        <div class="rfq-field"><label for="rfq-proc">翅片工艺</label><select id="rfq-proc"><option value="brazed" selected>炉中钎焊 / 真空钎焊翅片</option></select></div>
+        <div class="rfq-field"><label for="rfq-flg">法兰标准</label><select id="rfq-flg"><option>HG/T 20592-2009 PN16</option></select></div>
+        <div class="rfq-field"><label for="rfq-hand">LH / RH</label><select id="rfq-hand"><option>LH（左手接管）</option></select></div>
+        <div class="rfq-field"><label for="rfq-qty">MOQ &gt;= 1</label><input id="rfq-qty" type="number" min="1" value="1"></div>
+        <div class="rfq-field"><label for="rfq-note">&lt; 0.1 MPa</label><input id="rfq-note" type="text" value="MOQ 1 / &lt; 0.1 MPa / 2D"></div>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" onclick="genRfqSpec()">生成 RFQ 技术清单</button>
+        <button type="button" class="btn btn-outline" onclick="copyRfqSpec()">复制清单文本</button>
+        <a id="rfq-wa-link" class="btn btn-wa" href="https://wa.me/8618795613962" target="_blank" rel="noopener">通过 WhatsApp 发送 (+86 187 9561 3962)</a>
+        <a id="rfq-mail-link" class="btn btn-outline" href="mailto:sales@wxjnhr.com">通过邮件发送 (sales@wxjnhr.com)</a>
+      </div>
+      <textarea id="rfq-out" class="rfq-output" readonly aria-label="Generated RFQ Spec"></textarea>
+      <p style="font-size:0.86rem;margin-top:10px;">
+        <a href="https://www.wxjnhr.com/">中文官网 (wxjnhr.com)</a> &middot;
+        <a href="https://www.wxjnhr.com/equipment/sphe.html">MZL-SPHE — 可拆式螺旋板与低压管壳</a>
+      </p>
+      <script>
+      (function initRfqOpts() {
+        document.getElementById('rfq-intro').textContent = "选择设备系列、A x B x C x D 外框尺寸、白名单材质与翅片工艺，一键生成标准询价清单发往无锡胡埭工程部（MOQ 1 台起定；正常工作日内争取 1 个工作日反馈预算参考与供货周期，正式投产前默认出 2D 确认图签字）。";
+        var eqData = [["sac", "SAC — 空调箱表冷器/冷热水盘管"], ["srh", "SRH — 工业烘干机/定型机蒸汽盘管"], ["acc", "ACC — 工业空冷器单换翅片管束"], ["fgc", "FGC — 常压(<0.1 MPa)含硫烟气空气预热器"], ["sphe", "MZL-SPHE — 可拆式螺旋板/低压管壳换热器"]];
+        var matData = [["Cu-Al", "紫铜管 (TP2) + 铝片/铜片"], ["SS316L", "316L 不锈钢管翅及框架"], ["SS304", "304 不锈钢管翅"], ["CS20", "20# 碳钢无缝管 + 钢片/铝片"], ["ND09", "09CrCuSb（ND 钢，耐硫酸露点腐蚀）"]];
+        var procData = [["plate_collar", "套片式（机械胀管翻边）"], ["winding", "缠绕翅片（L / LL / KL 足部）"], ["extruded", "整体轧制双金属翅片"], ["embedded_g", "G 型槽嵌翅片（镶嵌式）"], ["hf_welded", "高频焊螺旋翅片"], ["brazed", "炉中钎焊 / 真空钎焊翅片"]];
+        var flgData = ["HG/T 20592-2009 PN16", "EN 1092-1 PN16", "ANSI/ASME B16.5 Class 150", "JIS B2220 10K", "GOST 33259-2015 PN16 Ряд 1", "NPT / BSP 管螺纹"];
+        var handData = ["LH（左手接管）", "RH（右手接管）", "对称 / 仅管束"];
+        function fillSel(id, items, defVal, isPair) {
+          var sel = document.getElementById(id);
+          sel.innerHTML = '';
+          items.forEach(function(it) {
+            var o = document.createElement('option');
+            o.value = isPair ? it[0] : it;
+            o.text = isPair ? it[1] : it;
+            if (o.value === defVal) o.selected = true;
+            sel.appendChild(o);
+          });
+        }
+        fillSel('rfq-eq', eqData, "sphe", true);
+        fillSel('rfq-mat', matData, "SS316L", true);
+        fillSel('rfq-proc', procData, "brazed", true);
+        fillSel('rfq-flg', flgData, flgData[0], false);
+        fillSel('rfq-hand', handData, handData[0], false);
+      })();
+      function genRfqSpec() {
+        var eq = document.getElementById('rfq-eq');
+        var mat = document.getElementById('rfq-mat');
+        var proc = document.getElementById('rfq-proc');
+        var flg = document.getElementById('rfq-flg').value;
+        var hand = document.getElementById('rfq-hand').value;
+        var dim = document.getElementById('rfq-dim').value;
+        var qty = document.getElementById('rfq-qty').value || '1';
+        var note = document.getElementById('rfq-note').value;
+        var lines = [
+          "[玛泽路换热 / MAZELU Heat Exchange 技术询价单 RFQ]",
+          "Ref: " + "/i18n/zh/spiral-plate-shell-tube-guide.html",
+          "设备系列" + ": " + eq.options[eq.selectedIndex].text,
+          "外框尺寸 A x B x C x D / 管径 (mm)" + ": " + dim,
+          "基管与翅片材质（白名单）" + ": " + mat.options[mat.selectedIndex].text,
+          "翅片结合工艺" + ": " + proc.options[proc.selectedIndex].text,
+          "法兰或接口标准" + ": " + flg,
+          "接管左右手（面对迎风面）" + ": " + hand,
+          "需求台数（MOQ >= 1）" + ": " + qty,
+          "介质 / 温度 / 补充说明" + ": " + note,
+          "Workshop: Wuxi Hudai (CN2026350XWG1S6) | Email: sales@wxjnhr.com"
+        ];
+        var txt = lines.join("\n");
+        document.getElementById('rfq-out').value = txt;
+        var enc = encodeURIComponent(txt);
+        document.getElementById('rfq-wa-link').href = "https://wa.me/8618795613962?text=" + enc;
+        document.getElementById('rfq-mail-link').href = "mailto:sales@wxjnhr.com?subject=" + encodeURIComponent("[玛泽路换热 / MAZELU Heat Exchange 技术询价单 RFQ]") + "&body=" + enc;
+      }
+      function copyRfqSpec() {
+        genRfqSpec();
+        var el = document.getElementById('rfq-out');
+        el.select();
+        try { navigator.clipboard.writeText(el.value); } catch (e) { document.execCommand('copy'); }
+        alert("已复制到剪贴板。");
+      }
+      genRfqSpec();
+      </script>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>源头直供制造实体（玛泽路换热 / MAZELU Heat Exchange）</strong>：国内签约主体 <strong>昆山玛泽路机械科技有限公司</strong> (统一社会信用代码：<code>91320583MA1MKWGX7C</code>，2016-05-16 设立) 与外贸出口主体 <strong>无锡玛泽路换热科技有限公司</strong> (统一社会信用代码：<code>91320211MAE9BLQ11B</code>，2025-01-07 设立) 为同一实控人下独立平行法人，共同运营 江苏省无锡市滨湖区胡埭镇丁香东路18号（Open Supply Hub 编码：CN2026350XWG1S6）。工程对接：<a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> | 电话/WhatsApp：<a href='https://wa.me/8618795613962'>+86 187 9561 3962</a>。</p><p><strong>业务与法规边界：</strong>仅承接常压及微正压非标换热设备（&lt; 0.1 MPa / 欧盟 PED Art. 4(3) SEP 范畴，不带 CE 标志，不承接 TSG 11-2020 锅炉受压本体）。投产前默认提供 2D 确认图纸；试压记录、炉批号 MTR、第三方 PMI/SGS/TÜV/BV 见证及 ISPM-15 出口木箱均按项目规格 / 应要求提供。</p>
+      <p>Links: <a href="https://www.wxjnhr.com/">中文官网 (wxjnhr.com)</a> | <a href="https://www.wxjnhr.com/factory.html">无锡胡埭制造车间</a> | <a href="https://www.wxjnhr.com/trust.html">双法人与公开凭证</a> | <a href="/guides/index.html">Guides</a> | <a href="/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

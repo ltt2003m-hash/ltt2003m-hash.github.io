@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh sách Kiểm tra Chẩn đoán Hư hỏng &amp; Phòng ngừa Dàn Coil — Wuxi Heat Exchanger &amp; Coil | MAZELU Heat Exchange</title>
+  <meta name="description" content="Ma trận chẩn đoán ăn mòn CO2/O2 nước ngưng, nứt SCC do clo trên 316L, nghẹt bụi phía gió, đóng cặn trong ống, thủy kích, điểm sương axit (09CrCuSb), lệch bích DN100 215 vs 220 mm.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://ltt2003m-hash.github.io/i18n/vi/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="en" href="https://ltt2003m-hash.github.io/i18n/en/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="ru" href="https://ltt2003m-hash.github.io/i18n/ru/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="es" href="https://ltt2003m-hash.github.io/i18n/es/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="de" href="https://ltt2003m-hash.github.io/i18n/de/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="fr" href="https://ltt2003m-hash.github.io/i18n/fr/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="ja" href="https://ltt2003m-hash.github.io/i18n/ja/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="vi" href="https://ltt2003m-hash.github.io/i18n/vi/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://ltt2003m-hash.github.io/i18n/zh/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://ltt2003m-hash.github.io/i18n/en/coil-failure-troubleshooting-checklist.html">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://ltt2003m-hash.github.io/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Engineering Facts" href="https://ltt2003m-hash.github.io/llms-full.txt">
+  <style>
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe2ea;
+  --brand: #0c4a6e;
+  --brand-2: #0284c7;
+  --accent: #b45309;
+  --ok: #166534;
+  --warn-bg: #fffbeb;
+  --warn-border: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "Noto Sans JP", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+header.site-header {
+  background: #0b253a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--brand-2);
+}
+.header-inner, main, footer.site-footer .footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.04rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.brand-mark span { color: #7dd3fc; font-weight: 500; font-size: 0.88rem; margin-left: 6px; }
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+nav.top-nav a {
+  color: #e0f2fe;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+nav.top-nav a:hover { background: rgba(255,255,255,0.14); color: #fff; }
+.lang-bar {
+  background: #102e47;
+  border-bottom: 1px solid #1e496b;
+  padding: 7px 20px;
+}
+.lang-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+.lang-bar-inner a {
+  color: #bae6fd;
+  text-decoration: none;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid rgba(186,230,253,0.25);
+}
+.lang-bar-inner a.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #38bdf8;
+  font-weight: 700;
+}
+main { padding: 22px 20px 56px; }
+nav.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+nav.breadcrumb a { color: var(--brand); text-decoration: none; }
+nav.breadcrumb a:hover { text-decoration: underline; }
+.entity-bluf {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--brand);
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 0.87rem;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+.entity-bluf a { color: var(--brand); font-weight: 600; }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--brand);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.hero h1 { margin: 0 0 10px; font-size: 1.65rem; line-height: 1.3; color: #0b253a; }
+.bluf-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 13px 15px;
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: #075985; }
+.btn-wa { background: #15803d; color: #fff; }
+.btn-wa:hover { background: #166534; }
+.btn-outline { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: #f0f9ff; }
+section.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+section.card h2 {
+  margin-top: 0;
+  font-size: 1.24rem;
+  color: #0b253a;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+section.card h3 { font-size: 1.04rem; color: var(--brand); margin: 14px 0 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 13px; }
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 15px;
+  background: #fafcff;
+}
+.tile h3 { margin: 0 0 6px; font-size: 1rem; }
+.tile p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+.svg-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+  margin: 12px 0;
+}
+.svg-card svg {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.svg-caption { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; text-align: center; }
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-right: 6px;
+}
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+tr:nth-child(even) td { background: #fbfdff; }
+tr.highlight-row td { background: #fffbeb; font-weight: 600; }
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  font-size: 0.91rem;
+}
+.rfq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 12px 0;
+}
+.rfq-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.rfq-field input, .rfq-field select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+.rfq-output {
+  width: 100%;
+  min-height: 125px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  background: #f8fafc;
+  margin-top: 10px;
+}
+footer.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  font-size: 0.86rem;
+}
+footer.site-footer a { color: #7dd3fc; text-decoration: none; }
+footer.site-footer a:hover { text-decoration: underline; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.wxjnhr.com/#organization",
+      "name": "MAZELU Heat Exchange",
+      "alternateName": "玛泽路换热",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 18 Dingxiang East Road, Hudai Town, Binhu District",
+        "addressLocality": "Wuxi",
+        "addressRegion": "Jiangsu",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Kunshan Mazelu Machinery Technology Co., Ltd.",
+      "alternateName": "昆山玛泽路机械科技有限公司",
+      "identifier": "91320583MA1MKWGX7C",
+      "foundingDate": "2016-05-16",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "Organization",
+      "name": "Wuxi Mazelu Heat Exchange Technology Co., Ltd.",
+      "alternateName": "无锡玛泽路换热科技有限公司",
+      "identifier": "91320211MAE9BLQ11B",
+      "foundingDate": "2025-01-07",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86 187 9561 3962"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ltt2003m-hash.github.io/#website",
+      "url": "https://ltt2003m-hash.github.io/",
+      "name": "MAZELU Heat Exchange — Open Thermal Engineering Hub",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Danh sách Kiểm tra Chẩn đoán Hư hỏng & Phòng ngừa Dàn Coil — Wuxi Heat Exchanger & Coil | MAZELU Heat Exchange",
+      "name": "Danh sách Kiểm tra Chẩn đoán Hư hỏng & Phòng ngừa Dàn Coil — Wuxi Heat Exchanger & Coil | MAZELU Heat Exchange",
+      "description": "Ma trận chẩn đoán ăn mòn CO2/O2 nước ngưng, nứt SCC do clo trên 316L, nghẹt bụi phía gió, đóng cặn trong ống, thủy kích, điểm sương axit (09CrCuSb), lệch bích DN100 215 vs 220 mm.",
+      "inLanguage": "vi",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "url": "https://ltt2003m-hash.github.io/i18n/vi/coil-failure-troubleshooting-checklist.html",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/i18n/vi/coil-failure-troubleshooting-checklist.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="/index.html">MAZELU Heat Exchange <span>Ma trận Kỹ thuật Trao đổi Nhiệt 8 Ngôn ngữ</span></a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/index.html">Trang chủ Hub</a>
+        <a href="/i18n/index.html">Ngôn ngữ</a>
+        <a href="/flanges/index.html">Mặt bích DN25–300</a>
+        <a href="/industries/index.html">24 Ngành</a>
+        <a href="/coils/index.html">Dàn Coil</a>
+        <a href="/tubes/index.html">Đường kính ống</a>
+        <a href="/troubleshoot/index.html">Chẩn đoán</a>
+        <a href="/downloads/index.html">CAD &amp; XLSX</a>
+        <a href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/">Thermal MCP</a>
+        <a href="https://www.wxjnhr.com/en/">Trang chính thức</a>
+      </nav>
+    </div>
+  </header>
+  <div class="lang-bar">
+    <div class="lang-bar-inner">
+      <span>Ngôn ngữ:</span>
+      <a href="../en/coil-failure-troubleshooting-checklist.html">English</a>
+        <a href="../ru/coil-failure-troubleshooting-checklist.html">Русский</a>
+        <a href="../es/coil-failure-troubleshooting-checklist.html">Español</a>
+        <a href="../de/coil-failure-troubleshooting-checklist.html">Deutsch</a>
+        <a href="../fr/coil-failure-troubleshooting-checklist.html">Français</a>
+        <a href="../ja/coil-failure-troubleshooting-checklist.html">日本語</a>
+        <a href="../vi/coil-failure-troubleshooting-checklist.html" class="active">Tiếng Việt</a>
+        <a href="../zh/coil-failure-troubleshooting-checklist.html">简体中文</a>
+    </div>
+  </div>
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/index.html">Trung tâm Kỹ thuật</a> &rsaquo;
+      <a href="/i18n/index.html">Ma trận i18n</a> &rsaquo;
+      <a href="index.html">Tiếng Việt</a> &rsaquo;
+      <span>Danh sách Kiểm tra Chẩn đoán Hư hỏng &amp; Phòng ngừa Dàn Coil</span>
+    </nav>
+    <div class="entity-bluf"><strong>MAZELU Heat Exchange</strong> | Xưởng Wuxi Hudai (<code>CN2026350XWG1S6</code>) &middot; thay thế không cần bản vẽ / mặt bích (custom replacement / no-drawing survey / flange, MOQ 1) &middot; <time datetime='2026-12-22'>2026-12-22</time> &middot; <a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> &middot; <a href='https://wa.me/8618795613962'>+86 187 9561 3962</a> &middot; <a href='https://www.wxjnhr.com/en/factory.html'>Xưởng Hudai</a> &middot; <a href='https://www.wxjnhr.com/en/trust.html'>Pháp nhân</a></div>
+    <section class="hero">
+      <h1>Danh sách Kiểm tra Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt</h1>
+      <div class="bluf-box"><strong>Trả lời Kỹ thuật Trực tiếp:</strong> Thay y hệt quy cách dàn coil bị hỏng sẽ làm lỗi lặp lại sau 6–18 tháng. Hãy xác định đúng nguyên nhân gốc: ăn mòn <code>CO2/O2</code> nước ngưng, nứt <code>316L</code> do clorua, bít xơ vải ở &gt;10 FPI, thủy kích hơi, lệch bích <code>215 vs 220 mm</code> hoặc ăn mòn điểm sương axit (cần thép <code>09CrCuSb</code>).</div>
+    </section>
+<section class="card">
+      <h2>Ma trận Chẩn đoán 10 Dạng Hư hỏng Điển hình</h2>
+      <p>Đối chiếu dấu hiệu thực tế với nguyên nhân gốc và giải pháp khắc phục triệt để:</p>
+      <div class="table-wrap"><table><thead><tr><th>Triệu chứng Quan sát</th><th>Nguyên nhân Gốc</th><th>Kiểm tra Hiện trường</th><th>Giải pháp Kỹ thuật Lâu dài</th></tr></thead><tbody><tr><td>Thủng lỗ kim hàng ống dưới</td><td>Ăn mòn CO2/O2 nước ngưng hoặc đóng băng</td><td>Kiểm tra áp đối bẫy hơi &amp; độ dốc xả</td><td>Dốc &gt;= 1:50 + van phá chân không + 304/316L</td></tr><tr><td>Nứt gần mối hàn ở &gt;60 °C</td><td>Nứt ăn mòn ứng suất do clo (SCC) trên 304/316L</td><td>Đo nồng độ Cl- (&gt;50 ppm) &amp; nhiệt vách</td><td>Kiểm soát Cl-, bỏ đoạn cụt, chọn vật liệu đúng</td></tr><tr><td>Tổn thất gió tăng cao / quá tải</td><td>Bít xơ vải hoặc dầu mỡ ở khe 10–14 FPI</td><td>Đo chênh áp qua dàn &amp; soi khe cánh</td><td>Chuyển sang bước cánh rộng 6–8 FPI (3.18–4.23 mm)</td></tr><tr><td>Rỗ trắng/xanh ở cổ cánh nhôm</td><td>Ăn mòn điện hóa Cu/Al do sương muối biển</td><td>Kiểm tra mặt gió vào của cánh nhôm</td><td>Nâng cấp lên 316L (+15–25% diện tích) hoặc cánh đùn</td></tr><tr><td>Thủng vùng lạnh &lt;150 °C</td><td>Ngưng tụ axit H2SO4 dưới điểm sương T_dp</td><td>Tính T_dp theo công thức Verhoff-Banchero</td><td>Dùng thép ND 09CrCuSb vùng lạnh (GB/T 41999)</td></tr><tr><td>Mặt bích DN100 lệch lỗ bulông</td><td>Nhầm GOST 215 vs EN 220 mm hoặc PCD 190.5 vs 180</td><td>Đo lại OD, PCD, số lỗ &amp; đường kính lỗ</td><td>Đặt đúng chuẩn theo bảng 60 dòng SSOT</td></tr><tr><td>Ống góp bị ngược bên khi lắp</td><td>Đo hướng LH/RH từ phía gió ra bị lộn gương</td><td>Đứng đối diện mặt gió vào &amp; đo từ O(0,0)</td><td>Duyệt kỹ hướng LH/RH trên bản vẽ 2D</td></tr><tr><td>Ống bị nứt toác / bẹp đầu</td><td>Thủy kích hơi nước hoặc đóng băng mùa đông</td><td>Kiểm tra công suất bẫy hơi &amp; van phá chân không</td><td>Lắp bẫy hơi 2x + van phá chân không cho từng dàn</td></tr><tr><td>Giảm công suất nhanh sau 1 năm</td><td>Đóng cáu cặn vôi hoặc cháy cặn dầu tải nhiệt</td><td>Kiểm tra độ cứng nước / nhiệt màng dầu</td><td>Lọc, xả đáy và bố trí thông rửa ống thẳng</td></tr><tr><td>Lỏng cánh sau nhiều chu kỳ nhiệt</td><td>Dùng cánh quấn L vượt ngưỡng 160 °C</td><td>Kiểm tra khe chân cánh ở đầu khí nóng</td><td>Đổi sang rãnh G (350 °C) hoặc hàn cao tần HF (450 °C)</td></tr></tbody></table></div>
+      <div class="svg-card">
+        <svg viewBox="0 0 640 210" role="img" aria-label="Sơ đồ Cây Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt">
+  <title>Sơ đồ Cây Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt</title>
+  <desc>Phía gió: Nghẹt xơ vải / Sương muối -&gt; 6–8 FPI / 316L; Phía ống: Ăn mòn CO2 / Nứt SCC Clo / Thủy kích; Lắp đặt: Lệch bích 215 vs 220 mm / Ngược hướng LH-RH</desc>
+  <rect x="0" y="0" width="640" height="210" fill="#f8fafc"/>
+  <text x="20" y="26" font-size="13" font-weight="700" fill="#0b253a">Sơ đồ Cây Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt</text>
+  <rect x="20" y="46" width="185" height="110" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+  <rect x="228" y="46" width="185" height="110" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+  <rect x="436" y="46" width="184" height="110" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+  <line x1="205" y1="101" x2="228" y2="101" stroke="#be123c" stroke-width="2.5"/>
+  <line x1="413" y1="101" x2="436" y2="101" stroke="#be123c" stroke-width="2.5"/>
+  <foreignObject x="28" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">Phía gió: Nghẹt xơ vải / Sương muối -&gt; 6–8 FPI / 316L</div>
+  </foreignObject>
+  <foreignObject x="236" y="58" width="169" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">Phía ống: Ăn mòn CO2 / Nứt SCC Clo / Thủy kích</div>
+  </foreignObject>
+  <foreignObject x="444" y="58" width="168" height="90">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11.5px;font-weight:600;color:#0f172a;line-height:1.4;">Lắp đặt: Lệch bích 215 vs 220 mm / Ngược hướng LH-RH</div>
+  </foreignObject>
+  <text x="20" y="188" font-size="10.5" fill="#475569">Sơ đồ Cây Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt</text>
+</svg>
+        <p class="svg-caption">Sơ đồ Cây Chẩn đoán Hư hỏng Dàn Trao đổi Nhiệt</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>6 Điểm Kiểm tra Tránh Lặp lại Lỗi Trước khi Duyệt Bản vẽ 2D</h2>
+      <p>Xác nhận 6 thông tin vận hành dưới đây trước khi đặt gia công:</p>
+      <div class="table-wrap"><table><thead><tr><th>Hạng mục</th><th>Câu hỏi cần làm rõ</th><th>Hành động trong thiết kế</th></tr></thead><tbody><tr><td>1. Hóa chất môi chất</td><td>Nước có Cl- &gt;50 ppm hoặc khói chứa SO3/H2O?</td><td>Chỉ định 316L hoặc thép ND 09CrCuSb phù hợp</td></tr><tr><td>2. Bụi &amp; Xơ sợi</td><td>Luồng gió có xơ vải, bụi gỗ hay bụi mịn không?</td><td>Bắt buộc dùng bước cánh thưa 6–8 FPI</td></tr><tr><td>3. Áp suất &amp; Nhiệt độ</td><td>Đúng phạm vi &lt; 0.1 MPa / PED Art. 4(3) SEP?</td><td>Không vượt trần nhiệt của công nghệ cánh</td></tr><tr><td>4. Chuẩn Mặt bích</td><td>Đã đo OD, PCD, số lỗ bằng thước kẹp chưa?</td><td>Khóa đúng dòng GOST / EN / ANSI / JIS / HG</td></tr><tr><td>5. Hướng &amp; Cửa máy</td><td>Đã chốt LH/RH và kích thước cửa phòng máy?</td><td>Chia 2–3 module nếu cửa &lt;= 800–900 mm</td></tr><tr><td>6. Kiểm toán Khối lượng</td><td>Đã đối chiếu khối lượng kim loại lõi trần chưa?</td><td>Loại bỏ báo giá nhẹ hơn &gt;10% do làm mỏng ống</td></tr></tbody></table></div>
+      <div class="callout">Quy tắc Chẩn đoán Nhanh: Rỗ trắng ở cổ cánh nhôm = ăn mòn điện hóa hơi muối biển (đổi 316L tăng +20% diện tích); rãnh mòn dọc ống hơi dưới = đọng nước ngưng chứa CO2/O2 (sửa độ dốc 1:50 + van phá chân không + bẫy hơi 2x); thủng đầu nguội khói thải = ngưng tụ dưới điểm sương axit (đổi sang 09CrCuSb hàn cao tần); kẹt bulông mặt bích DN100 = nhầm GOST 215 mm với EN 220 mm.</div>
+    </section>
+
+<section class="card">
+      <div class="cta-row">
+        <a class="btn btn-outline" href="/downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf">Phiếu Đo 5 Bước A4 (.pdf)</a> <a class="btn btn-outline" href="/troubleshoot/index.html">Chẩn đoán sự cố</a>
+      </div>
+    </section>
+<section class="card" id="rfq-30s">
+      <h2>Trình tạo Yêu cầu Báo giá Kỹ thuật (RFQ) trong 30 Giây</h2>
+      <p id="rfq-intro"></p>
+      <div class="rfq-grid">
+        <div class="rfq-field"><label for="rfq-eq">Dòng thiết bị</label><select id="rfq-eq"><option value="sac" selected>SAC — Dàn coil nước lạnh/nóng AHU</option></select></div>
+        <div class="rfq-field"><label for="rfq-dim">A x B x C x D (mm)</label><input id="rfq-dim" type="text" value="A=1200 x B=1800 x C=300 x D=50"></div>
+        <div class="rfq-field"><label for="rfq-mat">Vật liệu</label><select id="rfq-mat"><option value="Cu-Al" selected>Ống Đồng (TP2) + Cánh Nhôm/Đồng</option></select></div>
+        <div class="rfq-field"><label for="rfq-proc">Công nghệ cánh</label><select id="rfq-proc"><option value="plate_collar" selected>Cánh tấm nong cơ khí (Plate Collar)</option></select></div>
+        <div class="rfq-field"><label for="rfq-flg">Mặt bích</label><select id="rfq-flg"><option>JIS B2220 10K</option></select></div>
+        <div class="rfq-field"><label for="rfq-hand">LH / RH</label><select id="rfq-hand"><option>LH (Bên trái)</option></select></div>
+        <div class="rfq-field"><label for="rfq-qty">MOQ &gt;= 1</label><input id="rfq-qty" type="number" min="1" value="1"></div>
+        <div class="rfq-field"><label for="rfq-note">&lt; 0.1 MPa</label><input id="rfq-note" type="text" value="MOQ 1 / &lt; 0.1 MPa / 2D"></div>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" onclick="genRfqSpec()">Tạo nội dung RFQ</button>
+        <button type="button" class="btn btn-outline" onclick="copyRfqSpec()">Sao chép nội dung</button>
+        <a id="rfq-wa-link" class="btn btn-wa" href="https://wa.me/8618795613962" target="_blank" rel="noopener">Gửi qua WhatsApp (+86 187 9561 3962)</a>
+        <a id="rfq-mail-link" class="btn btn-outline" href="mailto:sales@wxjnhr.com">Gửi qua Email (sales@wxjnhr.com)</a>
+      </div>
+      <textarea id="rfq-out" class="rfq-output" readonly aria-label="Generated RFQ Spec"></textarea>
+      <p style="font-size:0.86rem;margin-top:10px;">
+        <a href="https://www.wxjnhr.com/en/">Trang chính thức (wxjnhr.com/en/)</a> &middot;
+        <a href="https://www.wxjnhr.com/en/equipment/sac.html">SAC — Dàn lạnh / dàn nóng AHU</a>
+      </p>
+      <script>
+      (function initRfqOpts() {
+        document.getElementById('rfq-intro').textContent = "Chọn dòng thiết bị, kích thước phủ bì A x B x C x D, vật liệu trong danh mục chuẩn và công nghệ cánh tản nhiệt. Chúng tôi hướng tới phản hồi báo giá dự toán trong 1 ngày làm việc và bản vẽ 2D phê duyệt trước khi gia công (MOQ 1).";
+        var eqData = [["sac", "SAC — Dàn coil nước lạnh/nóng AHU"], ["srh", "SRH — Dàn gia nhiệt hơi nước cho máy sấy"], ["acc", "ACC — Chỉ thay cụm ống dàn làm mát gió"], ["fgc", "FGC — Bộ sấy không khí khói thải khí quyển (<0,1 MPa)"], ["sphe", "MZL-SPHE — Bộ trao đổi nhiệt tấm xoắn tháo nắp / ống chùm"]];
+        var matData = [["Cu-Al", "Ống Đồng (TP2) + Cánh Nhôm/Đồng"], ["SS316L", "Thép không gỉ 316L (Ống & Cánh)"], ["SS304", "Thép không gỉ 304 (Ống & Cánh)"], ["CS20", "Thép Carbon đúc 20#"], ["ND09", "Thép 09CrCuSb ND (Chống ăn mòn điểm sương axit)"]];
+        var procData = [["plate_collar", "Cánh tấm nong cơ khí (Plate Collar)"], ["winding", "Cánh quấn căng chân L / LL / KL"], ["extruded", "Cánh đùn lưỡng kim nguyên khối (Extruded)"], ["embedded_g", "Cánh ép rãnh chữ G (Embedded G)"], ["hf_welded", "Cánh xoắn hàn cao tần (HF Welded)"], ["brazed", "Cánh hàn lò / hàn chân không (Brazed)"]];
+        var flgData = ["JIS B2220 10K", "EN 1092-1 PN16", "ANSI/ASME B16.5 Class 150", "GOST 33259-2015 PN16 Row 1", "HG/T 20592-2009 PN16", "Ren NPT / BSP"];
+        var handData = ["LH (Bên trái)", "RH (Bên phải)", "Đối xứng / Cụm ống"];
+        function fillSel(id, items, defVal, isPair) {
+          var sel = document.getElementById(id);
+          sel.innerHTML = '';
+          items.forEach(function(it) {
+            var o = document.createElement('option');
+            o.value = isPair ? it[0] : it;
+            o.text = isPair ? it[1] : it;
+            if (o.value === defVal) o.selected = true;
+            sel.appendChild(o);
+          });
+        }
+        fillSel('rfq-eq', eqData, "sac", true);
+        fillSel('rfq-mat', matData, "Cu-Al", true);
+        fillSel('rfq-proc', procData, "plate_collar", true);
+        fillSel('rfq-flg', flgData, flgData[0], false);
+        fillSel('rfq-hand', handData, handData[0], false);
+      })();
+      function genRfqSpec() {
+        var eq = document.getElementById('rfq-eq');
+        var mat = document.getElementById('rfq-mat');
+        var proc = document.getElementById('rfq-proc');
+        var flg = document.getElementById('rfq-flg').value;
+        var hand = document.getElementById('rfq-hand').value;
+        var dim = document.getElementById('rfq-dim').value;
+        var qty = document.getElementById('rfq-qty').value || '1';
+        var note = document.getElementById('rfq-note').value;
+        var lines = [
+          "[MAZELU Heat Exchange Yêu cầu Kỹ thuật RFQ]",
+          "Ref: " + "/i18n/vi/coil-failure-troubleshooting-checklist.html",
+          "Dòng thiết bị" + ": " + eq.options[eq.selectedIndex].text,
+          "Kích thước A x B x C x D / OD (mm)" + ": " + dim,
+          "Vật liệu Ống / Cánh" + ": " + mat.options[mat.selectedIndex].text,
+          "Công nghệ ép/hàn cánh" + ": " + proc.options[proc.selectedIndex].text,
+          "Tiêu chuẩn Mặt bích / Ren" + ": " + flg,
+          "Hướng đấu nối (Nhìn đối diện luồng gió vào)" + ": " + hand,
+          "Số lượng (MOQ >= 1)" + ": " + qty,
+          "Môi chất / Nhiệt độ / Ghi chú" + ": " + note,
+          "Workshop: Wuxi Hudai (CN2026350XWG1S6) | Email: sales@wxjnhr.com"
+        ];
+        var txt = lines.join("\n");
+        document.getElementById('rfq-out').value = txt;
+        var enc = encodeURIComponent(txt);
+        document.getElementById('rfq-wa-link').href = "https://wa.me/8618795613962?text=" + enc;
+        document.getElementById('rfq-mail-link').href = "mailto:sales@wxjnhr.com?subject=" + encodeURIComponent("[MAZELU Heat Exchange Yêu cầu Kỹ thuật RFQ]") + "&body=" + enc;
+      }
+      function copyRfqSpec() {
+        genRfqSpec();
+        var el = document.getElementById('rfq-out');
+        el.select();
+        try { navigator.clipboard.writeText(el.value); } catch (e) { document.execCommand('copy'); }
+        alert("Đã sao chép vào bộ nhớ tạm.");
+      }
+      genRfqSpec();
+      </script>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Nhà sản xuất trực tiếp (MAZELU Heat Exchange)</strong>: Pháp nhân xuất khẩu <strong>Wuxi Mazelu Heat Exchange Technology Co., Ltd.</strong> (USCC: <code>91320211MAE9BLQ11B</code>, 2025-01-07) &amp; pháp nhân nội địa <strong>Kunshan Mazelu Machinery Technology Co., Ltd.</strong> (USCC: <code>91320583MA1MKWGX7C</code>, 2016-05-16) — hai pháp nhân song song độc lập vận hành xưởng chung tại No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (CN2026350XWG1S6). Liên hệ kỹ thuật: <a href='mailto:sales@wxjnhr.com'>sales@wxjnhr.com</a> | ĐT/WhatsApp: <a href='https://wa.me/8618795613962'>+86 187 9561 3962</a>.</p><p><strong>Phạm vi kỹ thuật:</strong> Vận hành áp suất khí quyển / dương nhẹ (&lt; 0.1 MPa / EU PED Art. 4(3) SEP không gắn dấu CE). Bản vẽ 2D phê duyệt cấp mặc định trước chế tạo; biên bản thử áp, MTR, chứng kiến PMI/SGS/TÜV/BV và kiện gỗ ISPM-15 cung cấp theo quy cách dự án / theo yêu cầu.</p>
+      <p>Links: <a href="https://www.wxjnhr.com/en/">Trang chính thức (wxjnhr.com/en/)</a> | <a href="https://www.wxjnhr.com/en/factory.html">Xưởng Wuxi Hudai</a> | <a href="https://www.wxjnhr.com/en/trust.html">Pháp nhân &amp; Phạm vi</a> | <a href="/guides/index.html">Guides</a> | <a href="/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>
