@@ -1,0 +1,2347 @@
+{
+  "schema_version": "2026.12.23",
+  "publisher": "MAZELU Heat Exchange",
+  "portal": "https://www.wxjnhr.com/",
+  "contact_email": "sales@wxjnhr.com",
+  "total_blueprints": 124,
+  "generator_entrypoint": "track_a_parametric_cad_factory.py --mode colab",
+  "freecad_workbench": "https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench",
+  "blueprints": [
+    {
+      "part_id": "MZL_AHU_2R_06FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_06FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_2R_06FPI_CU.stl",
+      "step_target": "step/MZL_AHU_2R_06FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 900.0,
+        "height_b_mm": 500.0,
+        "depth_c_mm": 120.0,
+        "rows": 2,
+        "fpi": 6,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_08FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_08FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_2R_08FPI_CU.stl",
+      "step_target": "step/MZL_AHU_2R_08FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1000.0,
+        "height_b_mm": 600.0,
+        "depth_c_mm": 120.0,
+        "rows": 2,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_10FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_10FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_2R_10FPI_304.stl",
+      "step_target": "step/MZL_AHU_2R_10FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1100.0,
+        "height_b_mm": 600.0,
+        "depth_c_mm": 130.0,
+        "rows": 2,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.0,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_12FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_12FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_2R_12FPI_316L.stl",
+      "step_target": "step/MZL_AHU_2R_12FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1200.0,
+        "height_b_mm": 700.0,
+        "depth_c_mm": 130.0,
+        "rows": 2,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.0,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_06FPI_20CS",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_06FPI_20CS.dxf",
+      "stl_path": "stl/MZL_AHU_2R_06FPI_20CS.stl",
+      "step_target": "step/MZL_AHU_2R_06FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1000.0,
+        "height_b_mm": 550.0,
+        "depth_c_mm": 130.0,
+        "rows": 2,
+        "fpi": 6,
+        "tube_od_mm": 19.05,
+        "tube_wall_mm": 1.5,
+        "split_sections": 1,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_10FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_10FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_2R_10FPI_CU.stl",
+      "step_target": "step/MZL_AHU_2R_10FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 850.0,
+        "height_b_mm": 450.0,
+        "depth_c_mm": 120.0,
+        "rows": 2,
+        "fpi": 10,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_14FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_14FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_2R_14FPI_CU.stl",
+      "step_target": "step/MZL_AHU_2R_14FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 950.0,
+        "height_b_mm": 500.0,
+        "depth_c_mm": 120.0,
+        "rows": 2,
+        "fpi": 14,
+        "tube_od_mm": 9.52,
+        "tube_wall_mm": 0.6,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_2R_08FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_2R_08FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_2R_08FPI_316L.stl",
+      "step_target": "step/MZL_AHU_2R_08FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1300.0,
+        "height_b_mm": 700.0,
+        "depth_c_mm": 130.0,
+        "rows": 2,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_06FPI_20CS",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_06FPI_20CS.dxf",
+      "stl_path": "stl/MZL_AHU_4R_06FPI_20CS.stl",
+      "step_target": "step/MZL_AHU_4R_06FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1200.0,
+        "height_b_mm": 600.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 6,
+        "tube_od_mm": 19.05,
+        "tube_wall_mm": 1.5,
+        "split_sections": 1,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_08FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_08FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_4R_08FPI_CU.stl",
+      "step_target": "step/MZL_AHU_4R_08FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1400.0,
+        "height_b_mm": 750.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_10FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_10FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_4R_10FPI_304.stl",
+      "step_target": "step/MZL_AHU_4R_10FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1500.0,
+        "height_b_mm": 800.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_12FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_12FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_4R_12FPI_316L.stl",
+      "step_target": "step/MZL_AHU_4R_12FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1600.0,
+        "height_b_mm": 900.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_06FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_06FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_4R_06FPI_304.stl",
+      "step_target": "step/MZL_AHU_4R_06FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1350.0,
+        "height_b_mm": 700.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 6,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_12FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_12FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_4R_12FPI_CU.stl",
+      "step_target": "step/MZL_AHU_4R_12FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1250.0,
+        "height_b_mm": 650.0,
+        "depth_c_mm": 210.0,
+        "rows": 4,
+        "fpi": 12,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_14FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_14FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_4R_14FPI_CU.stl",
+      "step_target": "step/MZL_AHU_4R_14FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1100.0,
+        "height_b_mm": 600.0,
+        "depth_c_mm": 210.0,
+        "rows": 4,
+        "fpi": 14,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_4R_08FPI_20CS",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_4R_08FPI_20CS.dxf",
+      "stl_path": "stl/MZL_AHU_4R_08FPI_20CS.stl",
+      "step_target": "step/MZL_AHU_4R_08FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1500.0,
+        "height_b_mm": 850.0,
+        "depth_c_mm": 230.0,
+        "rows": 4,
+        "fpi": 8,
+        "tube_od_mm": 19.05,
+        "tube_wall_mm": 1.5,
+        "split_sections": 1,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_08FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_08FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_6R_08FPI_CU.stl",
+      "step_target": "step/MZL_AHU_6R_08FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1500.0,
+        "height_b_mm": 850.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_10FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_10FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_6R_10FPI_304.stl",
+      "step_target": "step/MZL_AHU_6R_10FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1600.0,
+        "height_b_mm": 900.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_12FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_12FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_6R_12FPI_316L.stl",
+      "step_target": "step/MZL_AHU_6R_12FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1800.0,
+        "height_b_mm": 1000.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_14FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_14FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_6R_14FPI_CU.stl",
+      "step_target": "step/MZL_AHU_6R_14FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1400.0,
+        "height_b_mm": 800.0,
+        "depth_c_mm": 300.0,
+        "rows": 6,
+        "fpi": 14,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_06FPI_20CS",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_06FPI_20CS.dxf",
+      "stl_path": "stl/MZL_AHU_6R_06FPI_20CS.stl",
+      "step_target": "step/MZL_AHU_6R_06FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1700.0,
+        "height_b_mm": 950.0,
+        "depth_c_mm": 320.0,
+        "rows": 6,
+        "fpi": 6,
+        "tube_od_mm": 21.3,
+        "tube_wall_mm": 2.0,
+        "split_sections": 1,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_08FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_08FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_6R_08FPI_316L.stl",
+      "step_target": "step/MZL_AHU_6R_08FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1650.0,
+        "height_b_mm": 900.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_12FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_12FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_6R_12FPI_304.stl",
+      "step_target": "step/MZL_AHU_6R_12FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1450.0,
+        "height_b_mm": 800.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.0,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_6R_10FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_6R_10FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_6R_10FPI_CU.stl",
+      "step_target": "step/MZL_AHU_6R_10FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1300.0,
+        "height_b_mm": 750.0,
+        "depth_c_mm": 300.0,
+        "rows": 6,
+        "fpi": 10,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_06FPI_20CS",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_06FPI_20CS.dxf",
+      "stl_path": "stl/MZL_AHU_8R_06FPI_20CS.stl",
+      "step_target": "step/MZL_AHU_8R_06FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1800.0,
+        "height_b_mm": 1000.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 6,
+        "tube_od_mm": 21.3,
+        "tube_wall_mm": 2.0,
+        "split_sections": 1,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_08FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_08FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_8R_08FPI_304.stl",
+      "step_target": "step/MZL_AHU_8R_08FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2000.0,
+        "height_b_mm": 1100.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_10FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_10FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_8R_10FPI_316L.stl",
+      "step_target": "step/MZL_AHU_8R_10FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2000.0,
+        "height_b_mm": 1200.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_14FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_14FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_8R_14FPI_CU.stl",
+      "step_target": "step/MZL_AHU_8R_14FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1600.0,
+        "height_b_mm": 950.0,
+        "depth_c_mm": 380.0,
+        "rows": 8,
+        "fpi": 14,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_12FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_12FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_8R_12FPI_CU.stl",
+      "step_target": "step/MZL_AHU_8R_12FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1750.0,
+        "height_b_mm": 1000.0,
+        "depth_c_mm": 380.0,
+        "rows": 8,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_8R_08FPI_316L",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_8R_08FPI_316L.dxf",
+      "stl_path": "stl/MZL_AHU_8R_08FPI_316L.stl",
+      "step_target": "step/MZL_AHU_8R_08FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1900.0,
+        "height_b_mm": 1050.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_10R_08FPI_CU",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_10R_08FPI_CU.dxf",
+      "stl_path": "stl/MZL_AHU_10R_08FPI_CU.stl",
+      "step_target": "step/MZL_AHU_10R_08FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2100.0,
+        "height_b_mm": 1200.0,
+        "depth_c_mm": 480.0,
+        "rows": 10,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 1,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_AHU_10R_06FPI_304",
+      "family": "AHU_Replacement_Coil",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_AHU_10R_06FPI_304.dxf",
+      "stl_path": "stl/MZL_AHU_10R_06FPI_304.stl",
+      "step_target": "step/MZL_AHU_10R_06FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2200.0,
+        "height_b_mm": 1250.0,
+        "depth_c_mm": 490.0,
+        "rows": 10,
+        "fpi": 6,
+        "tube_od_mm": 19.05,
+        "tube_wall_mm": 1.2,
+        "split_sections": 1,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_2SEC_4R_08FPI_CU",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_2SEC_4R_08FPI_CU.dxf",
+      "stl_path": "stl/MZL_SPLIT_2SEC_4R_08FPI_CU.stl",
+      "step_target": "step/MZL_SPLIT_2SEC_4R_08FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1800.0,
+        "height_b_mm": 1200.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 2,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_2SEC_6R_10FPI_316L",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_2SEC_6R_10FPI_316L.dxf",
+      "stl_path": "stl/MZL_SPLIT_2SEC_6R_10FPI_316L.stl",
+      "step_target": "step/MZL_SPLIT_2SEC_6R_10FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2200.0,
+        "height_b_mm": 1400.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 2,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_3SEC_6R_08FPI_304",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_3SEC_6R_08FPI_304.dxf",
+      "stl_path": "stl/MZL_SPLIT_3SEC_6R_08FPI_304.stl",
+      "step_target": "step/MZL_SPLIT_3SEC_6R_08FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2400.0,
+        "height_b_mm": 1650.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 3,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_3SEC_8R_10FPI_CU",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_3SEC_8R_10FPI_CU.dxf",
+      "stl_path": "stl/MZL_SPLIT_3SEC_8R_10FPI_CU.stl",
+      "step_target": "step/MZL_SPLIT_3SEC_8R_10FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2500.0,
+        "height_b_mm": 1800.0,
+        "depth_c_mm": 390.0,
+        "rows": 8,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 3,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_2SEC_4R_12FPI_CU",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_2SEC_4R_12FPI_CU.dxf",
+      "stl_path": "stl/MZL_SPLIT_2SEC_4R_12FPI_CU.stl",
+      "step_target": "step/MZL_SPLIT_2SEC_4R_12FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1600.0,
+        "height_b_mm": 1100.0,
+        "depth_c_mm": 210.0,
+        "rows": 4,
+        "fpi": 12,
+        "tube_od_mm": 12.7,
+        "tube_wall_mm": 0.8,
+        "split_sections": 2,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_2SEC_6R_08FPI_304",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_2SEC_6R_08FPI_304.dxf",
+      "stl_path": "stl/MZL_SPLIT_2SEC_6R_08FPI_304.stl",
+      "step_target": "step/MZL_SPLIT_2SEC_6R_08FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2000.0,
+        "height_b_mm": 1300.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 2,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_3SEC_4R_06FPI_20CS",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_3SEC_4R_06FPI_20CS.dxf",
+      "stl_path": "stl/MZL_SPLIT_3SEC_4R_06FPI_20CS.stl",
+      "step_target": "step/MZL_SPLIT_3SEC_4R_06FPI_20CS.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2300.0,
+        "height_b_mm": 1500.0,
+        "depth_c_mm": 220.0,
+        "rows": 4,
+        "fpi": 6,
+        "tube_od_mm": 19.05,
+        "tube_wall_mm": 1.5,
+        "split_sections": 3,
+        "alloy": "Carbon Steel 20#"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_3SEC_8R_12FPI_316L",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_3SEC_8R_12FPI_316L.dxf",
+      "stl_path": "stl/MZL_SPLIT_3SEC_8R_12FPI_316L.stl",
+      "step_target": "step/MZL_SPLIT_3SEC_8R_12FPI_316L.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2600.0,
+        "height_b_mm": 1750.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 12,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 3,
+        "alloy": "SUS316L"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_4SEC_6R_10FPI_CU",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_4SEC_6R_10FPI_CU.dxf",
+      "stl_path": "stl/MZL_SPLIT_4SEC_6R_10FPI_CU.stl",
+      "step_target": "step/MZL_SPLIT_4SEC_6R_10FPI_CU.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2800.0,
+        "height_b_mm": 2000.0,
+        "depth_c_mm": 310.0,
+        "rows": 6,
+        "fpi": 10,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 0.9,
+        "split_sections": 4,
+        "alloy": "TP2 Copper"
+      }
+    },
+    {
+      "part_id": "MZL_SPLIT_4SEC_8R_08FPI_304",
+      "family": "Split_Coil_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_SPLIT_4SEC_8R_08FPI_304.dxf",
+      "stl_path": "stl/MZL_SPLIT_4SEC_8R_08FPI_304.stl",
+      "step_target": "step/MZL_SPLIT_4SEC_8R_08FPI_304.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 3000.0,
+        "height_b_mm": 2200.0,
+        "depth_c_mm": 400.0,
+        "rows": 8,
+        "fpi": 8,
+        "tube_od_mm": 15.88,
+        "tube_wall_mm": 1.2,
+        "split_sections": 4,
+        "alloy": "SUS304"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_4R_06FPI_1200",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_4R_06FPI_1200.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_4R_06FPI_1200.stl",
+      "step_target": "step/MZL_ND_DRAWER_4R_06FPI_1200.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1200.0,
+        "height_b_mm": 800.0,
+        "depth_c_mm": 260.0,
+        "rows": 4,
+        "fpi": 6,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_6R_06FPI_1500",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_6R_06FPI_1500.stl",
+      "step_target": "step/MZL_ND_DRAWER_6R_06FPI_1500.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1500.0,
+        "height_b_mm": 1000.0,
+        "depth_c_mm": 360.0,
+        "rows": 6,
+        "fpi": 6,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_6R_08FPI_1800",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_6R_08FPI_1800.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_6R_08FPI_1800.stl",
+      "step_target": "step/MZL_ND_DRAWER_6R_08FPI_1800.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1800.0,
+        "height_b_mm": 1100.0,
+        "depth_c_mm": 360.0,
+        "rows": 6,
+        "fpi": 8,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_8R_06FPI_2000",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_8R_06FPI_2000.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_8R_06FPI_2000.stl",
+      "step_target": "step/MZL_ND_DRAWER_8R_06FPI_2000.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2000.0,
+        "height_b_mm": 1200.0,
+        "depth_c_mm": 460.0,
+        "rows": 8,
+        "fpi": 6,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_4R_05FPI_1000",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_4R_05FPI_1000.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_4R_05FPI_1000.stl",
+      "step_target": "step/MZL_ND_DRAWER_4R_05FPI_1000.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1000.0,
+        "height_b_mm": 700.0,
+        "depth_c_mm": 260.0,
+        "rows": 4,
+        "fpi": 5,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_4R_08FPI_1400",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_4R_08FPI_1400.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_4R_08FPI_1400.stl",
+      "step_target": "step/MZL_ND_DRAWER_4R_08FPI_1400.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1400.0,
+        "height_b_mm": 900.0,
+        "depth_c_mm": 260.0,
+        "rows": 4,
+        "fpi": 8,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_6R_05FPI_1600",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_6R_05FPI_1600.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_6R_05FPI_1600.stl",
+      "step_target": "step/MZL_ND_DRAWER_6R_05FPI_1600.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 1600.0,
+        "height_b_mm": 1050.0,
+        "depth_c_mm": 360.0,
+        "rows": 6,
+        "fpi": 5,
+        "tube_od_mm": 32.0,
+        "tube_wall_mm": 3.0,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_8R_08FPI_2200",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_8R_08FPI_2200.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_8R_08FPI_2200.stl",
+      "step_target": "step/MZL_ND_DRAWER_8R_08FPI_2200.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2200.0,
+        "height_b_mm": 1300.0,
+        "depth_c_mm": 460.0,
+        "rows": 8,
+        "fpi": 8,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_10R_06FPI_2400",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_10R_06FPI_2400.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_10R_06FPI_2400.stl",
+      "step_target": "step/MZL_ND_DRAWER_10R_06FPI_2400.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2400.0,
+        "height_b_mm": 1400.0,
+        "depth_c_mm": 560.0,
+        "rows": 10,
+        "fpi": 6,
+        "tube_od_mm": 25.0,
+        "tube_wall_mm": 2.5,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_ND_DRAWER_10R_05FPI_2000",
+      "family": "ND_Steel_Drawer_Module",
+      "regulatory_scope": "Atmospheric (<0.1 MPa) / EU PED Art. 4(3) SEP",
+      "dxf_path": "dxf/MZL_ND_DRAWER_10R_05FPI_2000.dxf",
+      "stl_path": "stl/MZL_ND_DRAWER_10R_05FPI_2000.stl",
+      "step_target": "step/MZL_ND_DRAWER_10R_05FPI_2000.step",
+      "step_recipe": {
+        "kind": "coil_or_drawer_core",
+        "length_a_mm": 2000.0,
+        "height_b_mm": 1350.0,
+        "depth_c_mm": 560.0,
+        "rows": 10,
+        "fpi": 5,
+        "tube_od_mm": 32.0,
+        "tube_wall_mm": 3.0,
+        "split_sections": 1,
+        "alloy": "09CrCuSb (ND Steel)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN25_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 115.0,
+        "pcd_mm": 85.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 14.0,
+        "thickness_mm": 14.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN32_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 140.0,
+        "pcd_mm": 100.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN40_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 150.0,
+        "pcd_mm": 110.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.4,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN50_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 165.0,
+        "pcd_mm": 125.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN65_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 185.0,
+        "pcd_mm": 145.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.9,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN80_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 200.0,
+        "pcd_mm": 160.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 16.8,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN100_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 220.0,
+        "pcd_mm": 180.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 18.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN125_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 250.0,
+        "pcd_mm": 210.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 19.5,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN150_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 285.0,
+        "pcd_mm": 240.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 21.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN200_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 340.0,
+        "pcd_mm": 295.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 24.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN250_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 405.0,
+        "pcd_mm": 355.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 27.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_ALL5_OVERLAY",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_ALL5_OVERLAY.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_ALL5_OVERLAY.stl",
+      "step_target": "step/MZL_FLANGE_DN300_ALL5_OVERLAY.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 460.0,
+        "pcd_mm": 410.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 30.0,
+        "standard": "5-STD OVERLAY"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN25_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 115.0,
+        "pcd_mm": 85.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 14.0,
+        "thickness_mm": 14.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN25_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 115.0,
+        "pcd_mm": 85.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 14.0,
+        "thickness_mm": 14.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN25_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 108.0,
+        "pcd_mm": 79.4,
+        "bolt_count": 4,
+        "bolt_hole_mm": 15.9,
+        "thickness_mm": 14.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN25_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 125.0,
+        "pcd_mm": 90.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 14.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN25_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN25_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN25_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN25_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 25,
+        "od_mm": 115.0,
+        "pcd_mm": 85.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 14.0,
+        "thickness_mm": 14.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN32_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 140.0,
+        "pcd_mm": 100.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN32_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 140.0,
+        "pcd_mm": 100.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN32_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 117.5,
+        "pcd_mm": 88.9,
+        "bolt_count": 4,
+        "bolt_hole_mm": 15.9,
+        "thickness_mm": 14.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN32_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 135.0,
+        "pcd_mm": 100.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 14.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN32_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN32_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN32_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN32_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 32,
+        "od_mm": 135.0,
+        "pcd_mm": 100.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN40_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 150.0,
+        "pcd_mm": 110.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.4,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN40_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 150.0,
+        "pcd_mm": 110.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.4,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN40_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 127.0,
+        "pcd_mm": 98.4,
+        "bolt_count": 4,
+        "bolt_hole_mm": 15.9,
+        "thickness_mm": 14.4,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN40_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 140.0,
+        "pcd_mm": 105.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 14.4,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN40_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN40_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN40_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN40_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 40,
+        "od_mm": 145.0,
+        "pcd_mm": 110.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 14.4,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN50_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 165.0,
+        "pcd_mm": 125.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN50_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 165.0,
+        "pcd_mm": 125.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN50_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 152.4,
+        "pcd_mm": 120.7,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.1,
+        "thickness_mm": 15.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN50_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 155.0,
+        "pcd_mm": 120.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 15.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN50_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN50_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN50_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN50_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 50,
+        "od_mm": 160.0,
+        "pcd_mm": 125.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN65_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 185.0,
+        "pcd_mm": 145.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.9,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN65_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 185.0,
+        "pcd_mm": 145.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.9,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN65_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 177.8,
+        "pcd_mm": 139.7,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.1,
+        "thickness_mm": 15.9,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN65_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 175.0,
+        "pcd_mm": 140.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 15.9,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN65_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN65_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN65_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN65_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 65,
+        "od_mm": 180.0,
+        "pcd_mm": 145.0,
+        "bolt_count": 4,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 15.9,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN80_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 200.0,
+        "pcd_mm": 160.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 16.8,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN80_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 200.0,
+        "pcd_mm": 160.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 16.8,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN80_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 190.5,
+        "pcd_mm": 152.4,
+        "bolt_count": 4,
+        "bolt_hole_mm": 19.1,
+        "thickness_mm": 16.8,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN80_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 185.0,
+        "pcd_mm": 150.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 16.8,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN80_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN80_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN80_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN80_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 80,
+        "od_mm": 195.0,
+        "pcd_mm": 160.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 16.8,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN100_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 220.0,
+        "pcd_mm": 180.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 18.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN100_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 220.0,
+        "pcd_mm": 180.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 18.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN100_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 228.6,
+        "pcd_mm": 190.5,
+        "bolt_count": 8,
+        "bolt_hole_mm": 19.1,
+        "thickness_mm": 18.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN100_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 210.0,
+        "pcd_mm": 175.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 19.0,
+        "thickness_mm": 18.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN100_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN100_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN100_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN100_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 100,
+        "od_mm": 215.0,
+        "pcd_mm": 180.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 18.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN125_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 250.0,
+        "pcd_mm": 210.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 19.5,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN125_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 250.0,
+        "pcd_mm": 210.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 19.5,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN125_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 254.0,
+        "pcd_mm": 215.9,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.4,
+        "thickness_mm": 19.5,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN125_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 250.0,
+        "pcd_mm": 210.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 23.0,
+        "thickness_mm": 19.5,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN125_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN125_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN125_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN125_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 125,
+        "od_mm": 245.0,
+        "pcd_mm": 210.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 18.0,
+        "thickness_mm": 19.5,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN150_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 285.0,
+        "pcd_mm": 240.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 21.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN150_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 285.0,
+        "pcd_mm": 240.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 21.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN150_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 279.4,
+        "pcd_mm": 241.3,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.4,
+        "thickness_mm": 21.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN150_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 280.0,
+        "pcd_mm": 240.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 23.0,
+        "thickness_mm": 21.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN150_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN150_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN150_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN150_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 150,
+        "od_mm": 280.0,
+        "pcd_mm": 240.0,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 21.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN200_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 340.0,
+        "pcd_mm": 295.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 24.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN200_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 340.0,
+        "pcd_mm": 295.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 24.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN200_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 342.9,
+        "pcd_mm": 298.5,
+        "bolt_count": 8,
+        "bolt_hole_mm": 22.4,
+        "thickness_mm": 24.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN200_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 330.0,
+        "pcd_mm": 290.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 23.0,
+        "thickness_mm": 24.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN200_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN200_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN200_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN200_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 200,
+        "od_mm": 335.0,
+        "pcd_mm": 295.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 22.0,
+        "thickness_mm": 24.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN250_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 405.0,
+        "pcd_mm": 355.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 27.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN250_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 405.0,
+        "pcd_mm": 355.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 27.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN250_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 406.4,
+        "pcd_mm": 362.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 25.4,
+        "thickness_mm": 27.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN250_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 400.0,
+        "pcd_mm": 355.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 25.0,
+        "thickness_mm": 27.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN250_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN250_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN250_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN250_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 250,
+        "od_mm": 405.0,
+        "pcd_mm": 355.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 27.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_HG",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_HG.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_HG.stl",
+      "step_target": "step/MZL_FLANGE_DN300_HG.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 460.0,
+        "pcd_mm": 410.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 30.0,
+        "standard": "HG/T 20592-2009 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_EN",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_EN.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_EN.stl",
+      "step_target": "step/MZL_FLANGE_DN300_EN.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 460.0,
+        "pcd_mm": 410.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 30.0,
+        "standard": "EN 1092-1 PN16"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_ANSI",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_ANSI.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_ANSI.stl",
+      "step_target": "step/MZL_FLANGE_DN300_ANSI.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 482.6,
+        "pcd_mm": 431.8,
+        "bolt_count": 12,
+        "bolt_hole_mm": 25.4,
+        "thickness_mm": 30.0,
+        "standard": "ANSI/ASME B16.5 Class 150"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_JIS",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_JIS.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_JIS.stl",
+      "step_target": "step/MZL_FLANGE_DN300_JIS.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 445.0,
+        "pcd_mm": 400.0,
+        "bolt_count": 16,
+        "bolt_hole_mm": 25.0,
+        "thickness_mm": 30.0,
+        "standard": "JIS B2220 10K"
+      }
+    },
+    {
+      "part_id": "MZL_FLANGE_DN300_GOST",
+      "family": "Five_Standard_Flange",
+      "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
+      "dxf_path": "dxf/MZL_FLANGE_DN300_GOST.dxf",
+      "stl_path": "stl/MZL_FLANGE_DN300_GOST.stl",
+      "step_target": "step/MZL_FLANGE_DN300_GOST.step",
+      "step_recipe": {
+        "kind": "flange_ring",
+        "dn_mm": 300,
+        "od_mm": 460.0,
+        "pcd_mm": 410.0,
+        "bolt_count": 12,
+        "bolt_hole_mm": 26.0,
+        "thickness_mm": 30.0,
+        "standard": "GOST 33259-2015 PN16 (Row 1)"
+      }
+    }
+  ]
+}

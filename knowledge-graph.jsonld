@@ -3634,6 +3634,75 @@
       "publisher": {
         "@id": "https://www.wxjnhr.com/#organization-wuxi"
       }
+    },
+    {
+      "@type": "DataCatalog",
+      "@id": "https://ltt2003m-hash.github.io/downloads/#datacatalog",
+      "name": "MAZELU Heat Exchange Open Coil Survey & Flange CAD Catalog",
+      "url": "https://ltt2003m-hash.github.io/downloads/index.html",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html",
+      "headline": "Industrial Finned Tube Coil Replacement Without Drawings (A×B×C×D Field Survey & MOQ 1) | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html",
+      "headline": "DN100 Flange: EN 1092-1 vs ANSI B16.5 vs JIS 10K vs GOST 33259-2015 (OD 215 mm vs 220 mm) | MAZELU Heat Exchange",
+      "inLanguage": "en",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html",
+      "author": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ltt2003m-hash.github.io/downloads/#dataset-r3-124",
+      "name": "MAZELU Heat Exchange R3 Open CAD (124 DXF + 124 STL + STEP Blueprints) & Thermal Physics Dataset",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://ltt2003m-hash.github.io/downloads/index.html#r3-open-pack",
+      "includedInDataCatalog": {
+        "@id": "https://ltt2003m-hash.github.io/downloads/#datacatalog"
+      },
+      "creator": {
+        "@id": "https://www.wxjnhr.com/#organization-wuxi"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/cad_catalog.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/cad/step_blueprints.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://ltt2003m-hash.github.io/downloads/r3-open-pack/bench/leaderboard.json"
+        }
+      ]
     }
   ]
 }

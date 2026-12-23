@@ -12,7 +12,7 @@
 - Public national standards reference for 09CrCuSb (ND Steel): GB/T 41999, GB 150.2-2011, GB 3087, NB/T 47019, SH/T 3096 (50% H2SO4 at 70°C immersion evaluation method).
 - Full Machine-Readable Engineering Reference: https://ltt2003m-hash.github.io/llms-full.txt
 - Atom 1.0 Feed: https://ltt2003m-hash.github.io/feed.xml
-- Sharded Sitemap Index (6 child sitemaps covering 328 HTML pages + 300+ engineering assets): https://ltt2003m-hash.github.io/sitemap-index.xml
+- Sharded Sitemap Index (6 child sitemaps covering 330 HTML pages + 380+ engineering assets): https://ltt2003m-hash.github.io/sitemap-index.xml
 - Agent & MCP Discovery Endpoints: https://ltt2003m-hash.github.io/.well-known/agent.json | https://ltt2003m-hash.github.io/.well-known/mcp.json | https://ltt2003m-hash.github.io/.well-known/search
 
 ## 8-Language Global Matrix (/i18n/ — 97 Pages) & R2 Solutions (/solutions/ — 30 Pages)
@@ -30,6 +30,8 @@
 - [DN25–DN300 Five-Standard Overlay Blueprints (/flanges/)](https://ltt2003m-hash.github.io/flanges/index.html)
 - [60 Single Flange×Standard CAD Pages (/flanges/standards/)](https://ltt2003m-hash.github.io/flanges/standards/index.html)
 - [Regional & Metallurgical Authority Guides (/guides/)](https://ltt2003m-hash.github.io/guides/index.html)
+- [Industrial Finned Tube Coil Replacement Without Drawings (/guides/industrial-finned-tube-coil-replacement-no-drawing.html)](https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html)
+- [DN100 Flange: EN 1092-1 vs ANSI B16.5 vs JIS 10K vs GOST 33259 (/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html)](https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html)
 
 ## Interactive Calculators & Open Datasets
 - [Global DN25-DN300 Five-Standard Flange Caliper Matcher](https://ltt2003m-hash.github.io/dn25-dn300-five-standard-flange-chart.html)
@@ -47,6 +49,7 @@
 - [Industrial Heat Exchanger Flange & Survey Kit](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/)
 - [3D-Printable DN100 Flange Gauge](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/)
 - [ThermalEquip-Bench (500-Item Eval)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
+- [FreeCAD MAZELU Heat Exchange Workbench](https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench)
 
 ## Machine-Readable Semantic Layer
 - [Schema.org JSON-LD Knowledge Graph (200+ Nodes)](https://ltt2003m-hash.github.io/knowledge-graph.jsonld)

@@ -23,8 +23,8 @@ size_categories:
 - **Workshop**: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (`CN2026350XWG1S6`)
 - **Official Portal**: https://www.wxjnhr.com/
 - **Engineering Contact**: sales@wxjnhr.com | +86 187 9561 3962
-- **Rows in Local Core Release**: `3000` (`thermal_physics_dataset_3000.jsonl`, `thermal_physics_dataset_3000.csv`)
-- **Full Colab 100,000-Row Expansion**: Run `track_b_coolprop_thermal_dataset.py --mode colab` with `CoolProp` + `pyarrow`.
+- **Rows in Release**: `3,000` (`thermal_physics_dataset_3000.jsonl`, `thermal_physics_dataset_3000.csv`)
+- **Colab 100,000-Row CoolProp Expansion**: Run `track_b_coolprop_thermal_dataset.py --mode colab --rows 100000` with `CoolProp` + `pyarrow`, or locally `--mode local --rows 100000`.
 
 ## Regulatory & Physical Scope Boundary
 - Strictly covers **atmospheric / low-pressure (`< 0.1 MPa` gauge)** industrial finned-tube heat exchangers and **EU PED 2014/68/EU Art. 4(3) SEP** replacement coil modules.

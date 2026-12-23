@@ -1,7 +1,7 @@
 {
   "name": "mazelu-open-thermal-physics-dataset",
   "title": "MAZELU Heat Exchange Open Thermal Physics & Acid Dew-Point Dataset",
-  "version": "2026.12.22",
+  "version": "2026.12.23",
   "license": "Apache-2.0",
   "homepage": "https://www.wxjnhr.com/",
   "maintainers": [
@@ -17,13 +17,17 @@
       "name": "thermal_dataset_jsonl",
       "path": "thermal_physics_dataset_3000.jsonl",
       "format": "jsonl",
-      "mediatype": "application/x-ndjson"
+      "mediatype": "application/x-ndjson",
+      "bytes": 2389192,
+      "sha256": "5e73540e0c50c9d2b6b8bafd702e1799fdccda4c83648d97ffc42807ddf750ba"
     },
     {
       "name": "thermal_dataset_csv",
       "path": "thermal_physics_dataset_3000.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 745620,
+      "sha256": "2eb559a62fa9f89031dd4bb06c899ea1409a1af7d559de2224f83885f6763687"
     }
   ]
 }

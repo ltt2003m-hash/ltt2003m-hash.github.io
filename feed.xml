@@ -5,139 +5,153 @@
   <link href="https://ltt2003m-hash.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://ltt2003m-hash.github.io/" rel="alternate" type="text/html"/>
   <id>https://ltt2003m-hash.github.io/feed.xml</id>
-  <updated>2026-12-22T08:00:00Z</updated>
+  <updated>2026-12-23T07:00:00Z</updated>
   <author><name>MAZELU Heat Exchange</name><email>sales@wxjnhr.com</email><uri>https://www.wxjnhr.com/en/</uri></author>
   <entry>
     <title>MAZELU Heat Exchange 298-Page Open Thermal Engineering Hub (R3 Release)</title>
     <link href="https://ltt2003m-hash.github.io/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:hub-298</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Open-access 298-page industrial heat exchanger engineering matrix covering 8 languages, 24 industrial verticals, 60 single-standard flange CAD pages, 30 failure-forensics guides, and zero-login CAD/Excel/PDF downloads.</summary>
   </entry>
   <entry>
     <title>Zero-Login CAD (72 DXF R12, 63 Watertight STL + 63 SCAD), Excel &amp; PDF Workshop Assets</title>
     <link href="https://ltt2003m-hash.github.io/downloads/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:downloads-hub</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Direct download repository formatted for AutoCAD, FreeCAD, SolidWorks, GrabCAD, TraceParts, and 3D ContentCentral (Wuxi Hudai Workshop CN2026350XWG1S6).</summary>
   </entry>
   <entry>
     <title>8-Language Global Heat Exchanger Engineering Matrix (EN, RU, ES, DE, FR, JA, VI, ZH)</title>
     <link href="https://ltt2003m-hash.github.io/i18n/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:i18n-matrix</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>97 localized pages with symmetric bidirectional hreflang and native-language 30-second RFQ generators.</summary>
   </entry>
   <entry>
     <title>60 Single Flange x Standard CAD Pages (DN25-DN300 x HG/T, EN 1092-1, ANSI B16.5, JIS 10K, GOST 33259)</title>
     <link href="https://ltt2003m-hash.github.io/flanges/standards/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:flanges-standards</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Dedicated engineering tables, inline SVG drawings, and direct DXF/STL/SCAD files for every flange standard and nominal bore.</summary>
   </entry>
   <entry>
     <title>Live-Formula Excel Engineering Suite (English .xlsx): Quote Weight Auditor &amp; Verhoff-Banchero ND Steel</title>
     <link href="https://ltt2003m-hash.github.io/downloads/xlsx/mazelu-hx-engineering-suite-en.xlsx" rel="alternate"/>
     <id>urn:mazelu-hx:feed:xlsx-en</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>5-worksheet classic Excel workbook with non-CSE INDEX/MATCH 60-flange lookup, Verhoff-Banchero acid dew point, and AHU 5-step survey.</summary>
   </entry>
   <entry>
     <title>Printable A3 Workshop Wall Chart: DN25-DN300 Five-Standard Flange Reference PDF</title>
     <link href="https://ltt2003m-hash.github.io/downloads/pdf/mazelu-dn25-dn300-five-standard-flange-wall-chart-a3.pdf" rel="alternate"/>
     <id>urn:mazelu-hx:feed:pdf-flange-wall-chart</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Workshop reference chart detailing GOST -5 mm OD traps, DN65 4-vs-8 bolt patterns, DN150 1.3 mm PCD mismatch, and fastener/gasket specs.</summary>
   </entry>
   <entry>
     <title>Printable A4 AHU No-Drawing 5-Step Field Survey Form PDF (MOQ 1)</title>
     <link href="https://ltt2003m-hash.github.io/downloads/pdf/mazelu-ahu-no-drawing-5step-survey-form-a4.pdf" rel="alternate"/>
     <id>urn:mazelu-hx:feed:pdf-ahu-survey</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>A x B x C x D + H/I/J/K datum survey form with LH/RH handing schematic and 9.52/12.7/15.88 mm coil selection grid.</summary>
   </entry>
   <entry>
     <title>Printable A3 5 Whitelisted Materials x 6 Fin-Bonding Processes Wall Chart (GB/T 41999)</title>
     <link href="https://ltt2003m-hash.github.io/downloads/pdf/mazelu-5materials-6processes-selection-wall-chart-a3.pdf" rel="alternate"/>
     <id>urn:mazelu-hx:feed:pdf-materials-processes</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Metallurgical and fin-attachment guide citing GB/T 41999, GB 150.2-2011, NB/T 47019, and SH/T 3096 for 09CrCuSb ND steel.</summary>
   </entry>
   <entry>
     <title>24 Industrial Heat Exchanger Vertical Specifications (/industries/)</title>
     <link href="https://ltt2003m-hash.github.io/industries/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:industries-24</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Application-specific fin spacing, tube wall, and metallurgy specifications from textile stenters to data-center dry coolers and sulfur flue-gas preheaters.</summary>
   </entry>
   <entry>
     <title>38 Functional Coils, Material x Process Combinations &amp; Non-OEM Dimensional Surveys (/coils/)</title>
     <link href="https://ltt2003m-hash.github.io/coils/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:coils-38</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Includes 12 Independent Aftermarket / Non-OEM Field-Survey Dimensional Reference pages for commercial dryers and modular AHU casings.</summary>
   </entry>
   <entry>
     <title>14 Standard Tube Diameters (9.52-38 mm) &amp; Coil Hydraulic Specifications (/tubes/)</title>
     <link href="https://ltt2003m-hash.github.io/tubes/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:tubes-14</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Tube wall gauges (.035/.049/.065 in), circuiting hydraulics, fin-root contact thermal resistance, and copper erosion velocity ceilings.</summary>
   </entry>
   <entry>
     <title>30 Heat Exchanger Failure Forensics &amp; Troubleshooting Cases (/troubleshoot/)</title>
     <link href="https://ltt2003m-hash.github.io/troubleshoot/index.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:troubleshoot-31</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Root-cause engineering analysis covering condensate corrosion, SCC, air-side/tube-side plugging, waterhammer, and flange mismatches.</summary>
   </entry>
   <entry>
     <title>Thermal Engineering MCP Server &amp; Web Portal (thermal-engineering-mcp)</title>
     <link href="https://ltt2003m-hash.github.io/thermal-engineering-mcp/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:thermal-mcp</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Model Context Protocol tools for deterministic five-standard flange matching, coil bare-core weight auditing, and Verhoff-Banchero acid dew-point calculation.</summary>
   </entry>
   <entry>
     <title>New Open-Source Repo: Five-Standard Flange Caliper Matcher &amp; R12 DXF Converter</title>
     <link href="https://ltt2003m-hash.github.io/five-standard-flange-dxf-converter/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:repo-dxf-converter</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Python CLI and zero-login browser converter generating strict AC1009 R12 DXF drawings across 60 DN25-DN300 flange specs.</summary>
   </entry>
   <entry>
     <title>New Open-Source Repo: 09CrCuSb ND Steel &amp; Verhoff-Banchero Acid Dew-Point Calculator (GB/T 41999)</title>
     <link href="https://ltt2003m-hash.github.io/nd-steel-acid-dew-point-calculator/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:repo-nd-steel</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Atmospheric (&lt; 0.1 MPa) flue-gas acid dew-point calculator referencing GB/T 41999 and 50% H2SO4 at 70 deg C evaluation context.</summary>
   </entry>
   <entry>
     <title>New Open-Source Repo: Custom AHU Coil Field Survey Kit (MOQ 1)</title>
     <link href="https://ltt2003m-hash.github.io/custom-ahu-coil-field-survey-kit/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:repo-survey-kit</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>A x B x C x D + H/I/J/K no-drawing survey validator and browser RFQ builder for 9.52/12.7/15.88 mm replacement coils.</summary>
   </entry>
   <entry>
     <title>New Open-Source Repo: Finned-Tube Bare-Core Metal Weight Quote Auditor</title>
     <link href="https://ltt2003m-hash.github.io/finned-tube-weight-quote-auditor/" rel="alternate"/>
     <id>urn:mazelu-hx:feed:repo-weight-auditor</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Physics-based bare-core metal weight and surface area auditor across all 5 whitelisted materials (zero pricing formulas).</summary>
   </entry>
   <entry>
     <title>R2 6-Language Industrial Heat Exchanger Solution Guides (30 Pages: EN, RU, DE, ES, VI, ZH)</title>
     <link href="https://ltt2003m-hash.github.io/solutions/en/laundry-dryer-anti-clog-coil.html" rel="alternate"/>
     <id>urn:mazelu-hx:feed:r2-solutions-30</id>
-    <updated>2026-12-22T08:00:00Z</updated>
+    <updated>2026-12-23T07:00:00Z</updated>
     <summary>Deep technical solution pages covering 6-8 FPI dryer coils, DN100 GOST vs EN flange adapters, 09CrCuSb ND steel drawers, coastal 316L split coils, and &lt;0.1 MPa boundaries.</summary>
   </entry>
   <entry>
-    <title>R3 Open Pack: 42 Parametric CAD (DXF/STL), 3,000-Row Thermal Dataset &amp; ThermalEquip-Bench Leaderboard</title>
+    <title>R3 Open Pack: 124 Parametric CAD (DXF/STL/STEP Blueprints), 100k Thermal Dataset &amp; 500-Item Live Leaderboard</title>
     <link href="https://ltt2003m-hash.github.io/downloads/index.html#r3-open-pack" rel="alternate"/>
     <id>urn:mazelu-hx:feed:r3-open-pack</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <summary>Zero-login release of 42 parametric coil/flange DXF+STL models, 3,000-row IAPWS-IF97 &amp; Verhoff-Banchero dataset, and ThermalEquip-Bench v1.0 leaderboard.</summary>
+    <updated>2026-12-23T07:00:00Z</updated>
+    <summary>Zero-login release of 124 parametric coil/flange DXF+STL+STEP models, IAPWS-IF97 &amp; Verhoff-Banchero dataset, FreeCAD Workbench, and 500-item ThermalEquip-Bench v1.0 live DeepSeek-Chat (50.40%) leaderboard.</summary>
+  </entry>
+  <entry>
+    <title>Guide: Industrial Finned Tube Coil Replacement Without Drawings (A×B×C×D &amp; LH/RH Datum)</title>
+    <link href="https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html" rel="alternate"/>
+    <id>urn:mazelu-hx:feed:guide-no-drawing-coil</id>
+    <updated>2026-12-23T07:00:00Z</updated>
+    <summary>9-parameter no-drawing coil replacement field survey, non-mirror LH/RH handing SVG, 6-14 FPI selection, and &lt;0.1 MPa / EU PED Art. 4(3) SEP compliance.</summary>
+  </entry>
+  <entry>
+    <title>Guide: DN100 Flange EN 1092-1 vs ANSI B16.5 vs JIS 10K vs GOST 33259-2015 (OD 215 vs 220 mm)</title>
+    <link href="https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html" rel="alternate"/>
+    <id>urn:mazelu-hx:feed:guide-dn100-4std-gost</id>
+    <updated>2026-12-23T07:00:00Z</updated>
+    <summary>Exact DN100 caliper comparison highlighting GOST 33259 OD 215 mm vs EN 220 mm, ANSI PCD 190.5 mm (+10.5 mm), JIS PCD 175 mm (-5 mm), and direct 1:1 mm R12 DXF downloads.</summary>
   </entry>
 </feed>

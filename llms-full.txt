@@ -237,3 +237,10 @@ True-to-scale inline SVG blueprints, bolt-thread/wrench/gasket compatibility mat
   - `cad/cad_catalog.json` & `.csv`: 42 parametric AHU, Split-Coil, ND-Steel Drawer, and DN25–DN300 flange R12 DXF + watertight STL files.
   - `dataset/datapackage.json`: 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset (`thermal_physics_dataset_3000.csv`/`.jsonl`).
   - `bench/leaderboard.json`: Immutable 500-item ThermalEquip-Bench v1.0 evaluation baseline (`SHA-256: 16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa`).
+
+
+## M3 English White-Space Authority Guides & 124-Model CAD Expansion (2026-12-23)
+- [Industrial Finned Tube Coil Replacement Without Drawings](https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html) — 9-parameter `A x B x C x D + H/I/J/K` survey, non-mirror LH/RH datum SVG, 6–14 FPI, 5 whitelisted alloys (`< 0.1 MPa` / EU PED Art. 4(3) SEP).
+- [DN100 Flange: EN 1092-1 vs ANSI B16.5 vs JIS 10K vs GOST 33259-2015](https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html) — Exact caliper comparison (`GOST 33259 OD 215 mm vs EN 220 mm`, `ANSI PCD 190.5 mm`, `JIS PCD 175 mm`) + direct R12 DXF/STL downloads.
+- [FreeCAD MAZELU Heat Exchange Workbench](https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench) — Parametric DN25–DN300 5-standard flange & `< 0.1 MPa` coil FreeCAD addon.
+- **R3 Open Pack Upgrade (`/downloads/r3-open-pack/`)**: Expanded from 42 to **124** parametric CAD models (`124 DXF + 124 watertight STL + 124 STEP blueprints`), 3,000-row core / 100,000-row Colab thermal physics dataset, and 500-item `ThermalEquip-Bench v1.0` live DeepSeek-Chat (`50.40%`, `252/500`) leaderboard.

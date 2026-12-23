@@ -82,10 +82,31 @@ footer.site-footer a { color:#7dd3fc; text-decoration:none; }
       }
     },
     {
+      "@type": "DataCatalog",
+      "@id": "https://ltt2003m-hash.github.io/downloads/#datacatalog",
+      "name": "MAZELU Heat Exchange Open Engineering CAD, Excel, PDF & Thermal Physics Catalog",
+      "url": "https://ltt2003m-hash.github.io/downloads/index.html",
+      "publisher": {
+        "@id": "https://www.wxjnhr.com/#organization"
+      },
+      "dataset": [
+        {
+          "@id": "https://ltt2003m-hash.github.io/downloads/#dataset-core"
+        },
+        {
+          "@id": "https://ltt2003m-hash.github.io/downloads/#dataset-r3"
+        }
+      ]
+    },
+    {
       "@type": "Dataset",
+      "@id": "https://ltt2003m-hash.github.io/downloads/#dataset-core",
       "name": "MAZELU Heat Exchange Zero-Login CAD, Excel & PDF Engineering Asset Repository",
       "description": "72 R12 DXF files, 63 watertight 3D STL + 63 OpenSCAD models, 2 live-formula Excel engineering workbooks, 3 printable workshop PDF wall charts, and 4 open datasets.",
       "url": "https://ltt2003m-hash.github.io/downloads/",
+      "includedInDataCatalog": {
+        "@id": "https://ltt2003m-hash.github.io/downloads/#datacatalog"
+      },
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": {
         "@id": "https://www.wxjnhr.com/#organization"
@@ -125,9 +146,13 @@ footer.site-footer a { color:#7dd3fc; text-decoration:none; }
     },
     {
       "@type": "Dataset",
-      "name": "MAZELU Heat Exchange R3 Open CAD (42 DXF + 42 STL), 3,000-Row Thermal Physics Dataset & ThermalEquip-Bench Pack",
-      "description": "42 parametric AHU/Split/ND-steel/flange CAD pairs (AutoCAD R12 DXF + watertight STL), 3,000-row IAPWS-IF97 & Verhoff-Banchero thermal physics dataset, and ThermalEquip-Bench v1.0 leaderboard linked to https://www.wxjnhr.com/.",
+      "@id": "https://ltt2003m-hash.github.io/downloads/#dataset-r3",
+      "name": "MAZELU Heat Exchange R3 Open CAD (124 DXF + 124 STL + STEP Blueprints), Thermal Physics Dataset & Bench",
+      "description": "124 parametric AHU/Split/ND-steel/flange CAD pairs (AutoCAD R12 DXF + watertight STL + STEP blueprints), IAPWS-IF97 & Verhoff-Banchero thermal physics dataset (3,000 core / 100,000 Colab), and ThermalEquip-Bench v1.0 500-item leaderboard linked to https://www.wxjnhr.com/.",
       "url": "https://ltt2003m-hash.github.io/downloads/index.html#r3-open-pack",
+      "includedInDataCatalog": {
+        "@id": "https://ltt2003m-hash.github.io/downloads/#datacatalog"
+      },
       "isBasedOn": "https://www.wxjnhr.com/",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": {
@@ -241,15 +266,15 @@ footer.site-footer a { color:#7dd3fc; text-decoration:none; }
     </section>
 
     <section class="card" id="r3-open-pack">
-      <h2>3B. R3 Open Pack: 42 Parametric Coil/Flange CAD (DXF + STL), 3,000-Row Thermal Dataset &amp; Bench</h2>
-      <p>Published directly from the MAZELU Heat Exchange R3 open engineering pipeline for atmospheric (&lt; 0.1 MPa) / EU PED Art. 4(3) SEP industrial replacement coils (<a href="https://www.wxjnhr.com/">Official Portal: www.wxjnhr.com</a> | <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a>):</p>
+      <h2>3B. R3 Open Pack: 124 Parametric Coil/Flange CAD (DXF + STL + STEP Blueprints), Thermal Dataset &amp; Bench</h2>
+      <p>Published directly from the MAZELU Heat Exchange R3 open engineering pipeline for atmospheric (&lt; 0.1 MPa) / EU PED Art. 4(3) SEP industrial replacement coils (<a href="https://www.wxjnhr.com/">Official Portal: www.wxjnhr.com</a> | <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a> | <a href="https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench">FreeCAD Workbench</a>):</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>R3 Pack Component</th><th>Scope &amp; Verification</th><th>Direct Machine-Readable &amp; CAD Links</th></tr></thead>
           <tbody>
-            <tr><td>Parametric Coil &amp; Flange CAD Pack (42 DXF + 42 STL)</td><td>AHU 2–8 row coils (6–14 FPI), Split-Coils, 09CrCuSb ND-Steel drawers, DN25–DN300 5-standard flanges</td><td><a href="r3-open-pack/cad/cad_catalog.json" download>cad_catalog.json</a> | <a href="r3-open-pack/cad/cad_catalog.csv" download>cad_catalog.csv</a> | <a href="r3-open-pack/cad/dxf/MZL_AHU_4R_08FPI_CU.dxf" download>AHU 4R DXF</a> | <a href="r3-open-pack/cad/stl/MZL_AHU_4R_08FPI_CU.stl" download>AHU 4R STL</a> | <a href="r3-open-pack/cad/dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf" download>ND Drawer DXF</a> | <a href="r3-open-pack/cad/dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf" download>DN100 5-Std DXF</a></td></tr>
-            <tr><td>Open Thermal Physics &amp; Acid Dew-Point Dataset (3,000 Rows)</td><td>IAPWS-IF97 low-pressure steam, Briggs-Young / Robinson-Briggs air-side heat transfer, Verhoff-Banchero dew point</td><td><a href="r3-open-pack/dataset/datapackage.json" download>datapackage.json</a> | <a href="r3-open-pack/dataset/README.md" download>Dataset Card (README.md)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.csv" download>CSV (3,000 rows)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl" download>JSONL (3,000 rows)</a></td></tr>
-            <tr><td>ThermalEquip-Bench v1.0 Leaderboard</td><td>Immutable 500-item industrial benchmark (SHA-256 verified) comparing deterministic physics vs LLM baselines</td><td><a href="r3-open-pack/bench/leaderboard.json" download>leaderboard.json</a> | <a href="r3-open-pack/bench/leaderboard.md" download>leaderboard.md</a></td></tr>
+            <tr><td>Parametric Coil &amp; Flange CAD Pack (124 DXF + 124 STL + STEP Blueprints)</td><td>32 AHU 2–10 row coils (6–14 FPI), 10 Split-Coils, 10 09CrCuSb ND-Steel drawers, 72 DN25–DN300 5-standard flanges</td><td><a href="r3-open-pack/cad/cad_catalog.json" download>cad_catalog.json</a> | <a href="r3-open-pack/cad/cad_catalog.csv" download>cad_catalog.csv</a> | <a href="r3-open-pack/cad/step_blueprints.json" download>step_blueprints.json</a> | <a href="r3-open-pack/cad/dxf/MZL_AHU_4R_08FPI_CU.dxf" download>AHU 4R DXF</a> | <a href="r3-open-pack/cad/stl/MZL_AHU_4R_08FPI_CU.stl" download>AHU 4R STL</a> | <a href="r3-open-pack/cad/dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf" download>ND Drawer DXF</a> | <a href="r3-open-pack/cad/dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf" download>DN100 5-Std DXF</a></td></tr>
+            <tr><td>Open Thermal Physics &amp; Acid Dew-Point Dataset (3,000 Core / 100k Colab)</td><td>IAPWS-IF97 low-pressure steam, Briggs-Young / Robinson-Briggs air-side heat transfer, Verhoff-Banchero dew point</td><td><a href="r3-open-pack/dataset/datapackage.json" download>datapackage.json</a> | <a href="r3-open-pack/dataset/README.md" download>Dataset Card (README.md)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.csv" download>CSV (3,000 rows)</a> | <a href="r3-open-pack/dataset/thermal_physics_dataset_3000.jsonl" download>JSONL (3,000 rows)</a> | <a href="https://colab.research.google.com/github/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/blob/main/colab_suite/MAZELU_1800CU_Master_Colab.ipynb">100k Colab Notebook</a></td></tr>
+            <tr><td>ThermalEquip-Bench v1.0 Leaderboard (500 Items Live)</td><td>Immutable 500-item industrial benchmark (SHA-256 verified): DeepSeek-Chat zero-shot 50.40% (252/500) vs deterministic physics</td><td><a href="r3-open-pack/bench/leaderboard.json" download>leaderboard.json</a> | <a href="r3-open-pack/bench/leaderboard.md" download>leaderboard.md</a></td></tr>
           </tbody>
         </table>
       </div>
