@@ -27,7 +27,7 @@
     },
     {
       "name": "mazelu-thermal-engineering-remote-mcp",
-      "status": "planned_pending_cf_token",
+      "status": "active",
       "primary": false,
       "transport": "streamable-http",
       "endpoint_url": "https://mcp.wxjnhr.com/mcp",
