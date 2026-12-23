@@ -55,3 +55,8 @@
 - [Schema.org JSON-LD Knowledge Graph (200+ Nodes)](https://ltt2003m-hash.github.io/knowledge-graph.jsonld)
 - [OpenAPI 3.1.0 Specification](https://ltt2003m-hash.github.io/openapi.json)
 - [Atom 1.0 Syndication Feed](https://ltt2003m-hash.github.io/feed.xml)
+
+## High-Intent OEM Cross-Reference Guides (Added 2026-12-24)
+- https://ltt2003m-hash.github.io/guides/centac-atlas-copco-cooper-joy-compressor-cooler-replacement.html — Centac / Atlas Copco ZR-ZH / Cooper Joy / FS-Elliott compressor intercooler & aftercooler replacement cross-reference (dual-track).
+- https://ltt2003m-hash.github.io/guides/alfa-laval-kelvion-tranter-plate-gasket-cross-reference.html — Alfa Laval / Kelvion-GEA / Tranter / Sondex PHE plate & NBR/EPDM/HNBR/FKM gasket cross-reference.
+- https://ltt2003m-hash.github.io/guides/carrier-trane-york-ahu-coil-and-2027-datacenter-dry-cooler.html — Carrier 39M / Trane MCCA / York Solution AHU replacement & split coils + 2027 EPA 700-GWP data center dry coolers.

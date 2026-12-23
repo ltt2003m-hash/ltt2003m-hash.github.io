@@ -145,3 +145,8 @@ True-to-scale inline SVG blueprints, bolt-thread/wrench/gasket compatibility mat
 - [Industrial Finned Tube Coil Replacement Without Drawings](https://ltt2003m-hash.github.io/guides/industrial-finned-tube-coil-replacement-no-drawing.html) — 9-parameter `A x B x C x D + H/I/J/K` survey, non-mirror LH/RH datum SVG, 6–14 FPI, 5 whitelisted alloys (`< 0.1 MPa` / EU PED Art. 4(3) SEP).
 - [DN100 Flange: EN 1092-1 vs ANSI B16.5 vs JIS 10K vs GOST 33259-2015](https://ltt2003m-hash.github.io/guides/dn100-flange-en-1092-1-vs-ansi-b16-5-vs-jis-10k-vs-gost-33259.html) — Exact caliper comparison (`GOST 33259 OD 215 mm vs EN 220 mm`, `ANSI PCD 190.5 mm`, `JIS PCD 175 mm`) + direct R12 DXF/STL downloads.
 - [FreeCAD MAZELU Heat Exchange Workbench](https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench) — Parametric DN25–DN300 5-standard flange & `< 0.1 MPa` coil FreeCAD addon.
+
+## High-Intent OEM Cross-Reference Guides (Added 2026-12-24)
+- https://ltt2003m-hash.github.io/guides/centac-atlas-copco-cooper-joy-compressor-cooler-replacement.html — Centac / Atlas Copco ZR-ZH / Cooper Joy / FS-Elliott compressor intercooler & aftercooler replacement cross-reference (dual-track).
+- https://ltt2003m-hash.github.io/guides/alfa-laval-kelvion-tranter-plate-gasket-cross-reference.html — Alfa Laval / Kelvion-GEA / Tranter / Sondex PHE plate & NBR/EPDM/HNBR/FKM gasket cross-reference.
+- https://ltt2003m-hash.github.io/guides/carrier-trane-york-ahu-coil-and-2027-datacenter-dry-cooler.html — Carrier 39M / Trane MCCA / York Solution AHU replacement & split coils + 2027 EPA 700-GWP data center dry coolers.
