@@ -528,6 +528,7 @@ def render_page(
     </div>
   </footer>
   {extra_script}
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

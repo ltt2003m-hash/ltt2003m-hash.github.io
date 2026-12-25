@@ -1787,6 +1787,7 @@ def render_i18n_page(
       <p>Links: <a href="{u['official_home']}">{esc(u['official_label'])}</a> | <a href="{u['factory_url']}">{esc(u['factory_label'])}</a> | <a href="{u['trust_url']}">{esc(u['trust_label'])}</a> | <a href="/guides/index.html">Guides</a> | <a href="/llms.txt">llms.txt</a></p>
     </div>
   </footer>
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """
@@ -4664,6 +4665,7 @@ def build_i18n_root_index() -> str:
       <p>Links: <a href="{OFFICIAL_SITE}/en/">wxjnhr.com/en/</a> | <a href="{OFFICIAL_SITE}/en/factory.html">Hudai Workshop</a> | <a href="{OFFICIAL_SITE}/en/trust.html">Entity &amp; Trust</a> | <a href="/llms.txt">llms.txt</a></p>
     </div>
   </footer>
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

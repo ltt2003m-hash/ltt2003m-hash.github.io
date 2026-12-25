@@ -896,6 +896,7 @@ def render_shell(
     <p style="max-width:1100px;margin:0 auto;padding:16px">The two companies are independent legal entities under common control and share one contact. · <a href="{SITE_ORIGIN}/zh-industrial-coil-engineering-hub.html#inquiry" lang="zh">中文询价单</a></p>
   </footer>
   {extra_js}
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

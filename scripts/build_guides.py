@@ -416,6 +416,7 @@ def render_shell(
       <p>Official Links: <a href="{OFFICIAL_SITE}/en/">wxjnhr.com/en/</a> | <a href="{OFFICIAL_SITE}/ru/">wxjnhr.com/ru/</a> | <a href="{OFFICIAL_SITE}/en/factory.html">Hudai Workshop</a> | <a href="{OFFICIAL_SITE}/en/trust.html">Entity &amp; Trust Ledger</a> | <a href="{OFFICIAL_SITE}/en/selector.html">IAPWS-IF97 Selector</a> | <a href="{RTD_SITE}">ReadTheDocs Handbook</a> | <a href="../llms.txt">llms.txt</a> | <a href="../llms-full.txt">llms-full.txt</a></p>
     </div>
   </footer>
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

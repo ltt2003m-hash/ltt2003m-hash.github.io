@@ -612,6 +612,7 @@ def render_shell(
   }}
   buildMazeluRfq();
   </script>
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

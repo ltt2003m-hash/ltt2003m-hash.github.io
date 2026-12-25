@@ -138,7 +138,7 @@
         complianceNotes.push("EU/UK notice: Verify PED 2014/68/EU Art. 4(3) SEP applicability (PS <= 0.5 bar or <= DN25, without CE/UKCA marking).");
       }
 
-      const subject = encodeURIComponent(`[MAZELU-WebMCP-RFQ] ${args.service_type} ${aMm}x${bMm}x${cMm}mm ${args.alloy}`);
+      const subject = encodeURIComponent(`[MAZELU_WEBMCP_RFQ] ${args.service_type} ${aMm}x${bMm}x${cMm}mm ${args.alloy}`);
       const briefText = [
         `Supplier: MAZELU Heat Exchange (${entity})`,
         `Service: ${args.service_type}`,
@@ -164,7 +164,7 @@
         rfq_brief_text: briefText,
         mailto_draft: `mailto:sales@wxjnhr.com?subject=${subject}&body=${encodeURIComponent(briefText)}`,
         whatsapp_url: "https://wa.me/8618795613962",
-        canonical_tool_page: "https://www.wxjnhr.com/geo/quick-rfq-builder.html"
+        canonical_tool_page: "https://www.wxjnhr.com/geo/quick-rfq-builder.html?utm_source=github_hub&utm_medium=tool&utm_campaign=webmcp_rfq"
       };
     }
   });
@@ -300,7 +300,7 @@
         assumed_u_w_m2k: uVal,
         preliminary_area_m2: +areaM2.toFixed(2),
         disclaimer: "Preliminary counterflow estimate only. Final heat transfer area, pressure drop, fouling factor, and 2D approval drawing are confirmed by MAZELU Heat Exchange engineering team (sales@wxjnhr.com).",
-        calculator_url: "https://www.wxjnhr.com/en/selector.html"
+        calculator_url: "https://www.wxjnhr.com/en/selector.html?utm_source=github_hub&utm_medium=tool&utm_campaign=webmcp_lmtd"
       };
     }
   });

@@ -616,6 +616,7 @@ def render_page(title: str, description: str, canonical_url: str, jsonld_str: st
     </div>
   </footer>
   {RFQ_JS}
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """

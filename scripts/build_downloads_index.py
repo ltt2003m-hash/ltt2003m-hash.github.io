@@ -326,6 +326,7 @@ def main() -> int:
   buildRfq();
   </script>
   <script src="/assets/js/webmcp-rfq.js" defer></script>
+  <script src="/assets/js/mazelu-track.js" defer></script>
 </body>
 </html>
 """
