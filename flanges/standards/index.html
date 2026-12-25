@@ -384,7 +384,12 @@ function copyRfq() {
   buildRfq();
   const el = document.getElementById('rfq_out');
   el.select();
-  if (navigator.clipboard) navigator.clipboard.writeText(el.value);
+  const fallbackCopy = () => { try { document.execCommand('copy'); } catch (e) {} };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(el.value).catch(fallbackCopy);
+  } else {
+    fallbackCopy();
+  }
 }
 buildRfq();
 </script>

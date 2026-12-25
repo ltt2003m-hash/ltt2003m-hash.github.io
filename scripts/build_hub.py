@@ -88,7 +88,7 @@ for row in FLANGE_SPEC_BY_DN:
         },
         {
             "dn": f"DN{dn}", "dn_mm": dn, "nps_inch": nps, "standard": "EN 1092-1", "pressure_class": "PN16",
-            "region": "Europe / UK / Ukraine", "od_mm": en_od, "pcd_mm": en_pcd, "bolt_count": en_n, "bolt_hole_mm": en_h,
+            "region": "Europe / UK / Ukraine", "od_mm": en_od, "pcd_mm": en_pcd, "bolt_count": 8 if dn == 65 else en_n, "bolt_hole_mm": en_h,
             "notes": ("Modern EN 1092-1 DN65 PN16 specifies 8 holes (older 4 holes); verify hole count. " + note) if dn == 65 else note
         },
         {

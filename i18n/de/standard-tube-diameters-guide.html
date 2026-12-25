@@ -508,7 +508,12 @@ footer.site-footer a:hover { text-decoration: underline; }
         genRfqSpec();
         var el = document.getElementById('rfq-out');
         el.select();
-        try { navigator.clipboard.writeText(el.value); } catch (e) { document.execCommand('copy'); }
+        var fallbackCopy = function() { try { document.execCommand('copy'); } catch (e) {} };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(el.value).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
         alert("In Zwischenablage kopiert.");
       }
       genRfqSpec();

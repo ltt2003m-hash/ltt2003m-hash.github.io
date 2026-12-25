@@ -225,7 +225,7 @@ footer.site-footer a { color: #7dd3fc; }
         document.getElementById('sol-wa').href = "https://wa.me/8618795613962?text=" + enc;
         document.getElementById('sol-mail').href = "mailto:sales@wxjnhr.com?subject=Technical%20RFQ&body=" + enc;
       }
-      function copySolRfq() { buildSolRfq(); var e = document.getElementById('sol-out'); e.select(); try { navigator.clipboard.writeText(e.value); } catch(x) {} }
+      function copySolRfq() { buildSolRfq(); var e = document.getElementById('sol-out'); e.select(); var fb = function() { try { document.execCommand('copy'); } catch(x) {} }; if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(e.value).catch(fb); } else { fb(); } }
       buildSolRfq();
       </script>
     </section>

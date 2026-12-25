@@ -1647,7 +1647,12 @@ def build_rfq_widget(lang: str, default_eq: str, default_mat: str, default_proc:
         genRfqSpec();
         var el = document.getElementById('rfq-out');
         el.select();
-        try {{ navigator.clipboard.writeText(el.value); }} catch (e) {{ document.execCommand('copy'); }}
+        var fallbackCopy = function() {{ try {{ document.execCommand('copy'); }} catch (e) {{}} }};
+        if (navigator.clipboard && navigator.clipboard.writeText) {{
+          navigator.clipboard.writeText(el.value).catch(fallbackCopy);
+        }} else {{
+          fallbackCopy();
+        }}
         alert({json.dumps(r["copied"], ensure_ascii=False)});
       }}
       genRfqSpec();

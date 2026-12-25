@@ -603,8 +603,11 @@ def render_shell(
     buildMazeluRfq();
     var el = document.getElementById('rfq-output');
     el.select();
+    var fallbackCopy = function() {{ try {{ document.execCommand('copy'); }} catch (e) {{}} }};
     if (navigator.clipboard && navigator.clipboard.writeText) {{
-      navigator.clipboard.writeText(el.value);
+      navigator.clipboard.writeText(el.value).catch(fallbackCopy);
+    }} else {{
+      fallbackCopy();
     }}
   }}
   buildMazeluRfq();

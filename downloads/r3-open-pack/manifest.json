@@ -13,7 +13,7 @@
     "track_b_dataset_rows": 3000,
     "track_c_bench_sha256": "16ea200a2729905b25b55f8a3f48c1917dd421dc097c44247556d79e6a9364fa",
     "track_c_sample_size": 500,
-    "total_output_files": 264
+    "total_output_files": 260
   },
   "files": [
     {
@@ -1315,26 +1315,6 @@
       "relative_path": "dataset/thermal_physics_dataset_3000.jsonl",
       "bytes": 2389192,
       "sha256": "5e73540e0c50c9d2b6b8bafd702e1799fdccda4c83648d97ffc42807ddf750ba"
-    },
-    {
-      "relative_path": "dataset_100k/datapackage.json",
-      "bytes": 1034,
-      "sha256": "4b7bf9d0dd24ec64c759eb76b2dcb7b98db2b8a18d606e69000da8d7ff7f5e01"
-    },
-    {
-      "relative_path": "dataset_100k/README.md",
-      "bytes": 1895,
-      "sha256": "f73e0addf0b116e142b2aa08523dcce7a6e7ae0b2af8d5e4999f4ba5939dfba5"
-    },
-    {
-      "relative_path": "dataset_100k/thermal_physics_dataset_100000.csv",
-      "bytes": 25065037,
-      "sha256": "f97e7f02075e5915055321be492aa393cf941f20c4d6aa418b0943a5e99e9d74"
-    },
-    {
-      "relative_path": "dataset_100k/thermal_physics_dataset_100000.jsonl",
-      "bytes": 79864609,
-      "sha256": "eb9c3084f77c9dc0def022ae9ac962ad7ee9f13cf2de1dc96f69b4f298850c1f"
     }
   ]
 }
