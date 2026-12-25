@@ -43,638 +43,638 @@
     },
     {
       "relative_path": "cad/cad_catalog.csv",
-      "bytes": 31043,
-      "sha256": "2fcfa9099db1d1136fde9a9987212feb5a0ab50ad50ae2cdbd9f4200c3f02ce0"
+      "bytes": 31074,
+      "sha256": "28893868514e403c040d64ba260efe2869960b1dd4035121f27864f17d62b016"
     },
     {
       "relative_path": "cad/cad_catalog.json",
-      "bytes": 117645,
-      "sha256": "61095663bc1f240b14d48eb5f688e8886a14ed48274de08ba5fcee0dbe24913a"
+      "bytes": 117676,
+      "sha256": "fbc96e50fab60a446cde947d3974009409eaf2d71beeb9653793d6531bab7198"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_10R_06FPI_304.dxf",
-      "bytes": 23391,
-      "sha256": "eebef9e8588e7f0de0c939e930064f9bdc352ab0138a3c2e0bddaf8850d37786"
+      "bytes": 24046,
+      "sha256": "5a0c173df6eca92d1879508002dcfa009d0630631900448b2230c95bb5c6dd0c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_10R_08FPI_CU.dxf",
-      "bytes": 22004,
-      "sha256": "e6bd805130032a2f139428c4dada5ccd9676dcb3379db30b985e24e943e6c979"
+      "bytes": 22659,
+      "sha256": "ecf95f3fc7377a8057ec632c73fc5c867b525c49e927417550f1270fb6c0e586"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_06FPI_20CS.dxf",
-      "bytes": 3013,
-      "sha256": "fbd0d4070907a26b2c55cb8a35ede71d317a169c9d599d35b74030e2059eee7a"
+      "bytes": 3668,
+      "sha256": "15cf4ff4a238dcc7157e7dbb6be45a26e2d3051db4305d3c2a8fd82bf535b62c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_06FPI_CU.dxf",
-      "bytes": 2865,
-      "sha256": "92b2f6659361bc904af599682799d45ddbc0b03a24ecdc25b6dcfa86d919eff6"
+      "bytes": 3520,
+      "sha256": "d012620bda256ac092fbb4b4223207acd72a505fa68ebc337a67b869e16d6bc6"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_08FPI_316L.dxf",
-      "bytes": 3560,
-      "sha256": "60adc3b1e5cc9e012e80afc51d3dbb8d5bd5f84bad51585c505bf26bccd2456c"
+      "bytes": 4215,
+      "sha256": "04854371bed3a7d4ae5a626ffc1777d4a3a0e858753c093054aa2dbb88f5e01d"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_08FPI_CU.dxf",
-      "bytes": 3149,
-      "sha256": "b5fd6d7f2d857dc49c8cc187d04c36d8effbafe89bf6ad312d506c154697b435"
+      "bytes": 3804,
+      "sha256": "8cac996e942573031d87de802712c03955ef47aa3263fa34fa55f5b8093783e2"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_10FPI_304.dxf",
-      "bytes": 3147,
-      "sha256": "fda798622fbaf095877836cab407acefd881f76e285b372631edb84dfe524db7"
+      "bytes": 3802,
+      "sha256": "6608c0ab36937757f20a8883fee32f61155ebbcda11cbe9da127f8c93ba4ae02"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_10FPI_CU.dxf",
-      "bytes": 2722,
-      "sha256": "fba9248a81817089b5626b4a6ea2fae77f7b906c3d6c0062324ca89ff62bbc7c"
+      "bytes": 3377,
+      "sha256": "e3f7fdc63f092665fcacc2fca425ec7ab2dc3055680aa25919fdecaa2d3766c4"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_12FPI_316L.dxf",
-      "bytes": 3561,
-      "sha256": "8f286cc07021aab092a02198b43f0648bb5f802ef59c32c061a2c60b5ddb2fd8"
+      "bytes": 4216,
+      "sha256": "c8dd47819b596f8dda5026f3e652252e384197a21ac489f783827364868dddb3"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_2R_14FPI_CU.dxf",
-      "bytes": 2866,
-      "sha256": "0787773278ef6619a0eedbb814d9df9f57848afad1224ef8ea5bdd8d7934e537"
+      "bytes": 3521,
+      "sha256": "339617a4a05d200ddc70fbcdd0456f4c9e765bef49ea13d0b412996b55b42ee2"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_06FPI_20CS.dxf",
-      "bytes": 5095,
-      "sha256": "ecebbc026fe3d8c84cf207d68d334a45d8cd711a269e962b895b5aa164add1cb"
+      "bytes": 5750,
+      "sha256": "82a52fbfefd630e8d48fcf957d40ed80d3a2cdbb13b42f7c0b7012b5636e5c0a"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_06FPI_304.dxf",
-      "bytes": 5908,
-      "sha256": "4f543e44fa942ef30059edd9d7b21446dc577fc967603919fd5979d12dce4335"
+      "bytes": 6563,
+      "sha256": "f645c330a97f172d96e8c5f0379100e3bf1626cca9a0dc1ad5872de0e638958f"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_08FPI_20CS.dxf",
-      "bytes": 7031,
-      "sha256": "228074bd159071a0007765feb3445daf607f46c0aa8adb5c01ff9ab1f3b63c94"
+      "bytes": 7686,
+      "sha256": "463b5942586b2a7fa3a2b8b48c519d92f1d78dc8c5c156de8085eeb7129e372c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_08FPI_CU.dxf",
-      "bytes": 6199,
-      "sha256": "fa2048b0c729b50c0ecb0f062c59f78dd0335119f73cba4b9f157829835dd2f7"
+      "bytes": 6854,
+      "sha256": "a1599ae47dd7ee57cb7c67321ddf96a446c46c5a6691c0eb3c98dec1a84c4c2c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_10FPI_304.dxf",
-      "bytes": 6745,
-      "sha256": "46d9e4813b260a5f30a01d6bd3cfb4540d5dbe434868e073ea86890d445806bc"
+      "bytes": 7400,
+      "sha256": "ee8bbdaf89549c47287d8d72fab43fbd786ddd461108d6539bc93d658f6956d4"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_12FPI_316L.dxf",
-      "bytes": 7311,
-      "sha256": "71af8dff1377fb1c8016c92f51ea532715e20b3087499d7dda3134abae0ea0ec"
+      "bytes": 7966,
+      "sha256": "1abd7c98ae2312d6b4a4bd1a5affc75fcc5640a7505d66715ba1b0180b19e2bb"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_12FPI_CU.dxf",
-      "bytes": 5636,
-      "sha256": "2b51fa4499b0ee6d232418230a8db1eec2942cad8b8fcf43b31ea6dc77f053f3"
+      "bytes": 6291,
+      "sha256": "fca7bdd070182bee953c8c792fc7e078b4c10a72dffa160b3912c09d1ac35d4e"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_4R_14FPI_CU.dxf",
-      "bytes": 5088,
-      "sha256": "97673d5876c0fb932c0822ea3a191c55b37f0ba508ad67ad9f3cca7904d4c874"
+      "bytes": 5743,
+      "sha256": "bcd21e3072f89539d2f20aa819fd39849df0fce4a39ba8e8a3b17ec537acede9"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_06FPI_20CS.dxf",
-      "bytes": 10501,
-      "sha256": "6cd7e01d125572c669a26982e69705a31d6abdad189855074b7ce600bd1bad25"
+      "bytes": 11156,
+      "sha256": "8f6df3d79e7844f014f60c68a8447f5b399a8719594db8ea096886a763108ff4"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_08FPI_316L.dxf",
-      "bytes": 10360,
-      "sha256": "4b7522600c210b12559c2923bda8849a34cdffe7a3fac98585554648ccd7d7dc"
+      "bytes": 11015,
+      "sha256": "e11141d55a693ee7924ff870559663549e78d0e2160b7848c4cb8afc79487984"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_08FPI_CU.dxf",
-      "bytes": 9929,
-      "sha256": "a86b330cd33d77d55f202d5a50a3d49d26fb38bf93e0081108aa6cf7d4ccca47"
+      "bytes": 10584,
+      "sha256": "95f4bbbda46ca5bc631a78306b58f6acfd1a81306abf8694c526dea3e4d282d7"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_10FPI_304.dxf",
-      "bytes": 10359,
-      "sha256": "92d4617edbb23e20c45f6a4aeabc0d8e70f7b22f5a2a090c2058d7007686947e"
+      "bytes": 11014,
+      "sha256": "8c5975c547fdc622d0e3183a6fcfdb0fefb73590c6efa857c3949dde652c8424"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_10FPI_CU.dxf",
-      "bytes": 8694,
-      "sha256": "0894e95dbc673cc2ef018994288659efc84c8b9f160601e049cc332dc493b67c"
+      "bytes": 9349,
+      "sha256": "fb718c3b70fed0ae54b023a80d2c0f1093e83ca055231f4013dbc00b3ebba773"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_12FPI_304.dxf",
-      "bytes": 9513,
-      "sha256": "6aca6a86348209292464b001ec95779a9442dba0941f2c35c8cbe0e071ab493a"
+      "bytes": 10168,
+      "sha256": "8cc0e8a732881609999d6bf7efe2a1d146252caf822c93e1fdee50fb3e04601c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_12FPI_316L.dxf",
-      "bytes": 11598,
-      "sha256": "31b07bed01ebe387e403017cef72ace30f5ddd3cebe86f35808a7a6b2e303b3e"
+      "bytes": 12253,
+      "sha256": "0c75fbabc7022e3f6d8ea92831ca4a1d68788922b47cf3f42d8cc1fa746ccd4c"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_6R_14FPI_CU.dxf",
-      "bytes": 9516,
-      "sha256": "34f411a2217b79d1e2e588fddb6ff0588186aec3840319f7c51e33dce9b78449"
+      "bytes": 10171,
+      "sha256": "c2f13d0e183d0183a410dfe4a495a088d81433e83ecde2d88c5553e2491a8c7f"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_06FPI_20CS.dxf",
-      "bytes": 14140,
-      "sha256": "eb36a3218c0959af0e27c6d97440bfd5b75ada96332644c73915ee4c681b1487"
+      "bytes": 14795,
+      "sha256": "499b91aa581a7c424a3e30c6e6bf5fe53978085805872d7a8d588cfb4be64f50"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_08FPI_304.dxf",
-      "bytes": 16729,
-      "sha256": "3f59ec327d2772c9bd48e1ca08bc73aeff2c6f6fb5774314c49b5f1c7b302148"
+      "bytes": 17384,
+      "sha256": "d239f3bc5b1b2d884b751405dfc6d7f10252370bc1d56cc3868016b875f4af3d"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_08FPI_316L.dxf",
-      "bytes": 15619,
-      "sha256": "0797c2434824d28ba043c27d816ffc5e77c1ffad195ddc74af9c152d753222e8"
+      "bytes": 16274,
+      "sha256": "bd45c2344194984afc965b2aa3ffb75c9b46c9403e30f14ca382bf45ba868dbb"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_10FPI_316L.dxf",
-      "bytes": 17844,
-      "sha256": "9941a8d13c332e11c59568bc4ef1a3615bc89c21294434c483d41c79ba099396"
+      "bytes": 18499,
+      "sha256": "e958ddc65f0525ffa20f54f0e69089d1c8b8bc8624cd6ab9261ab5d9886eb9c8"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_12FPI_CU.dxf",
-      "bytes": 15061,
-      "sha256": "2e1b4753025f7df4da41ea8bbf6cddbd849f994ea10a577d4cd279071430ea0e"
+      "bytes": 15716,
+      "sha256": "4867a5722b405f98b1c472d4ff0b3c3c19ebddefd477c86a9c1c6387729143dc"
     },
     {
       "relative_path": "cad/dxf/MZL_AHU_8R_14FPI_CU.dxf",
-      "bytes": 14508,
-      "sha256": "b7b63dcfdf7b6da805b6fffb9d4341c564f16f9b8a3f47ca0918fe2869660e97"
+      "bytes": 15163,
+      "sha256": "d5ce1ee56b4ee2e1b34474f38e85d71e85c0ae0b7c67e26324b65a85e9225594"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_ALL5_OVERLAY.dxf",
-      "bytes": 4105,
-      "sha256": "dc25fed1eefdbbf0e10488f9dccc4297e70014e2105eb89fc40b4d15fcbb03ea"
+      "bytes": 5360,
+      "sha256": "bb25913d0c8fd038708edc880ef737ca30ae6dfe8ce1a204f7958353469082e3"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_ANSI.dxf",
-      "bytes": 1239,
-      "sha256": "7c17f286c96cf2ac3160c7ee2f63b5b2b4de71678381d6e555ebdd8a6ecf6057"
+      "bytes": 1916,
+      "sha256": "57a9dcd4d93585afa38b2115701f231bf7caceb58a687532d3c015db4223ad54"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_EN.dxf",
-      "bytes": 1198,
-      "sha256": "9d5a3e2b12eae1047a20fe3457d0ce80efda4185da0399e9d31125f116253a9d"
+      "bytes": 1866,
+      "sha256": "452127d1f76d7642a18061aeffaf60cd5c35bd99957c66a41b34c280ca24127b"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_GOST.dxf",
-      "bytes": 1232,
-      "sha256": "78b6abc48003bb883d3d354346228fe51ced5d27c78047adb1e1b89064e3793b"
+      "bytes": 1906,
+      "sha256": "b099159e528731d617d1c172a232b092691b7930dd6a36d4feee32fcde783c4a"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_HG.dxf",
-      "bytes": 1204,
-      "sha256": "d46280daa1d5e39bdbc2f661ff6ec7ca2d31d5848b9861033383d1cb9a35dba4"
+      "bytes": 1872,
+      "sha256": "206ce9e283f2de589da1e68e31af7a7a54faa4aaaf8a8be6385d19ff53a8649c"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN100_JIS.dxf",
-      "bytes": 1207,
-      "sha256": "0d92d1ce346f7927e4693081dd248fc46c3ec5636b9928855dba3c00052e7f8a"
+      "bytes": 1878,
+      "sha256": "4004844640ad0879adbba21ac9f5c79adeb4e9f5d1ef5a9e348d79744f1b0844"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_ALL5_OVERLAY.dxf",
-      "bytes": 4126,
-      "sha256": "3ed3d8ab915357431b2343554274ae4424e3cf20177ac74b336997598db40aaa"
+      "bytes": 5381,
+      "sha256": "ac2e762beb10182267f9f50fe8f0eee7715fa4ee78d00959e9d09752b28a77e0"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_ANSI.dxf",
-      "bytes": 1248,
-      "sha256": "0753d290aea7cca64d34764070a81dbd8739b1519d2755ba6fe99f555f70afa0"
+      "bytes": 1925,
+      "sha256": "b0df5be5f4a75faae9940e8f5ef0707f53e1bbe804d579ba1a23219ffa71ecbb"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_EN.dxf",
-      "bytes": 1199,
-      "sha256": "dfde8f2c12f0a847499da38fbdc804983a72796aa69cfd8d1313502a496e2d13"
+      "bytes": 1867,
+      "sha256": "e7ae6fd9084fceb30fcf00733b33c5b644c061940c8ee454c12a2e7f93033f00"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_GOST.dxf",
-      "bytes": 1233,
-      "sha256": "a1e91e3ec4e0f44b2339acf80c3f43f8d741b9974e81190d97382433ee9e679e"
+      "bytes": 1907,
+      "sha256": "3160cd1de3ca5840c97a50288db234bb5120288797a36f380597856d41bbe6ab"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_HG.dxf",
-      "bytes": 1205,
-      "sha256": "c7af2ed0a4720d64fcb9b03f3029d4809206076eb5518dd3222e01e32be980cb"
+      "bytes": 1873,
+      "sha256": "fb12e479576eae221f342d2a452339d0cce378c43af8c06fb0fd25d91746c696"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN125_JIS.dxf",
-      "bytes": 1216,
-      "sha256": "c30a7a63bdc3a35321ecb9eb2e01c4564d161a4b40d1fc425a8e59f8f5abc4e1"
+      "bytes": 1887,
+      "sha256": "a12ad4537e224bc830ecd042cd11e1e554ddb250c1b05c7fa71ba66854617c39"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_ALL5_OVERLAY.dxf",
-      "bytes": 4190,
-      "sha256": "e02ca4f85c4d3f64f9c82b2239cb3cf71e6d6c0e069a826c904d96773795f4eb"
+      "bytes": 5445,
+      "sha256": "a02d01f73fe36700655affb7b2276975c9ed8aaf06c7f7fbf747dc8b32139997"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_ANSI.dxf",
-      "bytes": 1256,
-      "sha256": "d2fb3188d4817f388dde59522de4d2c1829ad7d3e46dc14e74014b08bda99da1"
+      "bytes": 1933,
+      "sha256": "5318c9234ace3629549301205353b7a0599144a3ea7687b845fcff6b6102857b"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_EN.dxf",
-      "bytes": 1215,
-      "sha256": "eded7c8e1b87cc7fdbdef84e6d3caa99e0ae47d9bdfec9682b9f3673150c0806"
+      "bytes": 1883,
+      "sha256": "d79efc9bc3053db08729eb70c6a9b7cddadf1af3a819f1b3a68efece4d9aa0c7"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_GOST.dxf",
-      "bytes": 1249,
-      "sha256": "ece3b8197c8f6b90b8e413f149be84f2f026c83ec306f86c394c41916182e273"
+      "bytes": 1923,
+      "sha256": "f45aa1d5eec05fd79514a3df1d59aa4f2c91776142b8802339b9ed1fae5acdf4"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_HG.dxf",
-      "bytes": 1221,
-      "sha256": "a644aaf26936277e5a5584f68edb45d833431fb82194132964beac99e719137d"
+      "bytes": 1889,
+      "sha256": "da2d1e1930131511972c05f2db5d5d396d4f5fc2b7c4258656c3ad66953bda31"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN150_JIS.dxf",
-      "bytes": 1224,
-      "sha256": "ab0aa16bd3389e0fa7c6572193c209a77939f9caaac8b0032149d76d2684b6f7"
+      "bytes": 1895,
+      "sha256": "0b269f4055a18325f1347abfb8dfa61a4f6b655000ba5f6762faa579350af995"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_ALL5_OVERLAY.dxf",
-      "bytes": 5403,
-      "sha256": "438683b304fdc13842bbdfdbfd1bc625c05ce97f4499537fb2e7343143976abf"
+      "bytes": 6658,
+      "sha256": "b066b24ff54603d1d7db953570695c9bc0fd4f313a3a821ecf43c2c065b3c3ad"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_ANSI.dxf",
-      "bytes": 1257,
-      "sha256": "aa1566cf9a4434c91f79d23c8b79a11a837d9325cd90210797bab4216505c297"
+      "bytes": 1934,
+      "sha256": "e5360c59f14cb70bf24ba28c22807a9b4c142a2cbfb9130018a0bcacdf970f08"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_EN.dxf",
-      "bytes": 1516,
-      "sha256": "d4cac543b655404670a018866027b85b17bfb69fa08660b6b8adab68b0ea65f6"
+      "bytes": 2184,
+      "sha256": "25968a549da82836e9c79f8fa39723e1714474012d129bb94311783be097a57a"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_GOST.dxf",
-      "bytes": 1558,
-      "sha256": "97a2a1a8241bb7b3937394d0e7c0ec46e1fc6cbd06bbb9d0b8faefb555aaf9c5"
+      "bytes": 2232,
+      "sha256": "9fa40acb5546fcf9954266e62ed70f392eb598700821af72fe9b47d42efc2663"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_HG.dxf",
-      "bytes": 1522,
-      "sha256": "a48f8bd5c308e6f76a5e0daa3cc6e82ef9973dc6ebef668692abb222db093239"
+      "bytes": 2190,
+      "sha256": "373ff9d3a5744b3b0edd3fa109173017256e221c7223f6eac834fac2725c1dad"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN200_JIS.dxf",
-      "bytes": 1529,
-      "sha256": "71fa5e6d84c65a3a51bc1770694f0b49c2ae1cc144d2ba21a0d50909f7caadab"
+      "bytes": 2200,
+      "sha256": "054eb15e42512f5e77953b087f66a9b647ffb5fb5e9f3e01c78627341601cc2c"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_ALL5_OVERLAY.dxf",
-      "bytes": 5716,
-      "sha256": "92da804bd4196af8ef497a2905aaf5b87ea784d44d115ed51d04dd6936153d50"
+      "bytes": 6971,
+      "sha256": "fcbbe09570e22320d353953efe2be5cee21cba246f8e082520b76fcd8ff80ad8"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_ANSI.dxf",
-      "bytes": 1570,
-      "sha256": "e0738dc1c7a33deea77b37b6dcea82418d96fba9e0397a798b2fa54ebfe7a8e8"
+      "bytes": 2247,
+      "sha256": "5642755ea9458b29dca00aa7066afc3488addca7840c6264ff6001bfc22b4e91"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_EN.dxf",
-      "bytes": 1517,
-      "sha256": "05f1ab4cbe03b239d8ec49ef31abc0cdf5003d87d3431ad61050a9e549cb7b11"
+      "bytes": 2185,
+      "sha256": "b36d6e77e576d55504a4b99dd37e052d43c025e0247a2ef63f7d07e393c97145"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_GOST.dxf",
-      "bytes": 1559,
-      "sha256": "46bc6ece0777da9d1a3ce7b765a20bce2ba375ef66e3a4800a352e256c0a05d4"
+      "bytes": 2233,
+      "sha256": "86031db04ad339b8bd0737d5d8ebcf1210ba989e909e21c2f3e154ea2493a537"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_HG.dxf",
-      "bytes": 1523,
-      "sha256": "8fbc35123997765b66e08a193027dded0a3feddc4398314de66e75f18bdea494"
+      "bytes": 2191,
+      "sha256": "9eaeb668aa8d14723096196b5b3acdfa4538992bf36d2edb44383e094be5befe"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN250_JIS.dxf",
-      "bytes": 1530,
-      "sha256": "4e43b75218a3311fc53f0b738b78c259e89115bd27507abdea1330df4f82b7e9"
+      "bytes": 2201,
+      "sha256": "5879546cf9bb24a08cc1c712d344abd7cc27a555e4324faad2040255abf509cb"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_ALL5_OVERLAY.dxf",
-      "bytes": 2629,
-      "sha256": "9b1df14acc42842145f19cb57a2d55007910ddf448d242100770d7895fe097a8"
+      "bytes": 3880,
+      "sha256": "5554f368ffa6e2264504b407470292faa663f6f11e0d1154479863566997ef91"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_ANSI.dxf",
-      "bytes": 931,
-      "sha256": "b89ce47b748b3aae211c71c924b7be157818cf146db079a27ff58c94ae1d0202"
+      "bytes": 1604,
+      "sha256": "5190f7c6ef9ac6a30b9868404c3cb3af3593284bcd73cd6d89441e5183603f13"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_EN.dxf",
-      "bytes": 902,
-      "sha256": "a7cffc2cf92751bad10183641316ebe2aa427fee6f6f2dc1f4a7fd88e6322bbc"
+      "bytes": 1566,
+      "sha256": "f984296ab98244b71590480e792838ce7a562b5bbd65158f4a3f0913446a045c"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_GOST.dxf",
-      "bytes": 928,
-      "sha256": "c992509cd37af37983cd77689be4ab10d40586d646540511ea381a3aba76412e"
+      "bytes": 1598,
+      "sha256": "ec4e88fd33eb652f929ad05dcf5841be9f7c8a28f69e4e439f2fcf446894f45a"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_HG.dxf",
-      "bytes": 908,
-      "sha256": "591e131a4e815f826881a7e2bf4079ede97366b96aec1433fcedd7c8669aa2fb"
+      "bytes": 1572,
+      "sha256": "eb5e35a2ba0ee7d478fb837469b8b5e6222b9520618105c1bbded3c154bad926"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN25_JIS.dxf",
-      "bytes": 907,
-      "sha256": "8078cd82a6ea1b894e2f4f93a5ccbcde84b02b026ebf008ea3ab32154c88201e"
+      "bytes": 1574,
+      "sha256": "67ab6d40f76c93f655c832c57e03b66be0ebae4a6ae050118bc372e144daa1d1"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_ALL5_OVERLAY.dxf",
-      "bytes": 6020,
-      "sha256": "2ffbc39c430f3118d31d92ee295f96cb4d2dfa7129385839df433026f5cc9fc3"
+      "bytes": 7275,
+      "sha256": "3f2d040aef079894027977e7b0b846ec1a272104cc4bc5f4152cf535c0f6288c"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_ANSI.dxf",
-      "bytes": 1570,
-      "sha256": "2d40b142fc858c69b5dd59b5a28f7ef5f02e7bbc031f2a402d8713c2d5ef29fc"
+      "bytes": 2247,
+      "sha256": "c3034c56e2fd69e02bbf0c07ee2134081cd6fa5e167c8ce42c0e8dd6ae719eaf"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_EN.dxf",
-      "bytes": 1517,
-      "sha256": "1c069d68eb83e1458515b38f12c45c7819e6b7bf58cf36aa91e9348bb8f86d31"
+      "bytes": 2185,
+      "sha256": "b47ea8a2df4bc12d95f89bec8af3593aae10b95dff97fa05a763da1a14033dcc"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_GOST.dxf",
-      "bytes": 1559,
-      "sha256": "4cee69b1f48fee14d8277791318e4315b7e410fac33d7cb36a243a8e92a41b8c"
+      "bytes": 2233,
+      "sha256": "b04b082b72acb76f0a94705ceee58ec0c82e5af8439d5ce5aea93f6748ef3edc"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_HG.dxf",
-      "bytes": 1523,
-      "sha256": "7055511529f61cc612c5190dcf97534ca9b6287b7656f9f4c122ee9bdcc44a89"
+      "bytes": 2191,
+      "sha256": "81d53478397b24c7bda7f7127370cd9935051a2ebec2c9ae4e0051a54afa7087"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN300_JIS.dxf",
-      "bytes": 1834,
-      "sha256": "f91b762d4829d9b863387c62614bd46fc07b4bd59d258745a324783a6469da05"
+      "bytes": 2505,
+      "sha256": "cd2a4c4bdd21c140afeb53222b7841a10c38c1c8550170dda4116cb7bea20e0c"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_ALL5_OVERLAY.dxf",
-      "bytes": 2629,
-      "sha256": "2b526cf33f2c126b5c630b99fc7b3355afdd39e6798154da0f1d39ca59b747ea"
+      "bytes": 3881,
+      "sha256": "ea73109ed42347dbbf6404377a9da122ea4833ce532e668ccb041febfc8de8c4"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_ANSI.dxf",
-      "bytes": 931,
-      "sha256": "51af2b334df0d86a17e1db3c88f8b6a7ccb996e580bce71c1702ff1e763b0bf4"
+      "bytes": 1604,
+      "sha256": "d5f7b916f7f126ef9b632ae8837bfcf8a66ae610236453d174cde36f9cc20c37"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_EN.dxf",
-      "bytes": 902,
-      "sha256": "d725814035157763c12383c4f2519a45b2873350745f2cc857e4374632b00061"
+      "bytes": 1567,
+      "sha256": "ca35357cae0a7568d69266b1940ae61710184c3a59ea82e664083109135f8ed6"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_GOST.dxf",
-      "bytes": 928,
-      "sha256": "7fb432729636c5eab4fbf850a72de1ede84547060b19bd9abf360ac43cf6623a"
+      "bytes": 1599,
+      "sha256": "939d75b8cc271c58da24dfc8f5d89eb5730ece5575131215090ad814f0c684e6"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_HG.dxf",
-      "bytes": 908,
-      "sha256": "95a44df6c0d00651fabc701e2e85eefb4076c6af68095b7de3982d22772b8657"
+      "bytes": 1573,
+      "sha256": "97058c3d6553daec75579c3f7ca0fc62dc0fcf65ee192a8581b2fb4a02550d91"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN32_JIS.dxf",
-      "bytes": 907,
-      "sha256": "ca0f5921fce70b9ff78c82dee635a972659fa5b37eff08e831a447b07a1f4992"
+      "bytes": 1575,
+      "sha256": "5f199972bb481a2593a278fcb761c968e2d8ecb60ac2a8474a886acb91c5f0c2"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_ALL5_OVERLAY.dxf",
-      "bytes": 2630,
-      "sha256": "7239c2b7c511773ad684295d5ffd3a006bde199428e31f2d35427fc9753e9b5e"
+      "bytes": 3885,
+      "sha256": "4e3956f01f5eb78f0c41c68dd35896066c7839b870cae3c9191fe41a4c8e36c8"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_ANSI.dxf",
-      "bytes": 931,
-      "sha256": "f1366fe6fc9fde01d74a45c4f3595ed6ec7ff65e2f687bea130ce54b1e2f249f"
+      "bytes": 1604,
+      "sha256": "e3a9db37fb95560146efd5aac7375d8e49e233d8ce15b195885576fb57dd9511"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_EN.dxf",
-      "bytes": 903,
-      "sha256": "33b8cc698d81d2cfe3ab694dd6374cde255d07dbad0bd0bc5d5239c1379fa2a8"
+      "bytes": 1571,
+      "sha256": "2f076be0049af475269dfee6d31dec32dbf7a097c96144607b7fa9674a2aeeb8"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_GOST.dxf",
-      "bytes": 928,
-      "sha256": "8dacfeaef0abb4d76b5e45416554256777825b3eb6fa4048fe8f471844f967e6"
+      "bytes": 1599,
+      "sha256": "df375fe5b6e7095961da1407cce13858bdcddc6a2d30fa68a52871bad0b40e46"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_HG.dxf",
-      "bytes": 909,
-      "sha256": "c9b9f97ab503db93e3455a45a6a95cdc99472fecf57fb3b33021d5338c28c2f2"
+      "bytes": 1577,
+      "sha256": "473861aa9e9570e54f366e8bcf31fd83cfe60e5de9c9976fde1185189540147f"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN40_JIS.dxf",
-      "bytes": 907,
-      "sha256": "a24424f537e2e3ba1828c966fab461271f3eee39541476f189b4f958c7d838dd"
+      "bytes": 1575,
+      "sha256": "7da2f392d09ccef93a881e5be48b7f9c7f50140690ed556ff01a93a49fd1e674"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_ALL5_OVERLAY.dxf",
-      "bytes": 2634,
-      "sha256": "23a8cbefdaf0a01c299383744b2e4f83bb2bb9a989c25f047c66021832f74c74"
+      "bytes": 3889,
+      "sha256": "1dd0fabdf0aeb1d715531ed0d209317ff297acc5683cdb77b451346ef962bcb5"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_ANSI.dxf",
-      "bytes": 932,
-      "sha256": "8dff428b10fb55e39d35aa2b691384aaf8e1c3b9451e509e3a88dc9cf4e27de5"
+      "bytes": 1609,
+      "sha256": "1577e7823066b38b7f195c3546c89954f85bc27e5a361872efb717ce2c78a23f"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_EN.dxf",
-      "bytes": 907,
-      "sha256": "bf61d0d7011819d8d57bbf34ae9c646e0136481a5257796941f1f7ef0bd6ac87"
+      "bytes": 1575,
+      "sha256": "1775aea29b042066d06c4e04561ca1acfe3c185e1f4cae26c27eb3d252c1107b"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_GOST.dxf",
-      "bytes": 929,
-      "sha256": "4ab403cac5f4c6ccaf4e3258b320b6232dc56eb5d82985cde17071974b7c01ef"
+      "bytes": 1603,
+      "sha256": "6d67a43079b9240534bb274b665065db915a9e380820a21d60fd6ab17c0f91c1"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_HG.dxf",
-      "bytes": 913,
-      "sha256": "8a4dac97578fd0bc8215d8ab88ec833c56e17f3286bd3cb87458064019631fc4"
+      "bytes": 1581,
+      "sha256": "cc799cd9493dd76314878b1b50675011e1ca0f5dd5b041986952311501df09a5"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN50_JIS.dxf",
-      "bytes": 908,
-      "sha256": "85e15b7abd5c66889056fc376d400df042be51639c76d54596ac579b26ef61f0"
+      "bytes": 1579,
+      "sha256": "d2c12db891e3756c6bf2440b92f8c89cc73b483f58fe1c215a5b7287d2ea6080"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_ALL5_OVERLAY.dxf",
-      "bytes": 2635,
-      "sha256": "9ed5f72702278cbdcd4ee556401afff0c0c395b64de1bc59665db721641f0331"
+      "bytes": 4178,
+      "sha256": "ab6e0ecd9e8ac4fd2582bc081806d0fa6b684c004a5a5b23020a1793e1d14925"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_ANSI.dxf",
-      "bytes": 936,
-      "sha256": "990205275b6d498434daa7526e9794953294af85db033aa9f2a86718d1618961"
+      "bytes": 1613,
+      "sha256": "646187aab9132f57fdbba028b57df6da0a3194cd5b1ec9ada7aa4ab5fc133aca"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_EN.dxf",
-      "bytes": 908,
-      "sha256": "04d6512909504e35195dd7f41c8cff169b2ee4ebf61c5773705dad03806b3b5a"
+      "bytes": 1864,
+      "sha256": "f52a6fd4935b95a560a27e9e4ca6384de8674be3662a6c1ceb818ccc746e9f24"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_GOST.dxf",
-      "bytes": 933,
-      "sha256": "1ed43c0b4c84f55cc9dbab86f0c59e32e83162dd24875e65ce7f7f6a0c7360e5"
+      "bytes": 1607,
+      "sha256": "6666bbfe2c40e7720b7c86ed56eed30c1fd6379cd12c7045ddf9bc72296d1dc4"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_HG.dxf",
-      "bytes": 914,
-      "sha256": "eecad2f56b6a03b323ada0e312baab3438c197b46b2fa33f9c91e26dfa79aade"
+      "bytes": 1582,
+      "sha256": "413faac02bed10afc5a08927ae1e457890f6267c9b95357e0e46b97a8450d6b9"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN65_JIS.dxf",
-      "bytes": 912,
-      "sha256": "b2bd67a88b568946ee4e1b9dd8bd95ee8446d33d389bb4e8dbab07d4631c876c"
+      "bytes": 1583,
+      "sha256": "17e4d0da39e7ef813d3f35885b9395506c33929e34332c3dd6a6f28fd4f6cd97"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_ALL5_OVERLAY.dxf",
-      "bytes": 3801,
-      "sha256": "683b4796516ca6c5af509755cd5bca304395b818652b25102db457791806e995"
+      "bytes": 5056,
+      "sha256": "16ea9c8460562d306d1b8247002ee3cdd67c6a3fb014cbd33b7cf77e709b8169"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_ANSI.dxf",
-      "bytes": 937,
-      "sha256": "0ab5d612f391e6f80291f6d22ba114d1fb08471d0078d6e7dd0689b86ec09d98"
+      "bytes": 1614,
+      "sha256": "aca573ea250716176f1b3de9604764a38acaedfd6d3d59c04f9f7825ab0eae8d"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_EN.dxf",
-      "bytes": 1197,
-      "sha256": "a719f7dfe4dda7203efd2cd2325a151997709b474decce46f2622b402e839089"
+      "bytes": 1865,
+      "sha256": "576fc3da7f836c31856bb385671f6b3897a6554716fb3bfdc9fb243631d47240"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_GOST.dxf",
-      "bytes": 1230,
-      "sha256": "1839337ff7149449e4348908963e73be890b1ce588f78fae508e912b6b227d4e"
+      "bytes": 1904,
+      "sha256": "ef3c8199eca7184f366ea50d7735788d27e8e9c3c793baab3744502f2165ef09"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_HG.dxf",
-      "bytes": 1203,
-      "sha256": "866831a8d262ad672961b0405b35c0c1d6a088c4f1bf9d989fcbb99dc17528d9"
+      "bytes": 1871,
+      "sha256": "619194f5147642e15025a367148a400084a435304f9d0c37ab8737ca7abf9d88"
     },
     {
       "relative_path": "cad/dxf/MZL_FLANGE_DN80_JIS.dxf",
-      "bytes": 1205,
-      "sha256": "81725a4e9fc44f9af42f9910c7ecf0178873709b4ff9c0a46b362f8aa3de6ce0"
+      "bytes": 1876,
+      "sha256": "06607610e7bc279db4cecb2e7a64db70103ecbf17aca6bc1394cbf1d96f80e6f"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_10R_05FPI_2000.dxf",
-      "bytes": 16701,
-      "sha256": "8eb8c3230a5525457f1947be3c304df356db68853c183c7d771032e73ec70ef9"
+      "bytes": 17356,
+      "sha256": "5e71e4fb019200d9ff30f53ad12d5de21b517d04ed61083c8300cd8d54d6745b"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_10R_06FPI_2400.dxf",
-      "bytes": 21611,
-      "sha256": "cb867d2f4d565ef626595613dd3b32eede9bdeee40366b11983f48dbb3c0993d"
+      "bytes": 22266,
+      "sha256": "d19660b7e20d5103c183b9f66af9cc2327ea8cf0c44d8237fbb61637e3c978c1"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_4R_05FPI_1000.dxf",
-      "bytes": 5160,
-      "sha256": "e6a753d6eeccede83857ff8c0408e711b184d3cb79bebe24776c63d12c4df529"
+      "bytes": 5815,
+      "sha256": "07901f396d2b154ea06d1eec5af717e6b571b47bb1626f107e439402a3059c12"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_4R_06FPI_1200.dxf",
-      "bytes": 5724,
-      "sha256": "6a39766a8eb5d5128dad4ab71bc15762a01d1ce3bdc2c7657d8b4de6b0ab1646"
+      "bytes": 6379,
+      "sha256": "c2872d0c4e25dcb04873e8eff0bd0abdb7651d4ec5534c748546d19129eaad43"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_4R_08FPI_1400.dxf",
-      "bytes": 6288,
-      "sha256": "6c6b925b4f178b2eeecf9e74a3dddf24413289a7111b48fb5b4f7ed751d93ed5"
+      "bytes": 6943,
+      "sha256": "c115bda11bb3e9a230f1d43e193d71fd604691acb2be092ea3555a615cf0093f"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_6R_05FPI_1600.dxf",
-      "bytes": 8393,
-      "sha256": "90a75f1aa83ee2fe6bb8fe0cf02b0a8e45f4de7cd6e182c767cd1b7a90af694d"
+      "bytes": 9048,
+      "sha256": "4add5bc828267dc67e71d96ffa232ac3dcc089d0c7cf5e6fd3f8b26a1423e62d"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_6R_06FPI_1500.dxf",
-      "bytes": 9665,
-      "sha256": "6ba84b056ff0cc2811445becee1f68c0b9a8294f5fcfd7c8b7c3077623184653"
+      "bytes": 10320,
+      "sha256": "c2f5a313453b172537faedbb28cbc50a4c082a4b94e46e2d4784864810e44c91"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_6R_08FPI_1800.dxf",
-      "bytes": 10511,
-      "sha256": "010b4d8df528586e6bf9cd5871e067663db5e8679e184caaf1648a579fdaf584"
+      "bytes": 11166,
+      "sha256": "4e3fe34f1b3cf56b5ca0d8e433a8bbb5204074ecdd0f8cec3bd41c34b9dbd8d8"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_8R_06FPI_2000.dxf",
-      "bytes": 14733,
-      "sha256": "f08d0cf0b02d548034cebd3c8f793bc43914d4808fc58026970215c8429c7031"
+      "bytes": 15388,
+      "sha256": "f6c74e5a6db6c2ef79d92d5c2ea1bfefe2c0f5e53678b7e142a28ef5505c4a1c"
     },
     {
       "relative_path": "cad/dxf/MZL_ND_DRAWER_8R_08FPI_2200.dxf",
-      "bytes": 15861,
-      "sha256": "83245b048db6fe4300b00e37f8cda04a04ea3a81eed386daa4e5b4b64cabe9fd"
+      "bytes": 16516,
+      "sha256": "49e8f2f71fc32954be31671050dca3cfe18aa9f504be3ac0d1a9aa7c8d107a6b"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_2SEC_4R_08FPI_CU.dxf",
-      "bytes": 9627,
-      "sha256": "5eb09cd8eeca964ce5f05f5f5bf097e47f92ca4d38964c6e3f720dd00709ca45"
+      "bytes": 10328,
+      "sha256": "9fc983f039a239b2beebf49e5f030d799baa37788e65e756e43edf6e6e255c26"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_2SEC_4R_12FPI_CU.dxf",
-      "bytes": 9072,
-      "sha256": "d817f59723ea1561802e6000c5caf3998730838771b1c16f9b5f810f4100bb07"
+      "bytes": 9773,
+      "sha256": "6d428005b80519813effa9b3fdeca4adc559d34cffda40844a642afc826623f4"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_2SEC_6R_08FPI_304.dxf",
-      "bytes": 14620,
-      "sha256": "cb2c63740dd7ce5d8fd7e90855c77a29097ee2f027b950819d15b2fa5c2d3320"
+      "bytes": 15321,
+      "sha256": "4c4df16c75e9917bd2b1a5d93a37e862d974fc1f024f8e10a452b70dd9e9f4e1"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_2SEC_6R_10FPI_316L.dxf",
-      "bytes": 16291,
-      "sha256": "bda70b88195782c5eab76fc6c4317d5009615216404d0b352a3c57e795339fc5"
+      "bytes": 16992,
+      "sha256": "d1c0136062c00bca5a25e5aca3688a32c140c1ce37ddc5342e8fab1621136c39"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_3SEC_4R_06FPI_20CS.dxf",
-      "bytes": 11397,
-      "sha256": "f0d3caeaa34a5251ff9419f8005a60b8bf5fa15e122735a8c7f33d083829e75a"
+      "bytes": 12098,
+      "sha256": "18c5c224b3feed607a6dfe32cd6ec9908c3a81ba7a0096f8efde250cd7638712"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_3SEC_6R_08FPI_304.dxf",
-      "bytes": 18872,
-      "sha256": "487210a7ea0905c0cb8005ea4ca50ff28dc22b61251b7b301d4a3f9f83cbfcfb"
+      "bytes": 19573,
+      "sha256": "8374b6be6a9ad3bcc4afb0de85c003f05db235cea0849d1f24b7d7ecb9920539"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_3SEC_8R_10FPI_CU.dxf",
-      "bytes": 26366,
-      "sha256": "ee6f4caf388e9788895ec82df075458e346b05307326e993c24e2b5394c11939"
+      "bytes": 27067,
+      "sha256": "dba5a8a3b32f77d6ddfd2020172b3058aa642b922dfab60d8f9a3ce674b00573"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_3SEC_8R_12FPI_316L.dxf",
-      "bytes": 26365,
-      "sha256": "fde57d22909d052d5571a33469bdbb2e243f873130ef77968f2876bea8fa7bd3"
+      "bytes": 27066,
+      "sha256": "b04a821f77583b73259d8dbaae7c94228a4df7ef1191b040d6c60c568f874fde"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_4SEC_6R_10FPI_CU.dxf",
-      "bytes": 21491,
-      "sha256": "4dc0ddc3100af01e90c4dfefbdf1840f188e1efd0919606782947dc8c892b852"
+      "bytes": 22194,
+      "sha256": "396c845c38235c48f4929e7029dd0afd9e20c2a9e8c119f78eefc17849cd1362"
     },
     {
       "relative_path": "cad/dxf/MZL_SPLIT_4SEC_8R_08FPI_304.dxf",
-      "bytes": 32633,
-      "sha256": "7aa4ffddc9005a61c03381ecda637e23f4602e5c14e495c828267cfacaaf5fc2"
+      "bytes": 33336,
+      "sha256": "d48145791d9a22ad80d592f61fc60dfb95ced740fa5a132a8694a4d6ec4605bf"
     },
     {
       "relative_path": "cad/step_blueprints.json",
       "bytes": 80052,
-      "sha256": "00a8914743e1e6a3e002e61c5e7f64b064bd0a9963596e4a400ad9bffac68fad"
+      "sha256": "a0db976dcb995af0b119c9d5d2a3860b7e18e70a96aed7b49eb9627ea22965be"
     },
     {
       "relative_path": "cad/stl/MZL_AHU_10R_06FPI_304.stl",

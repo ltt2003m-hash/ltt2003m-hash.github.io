@@ -1653,7 +1653,7 @@
         "dn_mm": 65,
         "od_mm": 185.0,
         "pcd_mm": 145.0,
-        "bolt_count": 4,
+        "bolt_count": 8,
         "bolt_hole_mm": 18.0,
         "thickness_mm": 15.9,
         "standard": "EN 1092-1 PN16"

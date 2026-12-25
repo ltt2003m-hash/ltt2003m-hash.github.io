@@ -282,7 +282,8 @@ footer.site-footer a:hover { text-decoration: underline; }
       "telephone": "+86 187 9561 3962"
     }
   ]
-}</script>
+}
+</script>
   <link rel="alternate" type="application/atom+xml" title="Engineering Feed" href="https://ltt2003m-hash.github.io/feed.xml">
 </head>
 <body>
@@ -326,79 +327,86 @@ footer.site-footer a:hover { text-decoration: underline; }
     </div>
     
 <section class="card">
-  <h2>Physics-Based Theoretical Coil Metal Weight &amp; Area Auditor (Vendor A vs Vendor B)</h2>
-  <p>Compare the dry bare cores first. Headers, frames, drain pans, packing and freight can change the delivered price. Check those items separately with the <a href="/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html">bid comparison guide</a>. This calculator estimates geometry and mass only.</p>
+  <h2>Physics-Based Theoretical Coil Metal Weight &amp; Area Auditor (报价防减配核算器 · Vendor A vs Vendor B)</h2>
+  <p>Compare the dry bare cores first (先核对裸芯金属干重与换热面积，再核对集管、外框与运输范围). Check headers, frames, drain pans, packing and freight separately with the <a href="/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html">bid comparison guide</a>. This calculator estimates geometry and mass only.</p>
+  <div style="margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+    <strong style="font-size:0.86rem;color:#334155;">常见采购比价场景一键示例 (Quick Presets):</strong>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-audit-preset="underspec">⚠️ 疑似减配对比 (4排316L vs 3排304减配)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-audit-preset="ahu_ok">✅ 商用空调表冷器规格一致 (铜管铝片 4排)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-audit-preset="laundry">🔥 洗衣房烘干机防堵蒸汽盘管 (大管距低FPI)</button>
+  </div>
   <div class="tool-panel">
     <div class="grid-2">
       <div>
-        <h3>Vendor A Specification (Baseline / Heavy-Duty)</h3>
+        <h3>Vendor A 基准报价 (Baseline / Heavy-Duty)</h3>
         <div class="form-grid">
-          <label class="field">Finned Length L (mm)<input id="a_L" type="number" value="1500"></label>
-          <label class="field">Finned Height H (mm)<input id="a_H" type="number" value="1000"></label>
-          <label class="field">Tube Rows<input id="a_rows" type="number" value="4"></label>
-          <label class="field">Tube Pitch Pt (mm)<input id="a_pt" type="number" value="50"></label>
-          <label class="field">Tube OD (mm)<input id="a_od" type="number" step="0.1" value="25"></label>
-          <label class="field">Tube Wall t (mm)<input id="a_wt" type="number" step="0.1" value="2.0"></label>
-          <label class="field">Tube Material
+          <label class="field">Finned Length L 翅片有效长 (mm)<input id="a_L" type="number" step="any" min="1" value="1500"></label>
+          <label class="field">Finned Height H 迎风有效高 (mm)<input id="a_H" type="number" step="any" min="1" value="1000"></label>
+          <label class="field">Tube Rows 管排数 (前后排数, ≥1)<input id="a_rows" type="number" step="1" min="1" value="4"></label>
+          <label class="field">Tube Pitch Pt 管中心距 (mm, &gt;外径)<input id="a_pt" type="number" step="any" min="1" value="50"></label>
+          <label class="field">Tube OD 基管外径 (mm)<input id="a_od" type="number" step="0.1" min="1" value="25"></label>
+          <label class="field">Tube Wall t 基管壁厚 (mm)<input id="a_wt" type="number" step="0.1" min="0.1" value="2.0"></label>
+          <label class="field">Tube Material 基管材质
             <select id="a_tmat">
-              <option value="7980">316L Stainless (7980 kg/m³)</option>
-              <option value="7930">304 Stainless (7930 kg/m³)</option>
-              <option value="8960">Copper TP2 (8960 kg/m³)</option>
-              <option value="7850">Carbon Steel 20# (7850 kg/m³)</option>
-              <option value="7850">ND Steel 09CrCuSb (7850 kg/m³)</option>
+              <option value="7980">316L Stainless 不锈钢 (7980 kg/m³)</option>
+              <option value="7930">304 Stainless 不锈钢 (7930 kg/m³)</option>
+              <option value="8960">Copper TP2 铜管 (8960 kg/m³)</option>
+              <option value="7850">Carbon Steel 20# 碳钢 (7850 kg/m³)</option>
+              <option value="7850">ND Steel 09CrCuSb 耐酸钢 (7850 kg/m³)</option>
             </select>
           </label>
-          <label class="field">Fin OD / Height (mm)<input id="a_fod" type="number" step="0.5" value="50"></label>
-          <label class="field">Fin Pitch (mm)<input id="a_fp" type="number" step="0.1" value="3.2"></label>
-          <label class="field">Fin Thickness (mm)<input id="a_ft" type="number" step="0.05" value="0.4"></label>
-          <label class="field">Fin Material
+          <label class="field">Fin OD 翅片外径 (mm, &gt;基管外径)<input id="a_fod" type="number" step="0.5" min="1" value="50"></label>
+          <label class="field">Fin Pitch 翅片间距 (mm, 或下方填FPI)<input id="a_fp" type="number" step="0.1" min="0.5" value="3.2"></label>
+          <label class="field">Fin Thickness 翅片片厚 (mm)<input id="a_ft" type="number" step="0.05" min="0.05" value="0.4"></label>
+          <label class="field">Fin Material 翅片材质
             <select id="a_fmat">
-              <option value="7980">316L Stainless Fin (7980 kg/m³)</option>
-              <option value="2700">Aluminum Fin (2700 kg/m³)</option>
-              <option value="7930">304 Stainless Fin (7930 kg/m³)</option>
-              <option value="8960">Copper Fin (8960 kg/m³)</option>
-              <option value="7850">Carbon Steel Fin (7850 kg/m³)</option>
+              <option value="7980">316L Stainless Fin 不锈钢片 (7980 kg/m³)</option>
+              <option value="2700">Aluminum Fin 铝片 (2700 kg/m³)</option>
+              <option value="7930">304 Stainless Fin 不锈钢片 (7930 kg/m³)</option>
+              <option value="8960">Copper Fin 铜片 (8960 kg/m³)</option>
+              <option value="7850">Carbon Steel Fin 碳钢片 (7850 kg/m³)</option>
             </select>
           </label>
-          <label class="field">Design Airflow (m³/h)<input id="a_flow" type="number" value="15000"></label>
+          <label class="field">Design Airflow 设计风量 (m³/h)<input id="a_flow" type="number" step="100" min="1" value="15000"></label>
         </div>
       </div>
       <div>
-        <h3>Vendor B Specification (Competing Lower Bid)</h3>
+        <h3>Vendor B 竞品报价 (Competing Lower Bid)</h3>
         <div class="form-grid">
-          <label class="field">Finned Length L (mm)<input id="b_L" type="number" value="1500"></label>
-          <label class="field">Finned Height H (mm)<input id="b_H" type="number" value="1000"></label>
-          <label class="field">Tube Rows<input id="b_rows" type="number" value="3"></label>
-          <label class="field">Tube Pitch Pt (mm)<input id="b_pt" type="number" value="50"></label>
-          <label class="field">Tube OD (mm)<input id="b_od" type="number" step="0.1" value="25"></label>
-          <label class="field">Tube Wall t (mm)<input id="b_wt" type="number" step="0.1" value="1.2"></label>
-          <label class="field">Tube Material
+          <label class="field">Finned Length L 翅片有效长 (mm)<input id="b_L" type="number" step="any" min="1" value="1500"></label>
+          <label class="field">Finned Height H 迎风有效高 (mm)<input id="b_H" type="number" step="any" min="1" value="1000"></label>
+          <label class="field">Tube Rows 管排数 (前后排数, ≥1)<input id="b_rows" type="number" step="1" min="1" value="3"></label>
+          <label class="field">Tube Pitch Pt 管中心距 (mm, &gt;外径)<input id="b_pt" type="number" step="any" min="1" value="50"></label>
+          <label class="field">Tube OD 基管外径 (mm)<input id="b_od" type="number" step="0.1" min="1" value="25"></label>
+          <label class="field">Tube Wall t 基管壁厚 (mm)<input id="b_wt" type="number" step="0.1" min="0.1" value="1.2"></label>
+          <label class="field">Tube Material 基管材质
             <select id="b_tmat">
-              <option value="7930">304 Stainless (7930 kg/m³)</option>
-              <option value="7980">316L Stainless (7980 kg/m³)</option>
-              <option value="8960">Copper TP2 (8960 kg/m³)</option>
-              <option value="7850">Carbon Steel 20# (7850 kg/m³)</option>
-              <option value="7850">ND Steel 09CrCuSb (7850 kg/m³)</option>
+              <option value="7930">304 Stainless 不锈钢 (7930 kg/m³)</option>
+              <option value="7980">316L Stainless 不锈钢 (7980 kg/m³)</option>
+              <option value="8960">Copper TP2 铜管 (8960 kg/m³)</option>
+              <option value="7850">Carbon Steel 20# 碳钢 (7850 kg/m³)</option>
+              <option value="7850">ND Steel 09CrCuSb 耐酸钢 (7850 kg/m³)</option>
             </select>
           </label>
-          <label class="field">Fin OD / Height (mm)<input id="b_fod" type="number" step="0.5" value="48"></label>
-          <label class="field">Fin Pitch (mm)<input id="b_fp" type="number" step="0.1" value="4.2"></label>
-          <label class="field">Fin Thickness (mm)<input id="b_ft" type="number" step="0.05" value="0.3"></label>
-          <label class="field">Fin Material
+          <label class="field">Fin OD 翅片外径 (mm, &gt;基管外径)<input id="b_fod" type="number" step="0.5" min="1" value="48"></label>
+          <label class="field">Fin Pitch 翅片间距 (mm, 或下方填FPI)<input id="b_fp" type="number" step="0.1" min="0.5" value="4.2"></label>
+          <label class="field">Fin Thickness 翅片片厚 (mm)<input id="b_ft" type="number" step="0.05" min="0.05" value="0.3"></label>
+          <label class="field">Fin Material 翅片材质
             <select id="b_fmat">
-              <option value="2700">Aluminum Fin (2700 kg/m³)</option>
-              <option value="7980">316L Stainless Fin (7980 kg/m³)</option>
-              <option value="7930">304 Stainless Fin (7930 kg/m³)</option>
-              <option value="8960">Copper Fin (8960 kg/m³)</option>
-              <option value="7850">Carbon Steel Fin (7850 kg/m³)</option>
+              <option value="2700">Aluminum Fin 铝片 (2700 kg/m³)</option>
+              <option value="7980">316L Stainless Fin 不锈钢片 (7980 kg/m³)</option>
+              <option value="7930">304 Stainless Fin 不锈钢片 (7930 kg/m³)</option>
+              <option value="8960">Copper Fin 铜片 (8960 kg/m³)</option>
+              <option value="7850">Carbon Steel Fin 碳钢片 (7850 kg/m³)</option>
             </select>
           </label>
-          <label class="field">Design Airflow (m³/h)<input id="b_flow" type="number" value="15000"></label>
+          <label class="field">Design Airflow 设计风量 (m³/h)<input id="b_flow" type="number" step="100" min="1" value="15000"></label>
         </div>
       </div>
     </div>
-    <button class="btn btn-primary" type="button" onclick="runQuoteAudit()">Compare Physical Mass &amp; Area</button>
-    <div id="audit_out" style="margin-top:16px;"></div>
+    <button class="btn btn-primary" type="button" id="btn_run_audit">Compare Physical Mass &amp; Area 立即对比干重与换热面积</button>
+    <div id="audit_verdict" class="callout" role="status" aria-live="polite" style="margin-top:14px;"></div>
+    <div id="audit_out" style="margin-top:12px;"></div>
   </div>
 </section>
 
@@ -452,23 +460,69 @@ footer.site-footer a:hover { text-decoration: underline; }
 </footer>
   
 <script>
-function calcCore(prefix) {
-  const L = parseFloat(document.getElementById(prefix + '_L').value) / 1000;
-  const H = parseFloat(document.getElementById(prefix + '_H').value) / 1000;
-  const rows = parseInt(document.getElementById(prefix + '_rows').value, 10);
-  const pt = parseFloat(document.getElementById(prefix + '_pt').value) / 1000;
-  const od = parseFloat(document.getElementById(prefix + '_od').value) / 1000;
-  const wt = parseFloat(document.getElementById(prefix + '_wt').value) / 1000;
-  const tRho = parseFloat(document.getElementById(prefix + '_tmat').value);
-  const fod = parseFloat(document.getElementById(prefix + '_fod').value) / 1000;
-  const fp = parseFloat(document.getElementById(prefix + '_fp').value) / 1000;
-  const ft = parseFloat(document.getElementById(prefix + '_ft').value) / 1000;
-  const fRho = parseFloat(document.getElementById(prefix + '_fmat').value);
-  const flow = parseFloat(document.getElementById(prefix + '_flow').value);
+function readNumStrict(id) {
+  const el = document.getElementById(id);
+  if (!el) return NaN;
+  const raw = String(el.value).trim();
+  if (raw === '') return NaN;
+  const v = Number(raw);
+  return Number.isFinite(v) ? v : NaN;
+}
 
-  const tubesPerRow = Math.max(1, Math.floor(H / pt));
+function getSelectedLabel(id) {
+  const el = document.getElementById(id);
+  if (!el || !el.options || el.selectedIndex < 0) return '';
+  return el.options[el.selectedIndex].text.split('(')[0].trim();
+}
+
+function calcCore(prefix) {
+  const L_mm = readNumStrict(prefix + '_L');
+  const H_mm = readNumStrict(prefix + '_H');
+  const rows = readNumStrict(prefix + '_rows');
+  const pt_mm = readNumStrict(prefix + '_pt');
+  const od_mm = readNumStrict(prefix + '_od');
+  const wt_mm = readNumStrict(prefix + '_wt');
+  const tRho = readNumStrict(prefix + '_tmat');
+  const fod_mm = readNumStrict(prefix + '_fod');
+  const fp_mm = readNumStrict(prefix + '_fp');
+  const ft_mm = readNumStrict(prefix + '_ft');
+  const fRho = readNumStrict(prefix + '_fmat');
+  const flow = readNumStrict(prefix + '_flow');
+  const tLabel = getSelectedLabel(prefix + '_tmat');
+  const fLabel = getSelectedLabel(prefix + '_fmat');
+
+  const labelPrefix = prefix.toUpperCase() === 'A' ? 'Vendor A' : 'Vendor B';
+  const geomErrors = [];
+  if (!Number.isFinite(L_mm) || L_mm <= 0) geomErrors.push(`${labelPrefix}: 翅片有效长 L 必须大于 0 mm (L > 0).`);
+  if (!Number.isFinite(H_mm) || H_mm <= 0) geomErrors.push(`${labelPrefix}: 迎风有效高 H 必须大于 0 mm (H > 0).`);
+  if (!Number.isFinite(rows) || !Number.isInteger(rows) || rows < 1) geomErrors.push(`${labelPrefix}: 管排数 Rows 必须是 >= 1 的整数.`);
+  if (!Number.isFinite(pt_mm) || pt_mm <= 0) geomErrors.push(`${labelPrefix}: 管中心距 Pt 必须大于 0 mm.`);
+  if (!Number.isFinite(od_mm) || od_mm <= 0) geomErrors.push(`${labelPrefix}: 基管外径 OD 必须大于 0 mm.`);
+  if (!Number.isFinite(wt_mm) || wt_mm <= 0) geomErrors.push(`${labelPrefix}: 基管壁厚 t 必须大于 0 mm.`);
+  if (Number.isFinite(pt_mm) && Number.isFinite(od_mm) && pt_mm <= od_mm) {
+    geomErrors.push(`${labelPrefix}: 管中心距 Pt (${pt_mm} mm) 必须大于基管外径 OD (${od_mm} mm)，否则管子相互碰撞.`);
+  }
+  if (Number.isFinite(od_mm) && Number.isFinite(wt_mm) && 2 * wt_mm >= od_mm) {
+    geomErrors.push(`${labelPrefix}: 2倍壁厚 (2×${wt_mm}=${(2 * wt_mm).toFixed(2)} mm) 必须小于基管外径 OD (${od_mm} mm).`);
+  }
+  if (!Number.isFinite(fod_mm) || (Number.isFinite(od_mm) && fod_mm <= od_mm)) {
+    geomErrors.push(`${labelPrefix}: 翅片外径 Fin OD 必须大于基管外径 OD.`);
+  }
+  if (!Number.isFinite(fp_mm) || !Number.isFinite(ft_mm) || ft_mm <= 0 || fp_mm <= ft_mm) {
+    geomErrors.push(`${labelPrefix}: 翅片间距 Fin Pitch 必须大于翅片片厚 Fin Thickness (> 0).`);
+  }
+  if (!Number.isFinite(flow) || flow <= 0) {
+    geomErrors.push(`${labelPrefix}: 设计风量 Airflow 必须大于 0 m³/h.`);
+  }
+  if (geomErrors.length > 0) {
+    return { geomInvalid: true, geomErrors, tLabel, fLabel };
+  }
+
+  const L = L_mm / 1000, H = H_mm / 1000, pt = pt_mm / 1000, od = od_mm / 1000, wt = wt_mm / 1000;
+  const fod = fod_mm / 1000, fp = fp_mm / 1000, ft = ft_mm / 1000;
+  const tubesPerRow = Math.max(1, Math.floor((H_mm + 1e-6) / pt_mm));
   const totalTubes = tubesPerRow * rows;
-  const id = Math.max(0.001, od - 2 * wt);
+  const id = od - 2 * wt;
   const tubeAreaPerM = Math.PI * od;
   const tubeVolPerM = Math.PI * (od * od - id * id) / 4;
   const finsPerM = 1 / fp;
@@ -482,28 +536,196 @@ function calcCore(prefix) {
   const faceArea = L * H;
   const faceVel = faceArea > 0 ? (flow / 3600) / faceArea : 0;
   const finRatio = (bareExposedPerM + finSurfPerM) / tubeAreaPerM;
-  return { totalTubes, extArea, tubeMass, finMass, coreMass, faceVel, finRatio };
+  const ubendMass = totalTubes * (0.050 + 0.85 * Math.PI * (pt / 2)) * tubeVolPerM * tRho + finMass * 0.035;
+  const depthM = Math.max(0.12, rows * pt * 0.866 + 0.08);
+  const asmMin = coreMass + ubendMass + (2 * (H + 0.08) * depthM * 0.002 + 2 * L * (depthM + 0.06) * 0.0015) * 7850 + 2 * H * (4.5 + 0.9 * rows) + 3.8;
+  const asmMax = coreMass + ubendMass * 1.15 + (2 * (H + 0.08) * depthM * 0.0025 + 2 * L * (depthM + 0.06) * 0.002) * 7850 + 2 * H * (6.8 + 1.3 * rows) + 7.5;
+  const kTube = tRho > 8500 ? 390 : (tRho > 7900 ? 16.3 : 48);
+  const kFin = fRho < 3500 ? 205 : (fRho > 8500 ? 390 : 16.3);
+  const ptEff = Math.max(pt, od * 1.05);
+  const sigma = Math.max(0.12, 1 - od / ptEff - (Math.max(0, Math.min(fod, ptEff) - od) / ptEff) * (ft / fp));
+  const uMax = Math.max(0.3, faceVel / sigma);
+  const reD = Math.max(100, 1.127 * uMax * od / 1.91e-5);
+  const hAir = (0.134 * Math.pow(reD, 0.681) * Math.pow(0.71, 1 / 3) * Math.pow((fp - ft) / ((fod - od) / 2), 0.2) * Math.pow((fp - ft) / ft, 0.1134)) * 0.0271 / od;
+  const mFin = Math.sqrt(Math.max(1e-9, 2 * hAir / (kFin * ft)));
+  const mRoPhi = mFin * (od / 2) * (fod / od - 1) * (1 + 0.35 * Math.log(fod / od));
+  const etaF = mRoPhi > 1e-6 ? Math.tanh(mRoPhi) / mRoPhi : 1;
+  const etaO = 1 - (finSurfPerM / (bareExposedPerM + finSurfPerM)) * (1 - etaF);
+  const uExt = 1 / (1 / (etaO * hAir) + 1.8e-4 + finRatio * (3.5e-5 + (od * Math.log(od / id)) / (2 * kTube) + (od / id) * (0.9e-4 + 1 / 4500)));
+  const uaKwK = (uExt * extArea) / 1000;
+  const sawCutMm = L_mm + 37;
+  const over6m = sawCutMm > 6000;
+  const pcs6m = over6m ? 0 : Math.max(1, Math.floor(6003 / (sawCutMm + 3)));
+  const bars6m = over6m ? Math.ceil((totalTubes * sawCutMm) / 6000) : Math.ceil(totalTubes / pcs6m);
+  const uBends = totalTubes - tubesPerRow;
+  const dpPa = rows * 18.93 * Math.pow(reD, -0.316) * Math.pow(ptEff / od, -0.927) * 1.127 * uMax * uMax;
+  return {
+    tLabel, fLabel, totalTubes, extArea, tubeMass, finMass, coreMass, ubendMass, asmMin, asmMax,
+    uaKwK, dpPa, sawCutMm, bars6m, over6m, uBends, fpi: (25.4 / fp_mm).toFixed(1),
+    geomInvalid: false, geomErrors: [], faceVel, finRatio, fpMm: fp_mm
+  };
 }
+
+function formatSawCutCell(r) {
+  if (r.over6m) {
+    return `${r.totalTubes} pcs &times; ${r.sawCutMm.toFixed(0)} mm (超 6m 需定制定尺或焊接拼接 splice/custom mill &middot; eq. ${r.bars6m} &times; 6m bars, ${r.uBends} U-bends)`;
+  }
+  return `${r.totalTubes} pcs &times; ${r.sawCutMm.toFixed(0)} mm (${r.bars6m} &times; 6m bars, ${r.uBends} U-bends)`;
+}
+
 function runQuoteAudit() {
   const A = calcCore('a');
   const B = calcCore('b');
-  const areaDiff = ((B.extArea - A.extArea) / A.extArea * 100).toFixed(1);
-  const massDiff = ((B.coreMass - A.coreMass) / A.coreMass * 100).toFixed(1);
+  const verdictEl = document.getElementById('audit_verdict');
+  const outEl = document.getElementById('audit_out');
+
+  if (A.geomInvalid || B.geomInvalid) {
+    const allErrs = [...(A.geomErrors || []), ...(B.geomErrors || [])];
+    verdictEl.style.background = '#fef2f2';
+    verdictEl.style.borderColor = '#dc2626';
+    verdictEl.style.color = '#7f1d1d';
+    verdictEl.innerHTML = `<strong>🛑 参数物理矛盾请勿下单 (Geometry Validation Blocked):</strong><ul style="margin:6px 0 0 18px;padding:0;">${allErrs.map(e => `<li>${e}</li>`).join('')}</ul>`;
+    outEl.innerHTML = '<div class="callout" style="background:#fef2f2;border-color:#dc2626;color:#7f1d1d;">请先根据上方红色提示修正输入数值或空值，再生成对比表。</div>';
+    return;
+  }
+
+  const areaPct = ((B.extArea - A.extArea) / A.extArea * 100).toFixed(1);
+  const uaPct = ((B.uaKwK - A.uaKwK) / A.uaKwK * 100).toFixed(1);
+  const massPct = ((B.coreMass - A.coreMass) / A.coreMass * 100).toFixed(1);
+  const matDiff = (A.tLabel !== B.tLabel || A.fLabel !== B.fLabel);
+  const suspectUnderspec = Number(massPct) <= -10 || Number(areaPct) <= -10 || Number(uaPct) <= -10 || matDiff;
+
+  if (suspectUnderspec) {
+    const reasons = [];
+    if (Number(massPct) <= -10) reasons.push(`裸芯金属重少了 <strong>${massPct}%</strong> (${B.coreMass.toFixed(1)} kg vs ${A.coreMass.toFixed(1)} kg)`);
+    if (Number(areaPct) <= -10) reasons.push(`外换热面积少了 <strong>${areaPct}%</strong> (${B.extArea.toFixed(1)} m² vs ${A.extArea.toFixed(1)} m²)`);
+    if (Number(uaPct) <= -10) reasons.push(`传热能力 UA 低了 <strong>${uaPct}%</strong>`);
+    if (matDiff) reasons.push(`材质配置不一致（A: ${A.tLabel}/${A.fLabel} vs B: ${B.tLabel}/${B.fLabel}）`);
+    verdictEl.style.background = '#fffbeb';
+    verdictEl.style.borderColor = '#d97706';
+    verdictEl.style.color = '#78350f';
+    verdictEl.innerHTML = `<strong>⚠️ 疑似减配/需核对 (Under-Spec or Spec Mismatch Alert):</strong> ${reasons.join('；')}。下单前请务必让供应商书面确认管排数、壁厚、翅片距及材质牌号！`;
+  } else {
+    verdictEl.style.background = '#f0fdf4';
+    verdictEl.style.borderColor = '#16a34a';
+    verdictEl.style.color = '#14532d';
+    verdictEl.innerHTML = `<strong>✅ 规格一致可下单 (Spec &amp; Mass Aligned):</strong> 裸芯金属净重差异 <strong>${massPct}%</strong> (${B.coreMass.toFixed(1)} kg vs ${A.coreMass.toFixed(1)} kg)，外换热面积差异 <strong>${areaPct}%</strong>，管材与翅片材质一致。`;
+  }
+
   const velWarn = A.faceVel > 3.2 ? 'High face velocity (>3.2 m/s): watch condensate carryover & air-side ΔP.' : 'Face velocity within typical industrial HVAC/dryer band (1.8–3.2 m/s).';
-  document.getElementById('audit_out').innerHTML = `
+  outEl.innerHTML = `
     <div class="table-wrap"><table>
-      <thead><tr><th>Physical Metric (Core Only, Excl. Frame/Headers)</th><th>Vendor A</th><th>Vendor B</th><th>Delta (B vs A)</th></tr></thead>
+      <thead><tr><th>Physical Metric (Core Only, Excl. Frame/Headers)</th><th>Vendor A 基准</th><th>Vendor B 竞品</th><th>Delta (B vs A)</th></tr></thead>
       <tbody>
-        <tr><td>Total Finned Tubes</td><td>${A.totalTubes}</td><td>${B.totalTubes}</td><td>${B.totalTubes - A.totalTubes}</td></tr>
-        <tr><td>Total External Heat-Transfer Area</td><td><strong>${A.extArea.toFixed(2)} m²</strong></td><td><strong>${B.extArea.toFixed(2)} m²</strong></td><td><strong>${areaDiff}%</strong></td></tr>
-        <tr><td>Finning Ratio (Ext / Bare OD)</td><td>${A.finRatio.toFixed(2)}×</td><td>${B.finRatio.toFixed(2)}×</td><td>${(B.finRatio - A.finRatio).toFixed(2)}×</td></tr>
-        <tr><td>Base Tube Metal Mass</td><td>${A.tubeMass.toFixed(1)} kg</td><td>${B.tubeMass.toFixed(1)} kg</td><td>${(B.tubeMass - A.tubeMass).toFixed(1)} kg</td></tr>
-        <tr><td>Fin Metal Mass</td><td>${A.finMass.toFixed(1)} kg</td><td>${B.finMass.toFixed(1)} kg</td><td>${(B.finMass - A.finMass).toFixed(1)} kg</td></tr>
-        <tr><td><strong>Total Bare-Core Metal Mass</strong></td><td><strong>${A.coreMass.toFixed(1)} kg</strong></td><td><strong>${B.coreMass.toFixed(1)} kg</strong></td><td><strong>${massDiff}%</strong></td></tr>
-        <tr><td>Face Air Velocity</td><td>${A.faceVel.toFixed(2)} m/s</td><td>${B.faceVel.toFixed(2)} m/s</td><td>${velWarn}</td></tr>
+        <tr><td>Tube / Fin Material 管/片材质</td><td>${A.tLabel} / ${A.fLabel}</td><td>${B.tLabel} / ${B.fLabel}</td><td>${matDiff ? '⚠️ 材质不一致' : '✅ 一致'}</td></tr>
+        <tr><td>Fin Pitch / Equivalent FPI 翅片距</td><td>${A.fpMm.toFixed(2)} mm (${A.fpi} FPI)</td><td>${B.fpMm.toFixed(2)} mm (${B.fpi} FPI)</td><td>25.4 / Pitch</td></tr>
+        <tr><td>Assembled Coil Est. Weight 整机参考重</td><td>${A.asmMin.toFixed(0)}–${A.asmMax.toFixed(0)} kg</td><td>${B.asmMin.toFixed(0)}–${B.asmMax.toFixed(0)} kg</td><td>Workshop gross ref</td></tr>
+        <tr><td>Briggs-Young Conductance (UA) &amp; Robinson-Briggs &Delta;P</td><td><strong>${A.uaKwK.toFixed(2)} kW/K</strong> (${A.dpPa.toFixed(0)} Pa)</td><td><strong>${B.uaKwK.toFixed(2)} kW/K</strong> (${B.dpPa.toFixed(0)} Pa)</td><td>${uaPct}% UA</td></tr>
+        <tr><td>Shop-Floor Saw Cut-List &amp; 180&deg; U-Bends 切管与U弯</td><td>${formatSawCutCell(A)}</td><td>${formatSawCutCell(B)}</td><td>Mill bar &amp; return-bend BOM</td></tr>
+        <tr><td>Total Finned Tubes 总管数</td><td>${A.totalTubes}</td><td>${B.totalTubes}</td><td>${B.totalTubes - A.totalTubes}</td></tr>
+        <tr><td>Total External Heat-Transfer Area 外换热面积</td><td><strong>${A.extArea.toFixed(2)} m²</strong></td><td><strong>${B.extArea.toFixed(2)} m²</strong></td><td><strong>${areaPct}%</strong></td></tr>
+        <tr><td>Finning Ratio (Ext / Bare OD) 翅化比</td><td>${A.finRatio.toFixed(2)}×</td><td>${B.finRatio.toFixed(2)}×</td><td>${(B.finRatio - A.finRatio).toFixed(2)}×</td></tr>
+        <tr><td>Base Tube Metal Mass 基管净重</td><td>${A.tubeMass.toFixed(1)} kg</td><td>${B.tubeMass.toFixed(1)} kg</td><td>${(B.tubeMass - A.tubeMass).toFixed(1)} kg</td></tr>
+        <tr><td>Fin Metal Mass 翅片净重</td><td>${A.finMass.toFixed(1)} kg</td><td>${B.finMass.toFixed(1)} kg</td><td>${(B.finMass - A.finMass).toFixed(1)} kg</td></tr>
+        <tr><td><strong>Total Bare-Core Metal Mass 裸芯总干重</strong></td><td><strong>${A.coreMass.toFixed(1)} kg</strong></td><td><strong>${B.coreMass.toFixed(1)} kg</strong></td><td><strong>${massPct}%</strong></td></tr>
+        <tr><td>Face Air Velocity 迎面风速</td><td>${A.faceVel.toFixed(2)} m/s</td><td>${B.faceVel.toFixed(2)} m/s</td><td>${velWarn}</td></tr>
       </tbody>
     </table></div>`;
 }
+
+function syncFpiInputsFromMm() {
+  ['a', 'b'].forEach(p => {
+    const fpEl = document.getElementById(p + '_fp');
+    const fpiEl = document.getElementById(p + '_fpi_sync');
+    if (fpEl && fpiEl) {
+      const m = Number(fpEl.value);
+      if (Number.isFinite(m) && m > 0) fpiEl.value = (25.4 / m).toFixed(1);
+    }
+  });
+}
+
+function setSelectByPrefix(id, textPrefix) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  for (let i = 0; i < el.options.length; i++) {
+    if (el.options[i].text.indexOf(textPrefix) !== -1) {
+      el.selectedIndex = i;
+      return;
+    }
+  }
+}
+
+function applyAuditPreset(kind) {
+  const presets = {
+    underspec: {
+      a: { L: 1500, H: 1000, rows: 4, pt: 50, od: 25, wt: 2.0, tmat: '316L', fod: 50, fp: 3.2, ft: 0.4, fmat: '316L', flow: 15000 },
+      b: { L: 1500, H: 1000, rows: 3, pt: 50, od: 25, wt: 1.2, tmat: '304', fod: 48, fp: 4.2, ft: 0.3, fmat: 'Aluminum', flow: 15000 }
+    },
+    ahu_ok: {
+      a: { L: 1600, H: 900, rows: 4, pt: 25.4, od: 9.52, wt: 0.6, tmat: 'Copper TP2', fod: 21, fp: 2.1, ft: 0.15, fmat: 'Aluminum', flow: 12000 },
+      b: { L: 1600, H: 900, rows: 4, pt: 25.4, od: 9.52, wt: 0.6, tmat: 'Copper TP2', fod: 21, fp: 2.1, ft: 0.15, fmat: 'Aluminum', flow: 12000 }
+    },
+    laundry: {
+      a: { L: 1800, H: 1200, rows: 4, pt: 55, od: 25, wt: 2.5, tmat: 'ND Steel 09CrCuSb', fod: 52, fp: 4.5, ft: 0.5, fmat: 'Carbon Steel', flow: 18000 },
+      b: { L: 1800, H: 1200, rows: 4, pt: 55, od: 25, wt: 2.5, tmat: 'Carbon Steel 20#', fod: 52, fp: 4.5, ft: 0.5, fmat: 'Carbon Steel', flow: 18000 }
+    }
+  };
+  const pr = presets[kind];
+  if (!pr) return;
+  ['a', 'b'].forEach(p => {
+    const s = pr[p];
+    ['L', 'H', 'rows', 'pt', 'od', 'wt', 'fod', 'fp', 'ft', 'flow'].forEach(k => {
+      document.getElementById(p + '_' + k).value = s[k];
+    });
+    setSelectByPrefix(p + '_tmat', s.tmat);
+    setSelectByPrefix(p + '_fmat', s.fmat);
+  });
+  syncFpiInputsFromMm();
+  runQuoteAudit();
+}
+
+function mountBidirectionalFpiSync() {
+  ['a', 'b'].forEach(p => {
+    const fpEl = document.getElementById(p + '_fp');
+    if (!fpEl || document.getElementById(p + '_fpi_sync')) return;
+    const wrap = document.createElement('small');
+    wrap.style.cssText = 'display:block;margin-top:4px;font-size:0.78rem;color:#475569;font-weight:400;';
+    const initVal = Number(fpEl.value);
+    const initFpi = (Number.isFinite(initVal) && initVal > 0 ? 25.4 / initVal : 8.0).toFixed(1);
+    wrap.innerHTML = '或填 FPI (片/英寸): <input id="' + p + '_fpi_sync" type="number" step="0.5" min="1" max="30" value="' + initFpi + '" style="width:72px;padding:2px 5px;font-size:0.8rem;">';
+    fpEl.insertAdjacentElement('afterend', wrap);
+    const fpiEl = document.getElementById(p + '_fpi_sync');
+    fpiEl.addEventListener('input', function() {
+      const v = Number(this.value);
+      if (Number.isFinite(v) && v > 0) {
+        fpEl.value = (25.4 / v).toFixed(2);
+        runQuoteAudit();
+      }
+    });
+    fpEl.addEventListener('input', function() {
+      const m = Number(this.value);
+      if (Number.isFinite(m) && m > 0) {
+        fpiEl.value = (25.4 / m).toFixed(1);
+      }
+      runQuoteAudit();
+    });
+  });
+}
+
+document.getElementById('btn_run_audit').addEventListener('click', runQuoteAudit);
+document.querySelectorAll('[data-audit-preset]').forEach(btn => {
+  btn.addEventListener('click', () => applyAuditPreset(btn.dataset.auditPreset));
+});
+['a', 'b'].forEach(p => {
+  ['L', 'H', 'rows', 'pt', 'od', 'wt', 'tmat', 'fod', 'ft', 'fmat', 'flow'].forEach(k => {
+    const el = document.getElementById(p + '_' + k);
+    if (el) {
+      el.addEventListener('input', runQuoteAudit);
+      el.addEventListener('change', runQuoteAudit);
+    }
+  });
+});
+mountBidirectionalFpiSync();
 runQuoteAudit();
 </script>
 

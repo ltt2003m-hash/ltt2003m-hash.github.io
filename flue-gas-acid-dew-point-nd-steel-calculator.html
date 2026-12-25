@@ -326,28 +326,37 @@ footer.site-footer a:hover { text-decoration: underline; }
     </div>
     
 <section class="card">
-  <h2>Tool A: Verhoff-Banchero (1974) Sulfuric-Acid Dew-Point Calculator</h2>
-  <p>Predict sulfuric acid ($H_2SO_4$) condensation temperature in atmospheric sulfur-bearing flue gas (kilns, paint/coating ovens, biomass/oil drying lines) using the standard <strong>Verhoff &amp; Banchero (1974)</strong> correlation: <code>1000 / T_dp(K) = 2.276 - 0.02943 ln(P_H2O) - 0.0858 ln(P_SO3) + 0.0062 ln(P_H2O) ln(P_SO3)</code> (partial pressures in mmHg).</p>
+  <h2>Tool A: Verhoff-Banchero (1974) Sulfuric-Acid Dew-Point &amp; Alloy Selector (烟气酸露点与选材向导)</h2>
+  <p>Predict sulfuric acid (H₂SO₄) condensation temperature in atmospheric sulfur-bearing flue gas (kilns, paint/coating ovens, biomass/oil drying lines) using <strong>Verhoff &amp; Banchero (1974)</strong>: <code>1000 / T_dp(K) = 2.276 - 0.02943 ln(P_H2O) - 0.0858 ln(P_SO3) + 0.0062 ln(P_H2O) ln(P_SO3)</code> (partial pressures in mmHg).</p>
   <div class="tool-panel">
-    <div class="form-grid">
-      <label class="field">Flue Gas H₂O Moisture (% vol)<input id="dp_h2o" type="number" step="0.5" value="8.0"></label>
-      <label class="field">Flue Gas SO₃ Concentration (ppm vol)<input id="dp_so3" type="number" step="1" value="10"></label>
-      <label class="field">Gas Pressure (atm abs, ~1.0 atm)<input id="dp_patm" type="number" step="0.01" value="1.00"></label>
-      <label class="field">Coldest Tube-Wall Temp (°C)<input id="dp_twall" type="number" step="1" value="125"></label>
+    <div style="margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+      <strong style="font-size:0.86rem;color:#334155;">常见燃料场景一键预设 (Fuel Scenario Presets):</strong>
+      <button type="button" class="btn btn-outline" style="padding:5px 10px;font-size:0.82rem;" data-dp-preset="gas">天然气锅炉/烘干 (16% H2O / 1.5 ppm SO3)</button>
+      <button type="button" class="btn btn-outline" style="padding:5px 10px;font-size:0.82rem;" data-dp-preset="biomass">生物质干燥炉 (12% H2O / 6 ppm SO3)</button>
+      <button type="button" class="btn btn-outline" style="padding:5px 10px;font-size:0.82rem;" data-dp-preset="coal">燃煤窑炉/热风炉 (8% H2O / 18 ppm SO3)</button>
+      <button type="button" class="btn btn-outline" style="padding:5px 10px;font-size:0.82rem;" data-dp-preset="heavyoil">重油/高硫尾气 (10% H2O / 38 ppm SO3)</button>
     </div>
-    <button class="btn btn-primary" type="button" onclick="calcDewPoint()">Calculate Acid Dew Point</button>
+    <div class="form-grid">
+      <label class="field">Flue Gas H₂O Moisture 烟气水蒸气含量 (% vol, 0&lt;x&lt;100)<input id="dp_h2o" type="number" step="0.5" min="0.1" max="99.9" value="8.0"></label>
+      <label class="field">Flue Gas SO₃ 烟气三氧化硫浓度 (ppm vol, 0&lt;x≤10000)<input id="dp_so3" type="number" step="1" min="0.1" max="10000" value="10"></label>
+      <label class="field">Optional HCl 可选氯化氢浓度 (ppmv, Kiang 1981 红线)<input id="dp_hcl" type="number" min="0" step="5" value="0"></label>
+      <label class="field">Gas Pressure 烟气绝压 (atm abs, &gt;0)<input id="dp_patm" type="number" step="0.01" min="0.01" value="1.00"></label>
+      <label class="field">Coldest Tube-Wall Temp 最低金属壁温 (°C)<input id="dp_twall" type="number" step="1" value="125"></label>
+    </div>
+    <button class="btn btn-primary" type="button" id="btn_calc_dp">Calculate Acid Dew Point 计算酸露点与选材</button>
+    <div id="dp_verdict" class="callout" role="status" aria-live="polite" style="margin-top:12px;"></div>
     <div id="dp_out" class="kpi-grid"></div>
   </div>
 </section>
 
 <section class="card">
-  <h2>Tool B: Saturated Steam Air-Heater Thermal &amp; Condensate Calculator (IAPWS-IF97 Table)</h2>
+  <h2>Tool B: Saturated Steam Air-Heater Thermal &amp; Condensate Calculator (蒸汽换热器热负荷与疏水量 · IAPWS-IF97)</h2>
   <div class="tool-panel">
     <div class="form-grid">
-      <label class="field">Air Volume Flow (m³/h @ 20°C)<input id="st_air" type="number" value="12000"></label>
-      <label class="field">Air Inlet Temp (°C)<input id="st_tin" type="number" value="20"></label>
-      <label class="field">Air Outlet Temp (°C)<input id="st_tout" type="number" value="95"></label>
-      <label class="field">Saturated Steam Gauge Pressure (MPa g)
+      <label class="field">Air Volume Flow 风量 (m³/h @ 20°C)<input id="st_air" type="number" step="100" min="1" value="12000"></label>
+      <label class="field">Air Inlet Temp 进风温度 (°C)<input id="st_tin" type="number" step="1" value="20"></label>
+      <label class="field">Air Outlet Temp 出风温度 (°C)<input id="st_tout" type="number" step="1" value="95"></label>
+      <label class="field">Saturated Steam Gauge Pressure 饱和蒸汽表压 (MPa g)
         <select id="st_p">
           <option value="0.2">0.2 MPa g (133.5°C, h_fg = 2163 kJ/kg)</option>
           <option value="0.4" selected>0.4 MPa g (151.8°C, h_fg = 2108 kJ/kg)</option>
@@ -357,7 +366,7 @@ footer.site-footer a:hover { text-decoration: underline; }
         </select>
       </label>
     </div>
-    <button class="btn btn-primary" type="button" onclick="calcSteam()">Compute Heat Duty &amp; Condensate</button>
+    <button class="btn btn-primary" type="button" id="btn_calc_steam">Compute Heat Duty &amp; Condensate 计算热负荷与疏水量</button>
     <div id="st_out" class="kpi-grid"></div>
   </div>
 </section>
@@ -412,49 +421,170 @@ footer.site-footer a:hover { text-decoration: underline; }
 </footer>
   
 <script>
+function readNumStrict(id) {
+  const el = document.getElementById(id);
+  if (!el) return NaN;
+  const raw = String(el.value).trim();
+  if (raw === '') return NaN;
+  const v = Number(raw);
+  return Number.isFinite(v) ? v : NaN;
+}
+
 function calcDewPoint() {
-  const h2oPct = parseFloat(document.getElementById('dp_h2o').value);
-  const so3Ppm = parseFloat(document.getElementById('dp_so3').value);
-  const pAtm = parseFloat(document.getElementById('dp_patm').value);
-  const tWall = parseFloat(document.getElementById('dp_twall').value);
-  const pH2O = Math.max(1e-6, (h2oPct / 100.0) * pAtm * 760.0);
-  const pSO3 = Math.max(1e-8, (so3Ppm / 1e6) * pAtm * 760.0);
+  const h2oPct = readNumStrict('dp_h2o');
+  const so3Ppm = readNumStrict('dp_so3');
+  const hclPpm = readNumStrict('dp_hcl');
+  const pAtm = readNumStrict('dp_patm');
+  const tWall = readNumStrict('dp_twall');
+
+  const errs = [];
+  if (!Number.isFinite(h2oPct) || h2oPct <= 0 || h2oPct >= 100) errs.push('烟气水蒸气含量 H₂O 必须在 0 < H₂O < 100 (% vol) 范围内。');
+  if (!Number.isFinite(so3Ppm) || so3Ppm <= 0 || so3Ppm > 10000) errs.push('三氧化硫浓度 SO₃ 必须在 0 < SO₃ ≤ 10000 (ppmv) 范围内。');
+  if (!Number.isFinite(hclPpm) || hclPpm < 0) errs.push('氯化氢浓度 HCl 必须 ≥ 0 ppmv。');
+  if (!Number.isFinite(pAtm) || pAtm <= 0) errs.push('烟气绝压 Pressure 必须 > 0 atm。');
+  if (!Number.isFinite(tWall) || tWall <= -273.15) errs.push('最低管壁温度 T_wall 必须为有效摄氏温度 (> -273.15 °C，支持填 0 °C)。');
+
+  const verdictEl = document.getElementById('dp_verdict');
+  const outEl = document.getElementById('dp_out');
+  if (errs.length > 0) {
+    verdictEl.style.background = '#fef2f2';
+    verdictEl.style.borderColor = '#dc2626';
+    verdictEl.style.color = '#7f1d1d';
+    verdictEl.innerHTML = `<strong>🛑 输入参数有误 (Input Validation Blocked):</strong><ul style="margin:6px 0 0 18px;padding:0;">${errs.map(e => `<li>${e}</li>`).join('')}</ul>`;
+    outEl.innerHTML = '';
+    return;
+  }
+
+  const pH2O = (h2oPct / 100.0) * pAtm * 760.0;
+  const pSO3 = (so3Ppm / 1e6) * pAtm * 760.0;
   const lnH = Math.log(pH2O);
   const lnS = Math.log(pSO3);
   const invT = 2.276 - 0.02943 * lnH - 0.0858 * lnS + 0.0062 * lnH * lnS;
+  if (!Number.isFinite(invT) || invT <= 0) {
+    verdictEl.style.background = '#fef2f2';
+    verdictEl.style.borderColor = '#dc2626';
+    verdictEl.style.color = '#7f1d1d';
+    verdictEl.innerHTML = '<strong>🛑 参数超出 Verhoff-Banchero 公式热力学适用范围，请核对烟气组分。</strong>';
+    outEl.innerHTML = '';
+    return;
+  }
+
   const tK = 1000.0 / invT;
   const tC = tK - 273.15;
+  const pH2OBar = (h2oPct / 100.0) * pAtm * 1.01325;
+  const pSO3Bar = (so3Ppm / 1e6) * pAtm * 1.01325;
+  const tOkkes = 203.25 + 27.6 * Math.log10(pH2OBar) + 10.83 * Math.log10(pSO3Bar) + 1.06 * Math.pow(Math.max(1e-6, Math.log10(pSO3Bar) + 8.0), 2.19);
+  const tZN = 150.0 + 11.664 * lnS + 8.1328 * lnH - 0.383226 * lnS * lnH;
+  const lnRw = Math.log(Math.max(1e-9, (h2oPct / 100.0) * pAtm * 101.325) / 0.61121);
+  const tWaterDp = (243.04 * lnRw) / (17.625 - lnRw);
+  const tHcl = hclPpm > 0 ? Math.max(tWaterDp, 1000.0 / (3.7368 - 0.1591 * lnH - 0.0326 * Math.log((hclPpm / 1e6) * pAtm * 760) + 0.00269 * lnH * Math.log((hclPpm / 1e6) * pAtm * 760)) - 273.15) : null;
   const margin = tWall - tC;
+
   let rec = 'Safe hot-end zone (>20°C above T_dp): 20# carbon steel or 304 feasible.';
-  if (margin <= 0) rec = 'BELOW ACID DEW POINT: Use replaceable 09CrCuSb (ND Steel) HF-welded cold-end module (<0.1 MPa atmospheric air preheater).';
-  else if (margin <= 20) rec = 'TRANSITION RISK ZONE (0–20°C margin): Specify 09CrCuSb (ND Steel) cold-end rows to prevent local corner condensation.';
-  document.getElementById('dp_out').innerHTML = `
-    <div class="kpi"><div class="k-label">Acid Dew Point (T_dp)</div><div class="k-val">${tC.toFixed(1)} °C</div></div>
-    <div class="kpi"><div class="k-label">Wall Margin (T_wall - T_dp)</div><div class="k-val">${margin >= 0 ? '+' : ''}${margin.toFixed(1)} °C</div></div>
-    <div class="kpi" style="grid-column: span 2;"><div class="k-label">Metallurgical Guidance</div><div style="font-size:0.9rem;margin-top:4px;font-weight:600;color:#0f172a;">${rec}</div></div>`;
+  if (tHcl !== null && (tWall - tHcl) <= 10) {
+    rec = 'METALLURGICAL VETO (Kiang 1981 T_dp,HCl=' + tHcl.toFixed(1) + ' °C): Condensing HCl attacks BOTH 09CrCuSb ND steel & 316L! Raise inlet air temp so T_wall > ' + (tHcl + 15).toFixed(0) + ' °C.';
+    verdictEl.style.background = '#fef2f2';
+    verdictEl.style.borderColor = '#dc2626';
+    verdictEl.style.color = '#7f1d1d';
+    verdictEl.innerHTML = `<strong>🛑 采购白话结论：存在盐酸结露风险，普通碳钢、304/316L 和 ND 钢都会腐蚀！</strong> 当前最低壁温 (${tWall.toFixed(1)} °C) 接近或低于 HCl 露点 (${tHcl.toFixed(1)} °C)，<strong>必须先加装预热器</strong>将金属壁温抬高至 ${(tHcl + 15).toFixed(0)} °C 以上。`;
+  } else if (margin <= 0) {
+    rec = 'BELOW ACID DEW POINT: Use replaceable 09CrCuSb (ND Steel) HF-welded cold-end module (<0.1 MPa atmospheric air preheater).';
+    verdictEl.style.background = '#fffbeb';
+    verdictEl.style.borderColor = '#d97706';
+    verdictEl.style.color = '#78350f';
+    verdictEl.innerHTML = `<strong>⚠️ 采购白话结论：低于酸露点，必须选用 09CrCuSb (ND 钢) 耐酸高频焊冷端模块！</strong> 壁温 (${tWall.toFixed(1)} °C) 已低于硫酸露点 (${tC.toFixed(1)} °C)，不能使用普通 20# 碳钢或 304，否则极易酸蚀穿孔。`;
+  } else if (margin <= 20) {
+    rec = 'TRANSITION RISK ZONE (0–20°C margin): Specify 09CrCuSb (ND Steel) cold-end rows to prevent local corner condensation.';
+    verdictEl.style.background = '#fffbeb';
+    verdictEl.style.borderColor = '#d97706';
+    verdictEl.style.color = '#78350f';
+    verdictEl.innerHTML = `<strong>⚠️ 采购白话结论：处于酸露点过渡风险区 (+${margin.toFixed(1)} °C 裕度)，建议选用 09CrCuSb (ND 钢)！</strong> 冷端边角局部温度可能低于酸露点，选用 ND 钢可避免边角腐蚀穿孔。`;
+  } else {
+    verdictEl.style.background = '#f0fdf4';
+    verdictEl.style.borderColor = '#16a34a';
+    verdictEl.style.color = '#14532d';
+    verdictEl.innerHTML = `<strong>✅ 采购白话结论：安全热端区，可选用 20# 碳钢或 304 不锈钢！</strong> 当前壁温高出硫酸酸露点 <strong>+${margin.toFixed(1)} °C</strong>（&gt; 20 °C 安全裕度），常规选材即可。`;
+  }
+
+  outEl.innerHTML = `
+    <div class="kpi"><div class="k-label">Acid Dew Point 硫酸酸露点 (Verhoff-Banchero 1974)</div><div class="k-val">${tC.toFixed(1)} °C</div><div style="font-size:0.76rem;color:#475569;margin-top:3px;">ZareNezhad (2009): ${tZN.toFixed(1)}°C · Okkes (1987): ${tOkkes.toFixed(1)}°C · H2O DP: ${tWaterDp.toFixed(1)}°C</div></div>
+    <div class="kpi"><div class="k-label">Wall Margin 壁温裕度 (T_wall - T_dp)</div><div class="k-val">${margin >= 0 ? '+' : ''}${margin.toFixed(1)} °C</div></div>
+    <div class="kpi" style="grid-column: span 2;"><div class="k-label">Metallurgical Guidance 选材工程结论</div><div style="font-size:0.9rem;margin-top:4px;font-weight:600;color:#0f172a;">${rec}</div></div>`;
 }
+
 const STEAM_TBL = {
-  "0.2": { t: 133.5, hfg: 2163 },
-  "0.4": { t: 151.8, hfg: 2108 },
-  "0.6": { t: 165.0, hfg: 2066 },
-  "0.8": { t: 175.4, hfg: 2030 },
-  "1.0": { t: 184.1, hfg: 1999 }
+  '0.2': { t: 133.5, hfg: 2163 },
+  '0.4': { t: 151.8, hfg: 2108 },
+  '0.6': { t: 165.0, hfg: 2066 },
+  '0.8': { t: 175.4, hfg: 2030 },
+  '1.0': { t: 184.1, hfg: 1999 }
 };
+
 function calcSteam() {
-  const airM3h = parseFloat(document.getElementById('st_air').value);
-  const tin = parseFloat(document.getElementById('st_tin').value);
-  const tout = parseFloat(document.getElementById('st_tout').value);
+  const airM3h = readNumStrict('st_air');
+  const tin = readNumStrict('st_tin');
+  const tout = readNumStrict('st_tout');
   const sp = STEAM_TBL[document.getElementById('st_p').value];
+  const stOut = document.getElementById('st_out');
+
+  const errs = [];
+  if (!Number.isFinite(airM3h) || airM3h <= 0) errs.push('风量 Air Volume Flow 必须 > 0 m³/h。');
+  if (!Number.isFinite(tin) || tin <= -273.15) errs.push('进风温度 Air Inlet Temp 必须为有效摄氏温度。');
+  if (!Number.isFinite(tout) || tout <= -273.15) errs.push('出风温度 Air Outlet Temp 必须为有效摄氏温度。');
+  if (Number.isFinite(tin) && Number.isFinite(tout) && tout <= tin) errs.push('加热工况下，出风温度必须大于进风温度 (T_out > T_in)。');
+  if (Number.isFinite(tout) && sp && tout >= sp.t) errs.push(`出风温度 (${tout.toFixed(1)} °C) 不能高于或等于当前蒸汽饱和温度 (${sp.t} °C)。`);
+
+  if (errs.length > 0) {
+    stOut.innerHTML = `<div class="callout" style="grid-column:1 / -1;background:#fef2f2;border-color:#dc2626;color:#7f1d1d;"><strong>🛑 蒸汽核算输入有误：</strong>${errs.join(' ')}</div>`;
+    return;
+  }
+
   const mAirKgS = (airM3h * 1.204) / 3600.0;
-  const qKw = Math.max(0, mAirKgS * 1.006 * (tout - tin));
+  const qKw = mAirKgS * 1.006 * (tout - tin);
   const condKgH = (qKw * 3600.0) / sp.hfg;
   const dt1 = sp.t - tin, dt2 = sp.t - tout;
   const lmtd = (dt1 > 0 && dt2 > 0 && Math.abs(dt1 - dt2) > 0.01) ? (dt1 - dt2) / Math.log(dt1 / dt2) : Math.max(0, dt2);
-  document.getElementById('st_out').innerHTML = `
-    <div class="kpi"><div class="k-label">Thermal Duty (Q)</div><div class="k-val">${qKw.toFixed(1)} kW</div></div>
-    <div class="kpi"><div class="k-label">Steam Condensate Flow</div><div class="k-val">${condKgH.toFixed(1)} kg/h</div></div>
-    <div class="kpi"><div class="k-label">Steam Temp / LMTD</div><div class="k-val">${sp.t}°C / ${lmtd.toFixed(1)} K</div></div>`;
+  stOut.innerHTML = `
+    <div class="kpi"><div class="k-label">Thermal Duty 热负荷 (Q)</div><div class="k-val">${qKw.toFixed(1)} kW</div></div>
+    <div class="kpi"><div class="k-label">Steam Condensate 理论蒸汽凝结水量</div><div class="k-val">${condKgH.toFixed(1)} kg/h</div></div>
+    <div class="kpi"><div class="k-label">Steam Temp / LMTD 蒸汽温度/对数温差</div><div class="k-val">${sp.t}°C / ${lmtd.toFixed(1)} K</div></div>`;
 }
+
+function applyDpPreset(kind) {
+  const presets = {
+    gas: { h2o: 16, so3: 1.5, hcl: 0, twall: 125 },
+    biomass: { h2o: 12, so3: 6, hcl: 0, twall: 125 },
+    coal: { h2o: 8, so3: 18, hcl: 0, twall: 125 },
+    heavyoil: { h2o: 10, so3: 38, hcl: 0, twall: 125 }
+  };
+  const pr = presets[kind];
+  if (!pr) return;
+  document.getElementById('dp_h2o').value = pr.h2o;
+  document.getElementById('dp_so3').value = pr.so3;
+  document.getElementById('dp_hcl').value = pr.hcl;
+  document.getElementById('dp_twall').value = pr.twall;
+  calcDewPoint();
+}
+
+document.getElementById('btn_calc_dp').addEventListener('click', calcDewPoint);
+document.getElementById('btn_calc_steam').addEventListener('click', calcSteam);
+document.querySelectorAll('[data-dp-preset]').forEach(btn => {
+  btn.addEventListener('click', () => applyDpPreset(btn.dataset.dpPreset));
+});
+['dp_h2o', 'dp_so3', 'dp_hcl', 'dp_patm', 'dp_twall'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) {
+    el.addEventListener('input', calcDewPoint);
+    el.addEventListener('change', calcDewPoint);
+  }
+});
+['st_air', 'st_tin', 'st_tout', 'st_p'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) {
+    el.addEventListener('input', calcSteam);
+    el.addEventListener('change', calcSteam);
+  }
+});
 calcDewPoint();
 calcSteam();
 </script>

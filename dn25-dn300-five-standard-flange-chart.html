@@ -324,25 +324,51 @@ footer.site-footer a:hover { text-decoration: underline; }
     </div>
     
 <section class="card">
-  <h2>Interactive Caliper Matcher (DN25 to DN300 / 1" to 12")</h2>
-  <p>Measure four dimensions on the existing heat-exchanger nozzle flange with a tape measure or vernier caliper — <strong>Outside Diameter (OD)</strong>, <strong>Bolt Circle Diameter (PCD/BCD)</strong>, <strong>Bolt Hole Count (N)</strong>, and <strong>Hole Diameter (Ø)</strong> — to identify the closest standard instantaneously.</p>
+  <h2>Interactive Caliper Matcher &amp; 1:1 R12 DXF Exporter (法兰卡尺反查与 R12 DXF 一键导出)</h2>
+  <div class="callout" style="background:#f0f9ff;border-color:#7dd3fc;margin-top:8px;">
+    <strong>普通采购 3 步快速上手 (3-Step Buyer Guide — No CAD Background Needed):</strong>
+    <ol style="margin:6px 0 0 18px;padding:0;">
+      <li><strong>第 1 步 · 量尺寸或点下方示例：</strong>用卷尺/卡尺量法兰<strong>外圈总直径 (OD)</strong>、<strong>两颗对角螺丝孔中心距 (PCD)</strong> 和<strong>孔数</strong>（管子挡住拉不直尺子？量相邻两孔中心距 <code>L</code> 自动算）。</li>
+      <li><strong>第 2 步 · 核对孔位示意图与陷阱提示：</strong>右侧自动按 1:1 比例画孔位，并提示俄标/欧标/美标/日标尺寸陷阱（如 DN100 俄标外径 215 mm vs 欧标/国标 220 mm；DN65 欧标 8 孔 vs 老旧 4 孔）。</li>
+      <li><strong>第 3 步 · 直接下载 DXF 图纸发给工厂：</strong>无需安装 AutoCAD，直接点击“下载 1:1 R12 DXF 图纸”即可发给车间下料，或下方一键生成询盘单。</li>
+    </ol>
+  </div>
+  <div style="margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+    <strong style="font-size:0.86rem;color:#334155;">常见现场一键示例 (Quick Presets):</strong>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-flange-preset="gost100">老旧俄标 DN100 (OD 215)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-flange-preset="en100">常见欧标/国标 DN100 (OD 220)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-flange-preset="en65">现代欧标 DN65 8孔 (OD 185)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-flange-preset="ansi100">美标 4 寸 (PCD 190.5)</button>
+    <button class="btn btn-outline" type="button" style="padding:5px 10px;font-size:0.82rem;" data-flange-preset="chord100">管子挡住尺子？测相邻两孔中心距</button>
+  </div>
   <div class="tool-panel">
-    <div class="form-grid">
-      <label class="field">Measured OD (mm)<input id="f_od" type="number" step="0.1" value="215"></label>
-      <label class="field">Measured PCD / BCD (mm)<input id="f_pcd" type="number" step="0.1" value="180"></label>
-      <label class="field">Bolt Hole Count (N)<input id="f_n" type="number" step="1" value="8"></label>
-      <label class="field">Bolt Hole Ø (mm)<input id="f_hole" type="number" step="0.1" value="18"></label>
-      <label class="field">Filter by DN (Optional)
-        <select id="f_dn">
-          <option value="ALL">All DN25–DN300</option>
-          <option value="DN25">DN25 (1" / 25A)</option><option value="DN32">DN32 (1-1/4" / 32A)</option><option value="DN40">DN40 (1-1/2" / 40A)</option><option value="DN50">DN50 (2" / 50A)</option><option value="DN65">DN65 (2-1/2" / 65A)</option><option value="DN80">DN80 (3" / 80A)</option><option value="DN100">DN100 (4" / 100A)</option><option value="DN125">DN125 (5" / 125A)</option><option value="DN150">DN150 (6" / 150A)</option><option value="DN200">DN200 (8" / 200A)</option><option value="DN250">DN250 (10" / 250A)</option><option value="DN300">DN300 (12" / 300A)</option>
-        </select>
-      </label>
-    </div>
-    <div class="cta-row" style="margin-top:0">
-      <button class="btn btn-primary" type="button" onclick="runFlangeMatch()">Match Standard</button>
-      <a class="btn btn-outline" href="data/global_flange_dimensions_dn25_dn300_5std.csv" download>Download 60-Row CSV</a>
-      <a class="btn btn-outline" href="data/global_flange_dimensions_dn25_dn300_5std.json" download>Download JSON</a>
+    <div class="grid-2" style="align-items:start;">
+      <div>
+        <div class="form-grid">
+          <label class="field">Flange OD 法兰外圈总直径 (mm)<input id="f_od" type="number" step="0.1" min="0.1" value="215"></label>
+          <label class="field">Bolt Circle PCD 两颗对角螺丝孔中心距 (mm)<input id="f_pcd" type="number" step="0.1" min="0.1" value="180"><small style="display:block;margin-top:4px;font-size:0.78rem;color:#475569;font-weight:400;">管子挡住尺子？测相邻两孔中心距 L (mm): <input id="f_chord" type="number" step="0.1" min="0.1" placeholder="e.g. 68.9" aria-label="Adjacent hole chord length in mm" style="width:86px;padding:2px 5px;font-size:0.8rem;"><span id="chord_hint" style="display:block;color:#0c4a6e;font-weight:600;margin-top:2px;"></span></small></label>
+          <label class="field">Bolt Hole Count 螺丝孔总数 (个)<input id="f_n" type="number" step="1" min="3" value="8"></label>
+          <label class="field">Bolt Hole Ø 单个螺丝孔直径 (mm)<input id="f_hole" type="number" step="0.1" min="0.1" value="18"></label>
+          <label class="field">Filter by DN 公称通径筛选 (可选)
+            <select id="f_dn">
+              <option value="ALL">All DN25–DN300 (全部通径)</option>
+              <option value="DN25">DN25 (1" / 25A)</option><option value="DN32">DN32 (1-1/4" / 32A)</option><option value="DN40">DN40 (1-1/2" / 40A)</option><option value="DN50">DN50 (2" / 50A)</option><option value="DN65">DN65 (2-1/2" / 65A)</option><option value="DN80">DN80 (3" / 80A)</option><option value="DN100">DN100 (4" / 100A)</option><option value="DN125">DN125 (5" / 125A)</option><option value="DN150">DN150 (6" / 150A)</option><option value="DN200">DN200 (8" / 200A)</option><option value="DN250">DN250 (10" / 250A)</option><option value="DN300">DN300 (12" / 300A)</option>
+            </select>
+          </label>
+        </div>
+        <div class="cta-row" style="margin-top:0">
+          <button class="btn btn-primary" type="button" id="btn_match_flange">Match Standard 匹配标准并预览</button>
+          <button class="btn btn-outline" type="button" id="btn_download_flange_dxf">Download Matched R12 DXF (下载 1:1 DXF 图纸)</button>
+          <a class="btn btn-outline" href="data/global_flange_dimensions_dn25_dn300_5std.csv" download>Download 60-Row CSV</a>
+          <a class="btn btn-outline" href="data/global_flange_dimensions_dn25_dn300_5std.json" download>Download JSON</a>
+        </div>
+        <div id="flange_status" class="callout" role="status" aria-live="polite" style="margin-top:12px;"></div>
+      </div>
+      <div style="text-align:center;border:1px solid var(--line);border-radius:8px;padding:12px;background:#ffffff;">
+        <strong style="display:block;margin-bottom:6px;font-size:0.92rem;">1:1 Scaled Top-Match Blueprint Preview (孔位示意图)</strong>
+        <svg id="flange_svg" viewBox="0 0 320 320" width="260" height="260" role="img" aria-label="Matched flange engineering blueprint"></svg>
+        <p id="flange_svg_caption" style="font-size:0.83rem;color:var(--muted);margin:6px 0 0;"></p>
+      </div>
     </div>
     <div id="flange_results" style="margin-top:14px;"></div>
   </div>
@@ -369,7 +395,7 @@ footer.site-footer a:hover { text-decoration: underline; }
         </tr>
       </thead>
       <tbody>
-        <tr><td><strong>DN25</strong><br><small>1" / 25A</small></td><td>OD 115 / PCD 85<br>4 × Ø14</td><td>OD 108 / PCD 79.4<br>4 × Ø15.9</td><td>OD 125 / PCD 90<br>4 × Ø19</td><td><strong>OD 115</strong> / PCD 85<br>4 × Ø14</td><td>EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm &amp; JIS 90 mm do NOT mate.</td></tr><tr><td><strong>DN32</strong><br><small>1-1/4" / 32A</small></td><td>OD 140 / PCD 100<br>4 × Ø18</td><td>OD 117.5 / PCD 88.9<br>4 × Ø15.9</td><td>OD 135 / PCD 100<br>4 × Ø19</td><td><strong>OD 135</strong> / PCD 100<br>4 × Ø18</td><td>GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes.</td></tr><tr><td><strong>DN40</strong><br><small>1-1/2" / 40A</small></td><td>OD 150 / PCD 110<br>4 × Ø18</td><td>OD 127 / PCD 98.4<br>4 × Ø15.9</td><td>OD 140 / PCD 105<br>4 × Ø19</td><td><strong>OD 145</strong> / PCD 110<br>4 × Ø18</td><td>GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD.</td></tr><tr><td><strong>DN50</strong><br><small>2" / 50A</small></td><td>OD 165 / PCD 125<br>4 × Ø18</td><td>OD 152.4 / PCD 120.7<br>4 × Ø19.1</td><td>OD 155 / PCD 120<br>4 × Ø19</td><td><strong>OD 160</strong> / PCD 125<br>4 × Ø18</td><td>GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper.</td></tr><tr><td><strong>DN65</strong><br><small>2-1/2" / 65A</small></td><td>OD 185 / PCD 145<br>4 / 8* × Ø18</td><td>OD 177.8 / PCD 139.7<br>4 × Ø19.1</td><td>OD 175 / PCD 140<br>4 × Ø19</td><td><strong>OD 180</strong> / PCD 145<br>4 × Ø18</td><td>EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!</td></tr><tr><td><strong>DN80</strong><br><small>3" / 80A</small></td><td>OD 200 / PCD 160<br>8 × Ø18</td><td>OD 190.5 / PCD 152.4<br>4 × Ø19.1</td><td>OD 185 / PCD 150<br>8 × Ø19</td><td><strong>OD 195</strong> / PCD 160<br>8 × Ø18</td><td>ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants).</td></tr><tr><td><strong>DN100</strong><br><small>4" / 100A</small></td><td>OD 220 / PCD 180<br>8 × Ø18</td><td>OD 228.6 / PCD 190.5<br>8 × Ø19.1</td><td>OD 210 / PCD 175<br>8 × Ø19</td><td><strong>OD 215</strong> / PCD 180<br>8 × Ø18</td><td>Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm.</td></tr><tr><td><strong>DN125</strong><br><small>5" / 125A</small></td><td>OD 250 / PCD 210<br>8 × Ø18</td><td>OD 254 / PCD 215.9<br>8 × Ø22.4</td><td>OD 250 / PCD 210<br>8 × Ø23</td><td><strong>OD 245</strong> / PCD 210<br>8 × Ø18</td><td>JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm.</td></tr><tr><td><strong>DN150</strong><br><small>6" / 150A</small></td><td>OD 285 / PCD 240<br>8 × Ø22</td><td>OD 279.4 / PCD 241.3<br>8 × Ø22.4</td><td>OD 280 / PCD 240<br>8 × Ø23</td><td><strong>OD 280</strong> / PCD 240<br>8 × Ø22</td><td>Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm.</td></tr><tr><td><strong>DN200</strong><br><small>8" / 200A</small></td><td>OD 340 / PCD 295<br>12 × Ø22</td><td>OD 342.9 / PCD 298.5<br>8 × Ø22.4</td><td>OD 330 / PCD 290<br>12 × Ø23</td><td><strong>OD 335</strong> / PCD 295<br>12 × Ø22</td><td>ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm.</td></tr><tr><td><strong>DN250</strong><br><small>10" / 250A</small></td><td>OD 405 / PCD 355<br>12 × Ø26</td><td>OD 406.4 / PCD 362<br>12 × Ø25.4</td><td>OD 400 / PCD 355<br>12 × Ø25</td><td><strong>OD 405</strong> / PCD 355<br>12 × Ø26</td><td>EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm.</td></tr><tr><td><strong>DN300</strong><br><small>12" / 300A</small></td><td>OD 460 / PCD 410<br>12 × Ø26</td><td>OD 482.6 / PCD 431.8<br>12 × Ø25.4</td><td>OD 445 / PCD 400<br>16 × Ø25</td><td><strong>OD 460</strong> / PCD 410<br>12 × Ø26</td><td>JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm).</td></tr>
+        <tr><td><strong>DN25</strong><br><small>1" / 25A</small></td><td>OD 115 / PCD 85<br>4 × Ø14</td><td>OD 108 / PCD 79.4<br>4 × Ø15.9</td><td>OD 125 / PCD 90<br>4 × Ø19</td><td><strong>OD 115</strong> / PCD 85<br>4 × Ø14</td><td>EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm &amp; JIS 90 mm do NOT mate.</td></tr><tr><td><strong>DN32</strong><br><small>1-1/4" / 32A</small></td><td>OD 140 / PCD 100<br>4 × Ø18</td><td>OD 117.5 / PCD 88.9<br>4 × Ø15.9</td><td>OD 135 / PCD 100<br>4 × Ø19</td><td><strong>OD 135</strong> / PCD 100<br>4 × Ø18</td><td>GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes.</td></tr><tr><td><strong>DN40</strong><br><small>1-1/2" / 40A</small></td><td>OD 150 / PCD 110<br>4 × Ø18</td><td>OD 127 / PCD 98.4<br>4 × Ø15.9</td><td>OD 140 / PCD 105<br>4 × Ø19</td><td><strong>OD 145</strong> / PCD 110<br>4 × Ø18</td><td>GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD.</td></tr><tr><td><strong>DN50</strong><br><small>2" / 50A</small></td><td>OD 165 / PCD 125<br>4 × Ø18</td><td>OD 152.4 / PCD 120.7<br>4 × Ø19.1</td><td>OD 155 / PCD 120<br>4 × Ø19</td><td><strong>OD 160</strong> / PCD 125<br>4 × Ø18</td><td>GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper.</td></tr><tr><td><strong>DN65</strong><br><small>2-1/2" / 65A</small></td><td>OD 185 / PCD 145<br>HG 4 / EN 8* × Ø18</td><td>OD 177.8 / PCD 139.7<br>4 × Ø19.1</td><td>OD 175 / PCD 140<br>4 × Ø19</td><td><strong>OD 180</strong> / PCD 145<br>4 × Ø18</td><td>Modern EN 1092-1 DN65 PN16 specifies 8 holes (legacy DIN/HG/GOST use 4 holes)—ALWAYS count holes!</td></tr><tr><td><strong>DN80</strong><br><small>3" / 80A</small></td><td>OD 200 / PCD 160<br>8 × Ø18</td><td>OD 190.5 / PCD 152.4<br>4 × Ø19.1</td><td>OD 185 / PCD 150<br>8 × Ø19</td><td><strong>OD 195</strong> / PCD 160<br>8 × Ø18</td><td>ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants).</td></tr><tr><td><strong>DN100</strong><br><small>4" / 100A</small></td><td>OD 220 / PCD 180<br>8 × Ø18</td><td>OD 228.6 / PCD 190.5<br>8 × Ø19.1</td><td>OD 210 / PCD 175<br>8 × Ø19</td><td><strong>OD 215</strong> / PCD 180<br>8 × Ø18</td><td>Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm.</td></tr><tr><td><strong>DN125</strong><br><small>5" / 125A</small></td><td>OD 250 / PCD 210<br>8 × Ø18</td><td>OD 254 / PCD 215.9<br>8 × Ø22.4</td><td>OD 250 / PCD 210<br>8 × Ø23</td><td><strong>OD 245</strong> / PCD 210<br>8 × Ø18</td><td>JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm.</td></tr><tr><td><strong>DN150</strong><br><small>6" / 150A</small></td><td>OD 285 / PCD 240<br>8 × Ø22</td><td>OD 279.4 / PCD 241.3<br>8 × Ø22.4</td><td>OD 280 / PCD 240<br>8 × Ø23</td><td><strong>OD 280</strong> / PCD 240<br>8 × Ø22</td><td>Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm.</td></tr><tr><td><strong>DN200</strong><br><small>8" / 200A</small></td><td>OD 340 / PCD 295<br>12 × Ø22</td><td>OD 342.9 / PCD 298.5<br>8 × Ø22.4</td><td>OD 330 / PCD 290<br>12 × Ø23</td><td><strong>OD 335</strong> / PCD 295<br>12 × Ø22</td><td>ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm.</td></tr><tr><td><strong>DN250</strong><br><small>10" / 250A</small></td><td>OD 405 / PCD 355<br>12 × Ø26</td><td>OD 406.4 / PCD 362<br>12 × Ø25.4</td><td>OD 400 / PCD 355<br>12 × Ø25</td><td><strong>OD 405</strong> / PCD 355<br>12 × Ø26</td><td>EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm.</td></tr><tr><td><strong>DN300</strong><br><small>12" / 300A</small></td><td>OD 460 / PCD 410<br>12 × Ø26</td><td>OD 482.6 / PCD 431.8<br>12 × Ø25.4</td><td>OD 445 / PCD 400<br>16 × Ø25</td><td><strong>OD 460</strong> / PCD 410<br>12 × Ø26</td><td>JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm).</td></tr>
       </tbody>
     </table>
   </div>
@@ -415,30 +441,295 @@ footer.site-footer a:hover { text-decoration: underline; }
 </footer>
   
 <script>
-const FLANGE_DATA = [{"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 108.0, "pcd_mm": 79.4, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "25A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 125.0, "pcd_mm": 90.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 140.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 140.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 117.5, "pcd_mm": 88.9, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "32A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 135.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 135.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 150.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 150.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 127.0, "pcd_mm": 98.4, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "40A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 140.0, "pcd_mm": 105.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 145.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 165.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 165.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 152.4, "pcd_mm": 120.7, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "50A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 155.0, "pcd_mm": 120.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 160.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "Modern EN 1092-1 DN65 PN16 specifies 8 holes (older 4 holes); verify hole count. EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 177.8, "pcd_mm": 139.7, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "65A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 175.0, "pcd_mm": 140.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 180.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 200.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 200.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 190.5, "pcd_mm": 152.4, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "80A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 185.0, "pcd_mm": 150.0, "bolt_count": 8, "bolt_hole_mm": 19.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 195.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 220.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 220.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 228.6, "pcd_mm": 190.5, "bolt_count": 8, "bolt_hole_mm": 19.1, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "100A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 210.0, "pcd_mm": 175.0, "bolt_count": 8, "bolt_hole_mm": 19.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 215.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 254.0, "pcd_mm": 215.9, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "125A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 23.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 245.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 285.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 285.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 279.4, "pcd_mm": 241.3, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "150A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 280.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 23.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 280.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 340.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 340.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 342.9, "pcd_mm": 298.5, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "200A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 330.0, "pcd_mm": 290.0, "bolt_count": 12, "bolt_hole_mm": 23.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 335.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 406.4, "pcd_mm": 362.0, "bolt_count": 12, "bolt_hole_mm": 25.4, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "250A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 400.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 25.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 482.6, "pcd_mm": 431.8, "bolt_count": 12, "bolt_hole_mm": 25.4, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "300A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 445.0, "pcd_mm": 400.0, "bolt_count": 16, "bolt_hole_mm": 25.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}];
+const FLANGE_DATA = [{"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 108.0, "pcd_mm": 79.4, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "25A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 125.0, "pcd_mm": 90.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN25", "dn_mm": 25, "nps_inch": "1\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 115.0, "pcd_mm": 85.0, "bolt_count": 4, "bolt_hole_mm": 14.0, "notes": "EN/HG/GOST share 85 mm PCD; ANSI 79.4 mm & JIS 90 mm do NOT mate."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 140.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 140.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 117.5, "pcd_mm": 88.9, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "32A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 135.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN32", "dn_mm": 32, "nps_inch": "1-1/4\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 135.0, "pcd_mm": 100.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 135 mm (5 mm smaller than EN 140 mm); JIS shares 100 mm PCD with 19 mm holes."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 150.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 150.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 127.0, "pcd_mm": 98.4, "bolt_count": 4, "bolt_hole_mm": 15.9, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "40A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 140.0, "pcd_mm": 105.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN40", "dn_mm": 40, "nps_inch": "1-1/2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 145.0, "pcd_mm": 110.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 145 mm vs EN 150 mm; JIS 105 mm and ANSI 98.4 mm differ on PCD."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 165.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 165.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 152.4, "pcd_mm": 120.7, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "50A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 155.0, "pcd_mm": 120.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN50", "dn_mm": 50, "nps_inch": "2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 160.0, "pcd_mm": 125.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "GOST Row 1 OD is 160 mm vs EN 165 mm; ANSI 120.7 mm and JIS 120.0 mm are 0.7 mm apart—verify with caliper."}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 185.0, "pcd_mm": 145.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Modern EN 1092-1 DN65 PN16 specifies 8 holes (older 4 holes); verify hole count. EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 177.8, "pcd_mm": 139.7, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "65A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 175.0, "pcd_mm": 140.0, "bolt_count": 4, "bolt_hole_mm": 19.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN65", "dn_mm": 65, "nps_inch": "2-1/2\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 180.0, "pcd_mm": 145.0, "bolt_count": 4, "bolt_hole_mm": 18.0, "notes": "EN 1092-1 DN65 PN16 exists in 4-hole (legacy/HG/GOST) and 8-hole (newer EN) patterns—ALWAYS count holes!"}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 200.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 200.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 190.5, "pcd_mm": 152.4, "bolt_count": 4, "bolt_hole_mm": 19.1, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "80A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 185.0, "pcd_mm": 150.0, "bolt_count": 8, "bolt_hole_mm": 19.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN80", "dn_mm": 80, "nps_inch": "3\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 195.0, "pcd_mm": 160.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "ANSI 3-inch Class 150 has ONLY 4 bolts vs 8 bolts on EN/HG/JIS/GOST (legacy GOST 12820 DN80 also had 4-hole variants)."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 220.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 220.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 228.6, "pcd_mm": 190.5, "bolt_count": 8, "bolt_hole_mm": 19.1, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "100A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 210.0, "pcd_mm": 175.0, "bolt_count": 8, "bolt_hole_mm": 19.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN100", "dn_mm": 100, "nps_inch": "4\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 215.0, "pcd_mm": 180.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "Classic retrofit trap: all 5 standards have 8 holes, yet GOST Row 1 OD=215 mm, JIS PCD=175 mm, ANSI PCD=190.5 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 254.0, "pcd_mm": 215.9, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "125A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 250.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 23.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN125", "dn_mm": 125, "nps_inch": "5\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 245.0, "pcd_mm": 210.0, "bolt_count": 8, "bolt_hole_mm": 18.0, "notes": "JIS 125A shares 210 mm PCD with EN/HG/GOST but uses larger 23 mm holes (M20 vs M16); GOST OD=245 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 285.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 285.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 279.4, "pcd_mm": 241.3, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "150A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 280.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 23.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN150", "dn_mm": 150, "nps_inch": "6\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 280.0, "pcd_mm": 240.0, "bolt_count": 8, "bolt_hole_mm": 22.0, "notes": "Dangerously close PCDs: EN/HG/GOST/JIS=240 mm vs ANSI=241.3 mm (1.3 mm mismatch); GOST/JIS OD=280 mm vs EN 285 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 340.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 340.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 342.9, "pcd_mm": 298.5, "bolt_count": 8, "bolt_hole_mm": 22.4, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "200A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 330.0, "pcd_mm": 290.0, "bolt_count": 12, "bolt_hole_mm": 23.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN200", "dn_mm": 200, "nps_inch": "8\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 335.0, "pcd_mm": 295.0, "bolt_count": 12, "bolt_hole_mm": 22.0, "notes": "ANSI 8-inch Class 150 has 8 holes vs 12 holes on EN/HG/GOST/JIS; GOST Row 1 OD=335 mm vs EN 340 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 406.4, "pcd_mm": 362.0, "bolt_count": 12, "bolt_hole_mm": 25.4, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "250A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 400.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 25.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN250", "dn_mm": 250, "nps_inch": "10\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 405.0, "pcd_mm": 355.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "EN/HG/GOST PN16 PCD is 355 mm (do NOT confuse with PN10 350 mm); ANSI PCD is 362.0 mm."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "HG/T 20592-2009", "pressure_class": "PN16", "region": "China (European Metric Series)", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "EN 1092-1", "pressure_class": "PN16", "region": "Europe / UK / Ukraine", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "ANSI/ASME B16.5", "pressure_class": "Class 150", "region": "North America / Global Petrochemical", "od_mm": 482.6, "pcd_mm": 431.8, "bolt_count": 12, "bolt_hole_mm": 25.4, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "300A", "standard": "JIS B2220", "pressure_class": "10K", "region": "Japan / East & Southeast Asia", "od_mm": 445.0, "pcd_mm": 400.0, "bolt_count": 16, "bolt_hole_mm": 25.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}, {"dn": "DN300", "dn_mm": 300, "nps_inch": "12\"", "standard": "GOST 33259-2015", "pressure_class": "PN16 (Row 1)", "region": "CIS / Russia / Kazakhstan / EAEU", "od_mm": 460.0, "pcd_mm": 410.0, "bolt_count": 12, "bolt_hole_mm": 26.0, "notes": "JIS 300A 10K jumps to 16 bolts on 400 mm PCD; EN/HG/GOST PN16 uses 12 bolts on 410 mm PCD (PN10 is 400 mm)."}];
+let currentTopFlange = FLANGE_DATA.find(r => r.dn === 'DN100' && r.standard.includes('GOST')) || FLANGE_DATA[0];
+
+function toAsciiSafe(s) {
+  return String(s || '').replace(/[^\x20-\x7E]/g, '?');
+}
+
+function buildFlangeR12Dxf(rec) {
+  const od = Number(rec.od_mm), pcd = Number(rec.pcd_mm), dn = Number(rec.dn_mm);
+  const bc = Number(rec.bolt_count), bh = Number(rec.bolt_hole_mm);
+  if (![od, pcd, dn, bc, bh].every(v => Number.isFinite(v) && v > 0) || !Number.isInteger(bc) || bc < 3 || pcd + bh >= od || dn >= pcd) {
+    throw new Error('Invalid flange geometry for R12 DXF generation.');
+  }
+  const span = (od * 0.65).toFixed(3);
+  const cl = (od / 2 + 18).toFixed(4);
+  const out = [
+    '0','SECTION','2','HEADER',
+    '9','$ACADVER','1','AC1009',
+    '9','$MEASUREMENT','70','1',
+    '9','$LUNITS','70','2',
+    '9','$EXTMIN','10','-' + span,'20','-' + span,'30','0.0',
+    '9','$EXTMAX','10',span,'20',span,'30','0.0',
+    '0','ENDSEC',
+    '0','SECTION','2','TABLES',
+    '0','TABLE','2','LTYPE','70','2',
+    '0','LTYPE','2','CONTINUOUS','70','0','3','Solid line','72','65','73','0','40','0.0',
+    '0','LTYPE','2','DASHDOT','70','0','3','Center line','72','65','73','4','40','18.0','49','10.0','49','-3.0','49','2.0','49','-3.0',
+    '0','ENDTAB',
+    '0','TABLE','2','LAYER','70','7',
+    '0','LAYER','2','0','70','0','62','7','6','CONTINUOUS',
+    '0','LAYER','2','OUTLINE','70','0','62','7','6','CONTINUOUS',
+    '0','LAYER','2','BORE','70','0','62','4','6','CONTINUOUS',
+    '0','LAYER','2','PCD','70','0','62','1','6','DASHDOT',
+    '0','LAYER','2','BOLTS','70','0','62','3','6','CONTINUOUS',
+    '0','LAYER','2','CENTER','70','0','62','2','6','DASHDOT',
+    '0','LAYER','2','TEXT','70','0','62','7','6','CONTINUOUS',
+    '0','ENDTAB','0','ENDSEC',
+    '0','SECTION','2','BLOCKS','0','ENDSEC',
+    '0','SECTION','2','ENTITIES',
+    '0','CIRCLE','8','OUTLINE','10','0.0000','20','0.0000','30','0.0','40',(od/2).toFixed(4),
+    '0','CIRCLE','8','BORE','10','0.0000','20','0.0000','30','0.0','40',(dn/2).toFixed(4),
+    '0','CIRCLE','8','PCD','10','0.0000','20','0.0000','30','0.0','40',(pcd/2).toFixed(4),
+    '0','LINE','8','CENTER','10','-' + cl,'20','0.0000','30','0.0','11',cl,'21','0.0000','31','0.0',
+    '0','LINE','8','CENTER','10','0.0000','20','-' + cl,'30','0.0','11','0.0000','21',cl,'31','0.0'
+  ];
+  for (let i = 0; i < bc; i++) {
+    const theta = (2 * Math.PI * i / bc) + (Math.PI / bc);
+    const bx = ((pcd / 2) * Math.cos(theta)).toFixed(4);
+    const by = ((pcd / 2) * Math.sin(theta)).toFixed(4);
+    out.push('0','CIRCLE','8','BOLTS','10',bx,'20',by,'30','0.0','40',(bh/2).toFixed(4));
+  }
+  const tx = (-od / 2).toFixed(4);
+  out.push('0','TEXT','8','TEXT','10',tx,'20',(-od / 2 - 22).toFixed(4),'30','0.0','40','6.00','1',toAsciiSafe(`MAZELU Heat Exchange | ${rec.dn} ${rec.standard} ${rec.pressure_class} (1:1 mm R12)`));
+  out.push('0','TEXT','8','TEXT','10',tx,'20',(-od / 2 - 34).toFixed(4),'30','0.0','40','5.00','1',toAsciiSafe(`OD=${od}mm PCD=${pcd}mm ${bc}xDia.${bh}mm | sales@wxjnhr.com`));
+  out.push('0','ENDSEC','0','EOF');
+  return out.join('\n') + '\n';
+}
+
+function downloadFlangeDxf(rec) {
+  const targetRec = rec || currentTopFlange;
+  const statusEl = document.getElementById('flange_status');
+  if (!targetRec) {
+    statusEl.style.background = '#fef2f2';
+    statusEl.style.borderColor = '#dc2626';
+    statusEl.style.color = '#7f1d1d';
+    statusEl.innerHTML = '<strong>🛑 无法下载：</strong>请先修正输入尺寸并匹配出合法法兰后再导出 DXF。';
+    return;
+  }
+  try {
+    const text = buildFlangeR12Dxf(targetRec);
+    const blob = new Blob([text], { type: 'application/dxf' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const slug = targetRec.standard.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    a.href = url;
+    a.download = `${targetRec.dn.toLowerCase()}-${slug}-r12.dxf`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  } catch (err) {
+    statusEl.style.background = '#fef2f2';
+    statusEl.style.borderColor = '#dc2626';
+    statusEl.style.color = '#7f1d1d';
+    statusEl.innerHTML = '<strong>🛑 几何参数非法，已阻止生成错误 DXF：</strong>' + err.message;
+  }
+}
+
+function renderFlangeSvg(rec) {
+  const svg = document.getElementById('flange_svg');
+  const cap = document.getElementById('flange_svg_caption');
+  if (!svg || !rec) return;
+  const scale = 250 / rec.od_mm;
+  const cx = 160, cy = 160;
+  let holes = '';
+  for (let i = 0; i < rec.bolt_count; i++) {
+    const th = (2 * Math.PI * i / rec.bolt_count) + (Math.PI / rec.bolt_count);
+    const hx = cx + (rec.pcd_mm / 2) * scale * Math.cos(th);
+    const hy = cy + (rec.pcd_mm / 2) * scale * Math.sin(th);
+    holes += `<circle cx="${hx.toFixed(2)}" cy="${hy.toFixed(2)}" r="${((rec.bolt_hole_mm / 2) * scale).toFixed(2)}" fill="#fff" stroke="#0c4a6e" stroke-width="1.6"/>`;
+  }
+  svg.innerHTML = `
+    <line x1="18" y1="${cy}" x2="302" y2="${cy}" stroke="#94a3b8" stroke-dasharray="6,4"/>
+    <line x1="${cx}" y1="18" x2="${cx}" y2="302" stroke="#94a3b8" stroke-dasharray="6,4"/>
+    <circle cx="${cx}" cy="${cy}" r="${((rec.od_mm/2)*scale).toFixed(2)}" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+    <circle cx="${cx}" cy="${cy}" r="${((rec.pcd_mm/2)*scale).toFixed(2)}" fill="none" stroke="#b45309" stroke-width="1.4" stroke-dasharray="5,3"/>
+    <circle cx="${cx}" cy="${cy}" r="${((rec.dn_mm/2)*scale).toFixed(2)}" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    ${holes}
+  `;
+  if (cap) {
+    cap.textContent = `${rec.dn} ${rec.standard} (${rec.pressure_class}) — OD ${rec.od_mm} mm | PCD ${rec.pcd_mm} mm | ${rec.bolt_count}×Ø${rec.bolt_hole_mm} mm`;
+  }
+}
+
+function parseOptionalPositive(rawVal, label, integerOnly) {
+  const trimmed = String(rawVal || '').trim();
+  if (trimmed === '') return { present: false, valid: true, value: null };
+  const num = Number(trimmed);
+  if (!Number.isFinite(num) || num <= 0) {
+    return { present: true, valid: false, error: `${label} 必须是大于 0 的有效数字（当前输入无效，已阻止生成错误匹配）。` };
+  }
+  if (integerOnly && (!Number.isInteger(num) || num < 3)) {
+    return { present: true, valid: false, error: `${label} 必须是大于等于 3 的整数（常见法兰为 4、8、12 或 16 孔）。` };
+  }
+  return { present: true, valid: true, value: num };
+}
+
+function showFlangeError(msg) {
+  currentTopFlange = null;
+  const statusEl = document.getElementById('flange_status');
+  statusEl.style.background = '#fef2f2';
+  statusEl.style.borderColor = '#dc2626';
+  statusEl.style.color = '#7f1d1d';
+  statusEl.innerHTML = `<strong>🛑 输入有误 / 尺寸矛盾：</strong>${msg}`;
+  document.getElementById('flange_results').innerHTML = '';
+  const svg = document.getElementById('flange_svg');
+  if (svg) svg.innerHTML = '<text x="160" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">几何尺寸有误，请检查左侧红色提示</text>';
+  const cap = document.getElementById('flange_svg_caption');
+  if (cap) cap.textContent = '已阻止无效尺寸渲染与 DXF 下载';
+}
+
 function runFlangeMatch() {
-  const od = parseFloat(document.getElementById('f_od').value);
-  const pcd = parseFloat(document.getElementById('f_pcd').value);
-  const n = parseInt(document.getElementById('f_n').value, 10);
-  const hole = parseFloat(document.getElementById('f_hole').value);
+  const odP = parseOptionalPositive(document.getElementById('f_od').value, 'Flange OD 法兰外径', false);
+  const pcdP = parseOptionalPositive(document.getElementById('f_pcd').value, 'Bolt Circle PCD 对角中心距', false);
+  const boltsP = parseOptionalPositive(document.getElementById('f_n').value, 'Bolt Hole Count 螺丝孔数', true);
+  const holeP = parseOptionalPositive(document.getElementById('f_hole').value, 'Bolt Hole Ø 螺丝孔直径', false);
   const dnFilter = document.getElementById('f_dn').value;
-  let pool = FLANGE_DATA.filter(r => dnFilter === 'ALL' || r.dn === dnFilter);
+
+  for (const item of [odP, pcdP, boltsP, holeP]) {
+    if (!item.valid) {
+      showFlangeError(item.error);
+      return;
+    }
+  }
+  if (!odP.present && !pcdP.present && !boltsP.present && !holeP.present && dnFilter === 'ALL') {
+    showFlangeError('请至少输入外径 OD、对角中心距 PCD 或孔数中的一项，或点击上方“常见现场一键示例”。');
+    return;
+  }
+
+  const od = odP.value, pcd = pcdP.value, n = boltsP.value, hole = holeP.value;
+  if (od !== null && pcd !== null && pcd >= od) {
+    showFlangeError(`螺丝孔中心距 PCD (${pcd} mm) 必须小于法兰外径 OD (${od} mm)，否则孔位在法兰外部。`);
+    return;
+  }
+  if (od !== null && pcd !== null && hole !== null && (pcd + hole >= od)) {
+    showFlangeError(`几何物理矛盾：PCD (${pcd} mm) + 孔径 (${hole} mm) = ${(pcd + hole).toFixed(1)} mm >= 外径 OD (${od} mm)，螺栓孔已超出法兰外缘！`);
+    return;
+  }
+  if (pcd !== null && hole !== null && n !== null) {
+    const minChord = pcd * Math.sin(Math.PI / n);
+    if (hole >= minChord) {
+      showFlangeError(`几何物理矛盾：${n} 孔布置在 PCD ${pcd} mm 上时，相邻孔中心距仅 ${minChord.toFixed(1)} mm，无法容纳 Ø${hole} mm 的孔（相邻孔会打穿重叠）。`);
+      return;
+    }
+  }
+
+  const pool = FLANGE_DATA.filter(r => dnFilter === 'ALL' || r.dn === dnFilter);
   const scored = pool.map(r => {
-    const dOd = isNaN(od) ? 0 : Math.abs(r.od_mm - od);
-    const dPcd = isNaN(pcd) ? 0 : Math.abs(r.pcd_mm - pcd);
-    const dN = isNaN(n) ? 0 : Math.abs(r.bolt_count - n) * 25;
-    const dH = isNaN(hole) ? 0 : Math.abs(r.bolt_hole_mm - hole) * 3;
-    return { ...r, score: dOd + dPcd * 2.5 + dN + dH, dOd, dPcd, dHole: isNaN(hole) ? 0 : Math.abs(r.bolt_hole_mm - hole) };
+    const dOd = od === null ? 0 : Math.abs(r.od_mm - od);
+    const dPcd = pcd === null ? 0 : Math.abs(r.pcd_mm - pcd);
+    const dN = n === null ? 0 : Math.abs(r.bolt_count - n) * 25;
+    const dH = hole === null ? 0 : Math.abs(r.bolt_hole_mm - hole) * 3;
+    return { ...r, score: dOd + dPcd * 2.5 + dN + dH, dOd, dPcd, dHole: hole === null ? 0 : Math.abs(r.bolt_hole_mm - hole) };
   }).sort((a, b) => a.score - b.score).slice(0, 5);
-  let html = '<div class="table-wrap"><table><thead><tr><th>Rank</th><th>Standard</th><th>Size / Class</th><th>Spec OD / PCD / Holes</th><th>Deviation (ΔOD / ΔPCD)</th><th>Status</th></tr></thead><tbody>';
+
+  currentTopFlange = scored[0] || null;
+  if (currentTopFlange) {
+    renderFlangeSvg(currentTopFlange);
+    const exactMatch = currentTopFlange.dPcd <= 1.0 && currentTopFlange.dOd <= 2.0 && (n === null || currentTopFlange.bolt_count === n);
+    const statusEl = document.getElementById('flange_status');
+    if (exactMatch) {
+      statusEl.style.background = '#f0fdf4';
+      statusEl.style.borderColor = '#16a34a';
+      statusEl.style.color = '#14532d';
+      statusEl.innerHTML = `<strong>✅ 已精准匹配 (Matched):</strong> ${currentTopFlange.dn} <strong>${currentTopFlange.standard}</strong> (${currentTopFlange.pressure_class}) — 外径 OD ${currentTopFlange.od_mm} mm · 中心距 PCD ${currentTopFlange.pcd_mm} mm · ${currentTopFlange.bolt_count}×Ø${currentTopFlange.bolt_hole_mm} mm。<br><small>${currentTopFlange.notes}</small>`;
+    } else {
+      statusEl.style.background = '#fffbeb';
+      statusEl.style.borderColor = '#d97706';
+      statusEl.style.color = '#78350f';
+      statusEl.innerHTML = `<strong>⚠️ 近似候选 (Closest Match — 请核对差异):</strong> 最接近标准为 ${currentTopFlange.dn} <strong>${currentTopFlange.standard}</strong>（ΔOD ${currentTopFlange.dOd.toFixed(1)} mm / ΔPCD ${currentTopFlange.dPcd.toFixed(1)} mm）。${currentTopFlange.notes}`;
+    }
+  }
+
+  let html = '<div class="table-wrap"><table><thead><tr><th>Rank</th><th>Standard</th><th>Size / Class</th><th>Spec OD / PCD / Holes</th><th>Deviation (ΔOD / ΔPCD)</th><th>Status &amp; R12 DXF</th></tr></thead><tbody>';
   scored.forEach((r, idx) => {
-    const ok = r.dPcd <= 1.0 && r.dOd <= 2.0 && (isNaN(n) || r.bolt_count === n);
+    const ok = r.dPcd <= 1.0 && r.dOd <= 2.0 && (n === null || r.bolt_count === n);
     const tag = ok ? '<span class="badge" style="background:#dcfce7;color:#166534;">EXACT / CLOSE MATCH</span>' : '<span class="badge badge-warn">CHECK DIFFERENCE</span>';
-    html += `<tr><td>#${idx+1}</td><td><strong>${r.standard}</strong><br><small>${r.region}</small></td><td>${r.dn} (${r.nps_inch})<br>${r.pressure_class}</td><td>OD ${r.od_mm} / PCD ${r.pcd_mm}<br>${r.bolt_count} × Ø${r.bolt_hole_mm}</td><td>ΔOD ${r.dOd.toFixed(1)} mm<br>ΔPCD ${r.dPcd.toFixed(1)} mm</td><td>${tag}<br><small>${r.notes}</small></td></tr>`;
+    html += `<tr><td>#${idx+1}</td><td><strong>${r.standard}</strong><br><small>${r.region}</small></td><td>${r.dn} (${r.nps_inch})<br>${r.pressure_class}</td><td>OD ${r.od_mm} / PCD ${r.pcd_mm}<br>${r.bolt_count} × Ø${r.bolt_hole_mm}</td><td>ΔOD ${r.dOd.toFixed(1)} mm<br>ΔPCD ${r.dPcd.toFixed(1)} mm</td><td>${tag}<br><small>${r.notes}</small><br><button type="button" class="btn btn-outline btn-row-dxf" data-dn="${r.dn}" data-std="${r.standard}" style="margin-top:6px;padding:3px 9px;font-size:0.78rem;">Download R12 DXF</button></td></tr>`;
   });
   html += '</tbody></table></div>';
-  document.getElementById('flange_results').innerHTML = html;
+  const resEl = document.getElementById('flange_results');
+  resEl.innerHTML = html;
+  resEl.querySelectorAll('.btn-row-dxf').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const rec = FLANGE_DATA.find(item => item.dn === btn.dataset.dn && item.standard === btn.dataset.std);
+      if (rec) downloadFlangeDxf(rec);
+    });
+  });
 }
+
+function updatePcdFromChord() {
+  const chordEl = document.getElementById('f_chord');
+  const hintEl = document.getElementById('chord_hint');
+  if (!chordEl) return;
+  const rawL = String(chordEl.value || '').trim();
+  if (rawL === '') {
+    if (hintEl) hintEl.textContent = '';
+    return;
+  }
+  const L = Number(rawL);
+  const N = Number(String(document.getElementById('f_n').value || '').trim());
+  if (!Number.isFinite(L) || L <= 0) {
+    if (hintEl) hintEl.textContent = '相邻孔距 L 须 > 0 mm';
+    return;
+  }
+  if (!Number.isInteger(N) || N < 3) {
+    if (hintEl) hintEl.textContent = '请先填合法孔数 N (>=3)';
+    return;
+  }
+  const calcPcd = L / Math.sin(Math.PI / N);
+  document.getElementById('f_pcd').value = calcPcd.toFixed(1);
+  if (hintEl) hintEl.textContent = `已反算对角中心距 PCD = ${calcPcd.toFixed(1)} mm (${N} 孔)`;
+  runFlangeMatch();
+}
+
+function applyFlangePreset(kind) {
+  const map = {
+    gost100: { dn: 'DN100', od: '215', pcd: '180', n: '8', hole: '18', chord: '' },
+    en100: { dn: 'DN100', od: '220', pcd: '180', n: '8', hole: '18', chord: '' },
+    en65: { dn: 'DN65', od: '185', pcd: '145', n: '8', hole: '18', chord: '' },
+    ansi100: { dn: 'DN100', od: '228.6', pcd: '190.5', n: '8', hole: '19.1', chord: '' },
+    chord100: { dn: 'DN100', od: '215', pcd: '', n: '8', hole: '18', chord: '68.9' }
+  };
+  const pr = map[kind];
+  if (!pr) return;
+  document.getElementById('f_dn').value = pr.dn;
+  document.getElementById('f_od').value = pr.od;
+  document.getElementById('f_pcd').value = pr.pcd;
+  document.getElementById('f_n').value = pr.n;
+  document.getElementById('f_hole').value = pr.hole;
+  document.getElementById('f_chord').value = pr.chord;
+  if (pr.chord) {
+    updatePcdFromChord();
+  } else {
+    const hintEl = document.getElementById('chord_hint');
+    if (hintEl) hintEl.textContent = '';
+    runFlangeMatch();
+  }
+}
+
+document.getElementById('btn_match_flange').addEventListener('click', runFlangeMatch);
+document.getElementById('btn_download_flange_dxf').addEventListener('click', () => downloadFlangeDxf(currentTopFlange));
+document.getElementById('f_chord').addEventListener('input', updatePcdFromChord);
+document.querySelectorAll('[data-flange-preset]').forEach(btn => {
+  btn.addEventListener('click', () => applyFlangePreset(btn.dataset.flangePreset));
+});
+['f_od', 'f_pcd', 'f_n', 'f_hole', 'f_dn'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) {
+    el.addEventListener('input', () => {
+      if (id === 'f_n' && String(document.getElementById('f_chord').value || '').trim() !== '') {
+        updatePcdFromChord();
+      } else {
+        runFlangeMatch();
+      }
+    });
+    el.addEventListener('change', runFlangeMatch);
+  }
+});
 runFlangeMatch();
 </script>
 

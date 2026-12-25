@@ -38,7 +38,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 2865,
+      "dxf_bytes": 3520,
       "stl_triangles": 1200,
       "stl_bytes": 60084,
       "non_manifold_edges": 0
@@ -69,7 +69,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 3149,
+      "dxf_bytes": 3804,
       "stl_triangles": 1392,
       "stl_bytes": 69684,
       "non_manifold_edges": 0
@@ -100,7 +100,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 3147,
+      "dxf_bytes": 3802,
       "stl_triangles": 1392,
       "stl_bytes": 69684,
       "non_manifold_edges": 0
@@ -131,7 +131,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 3561,
+      "dxf_bytes": 4216,
       "stl_triangles": 1680,
       "stl_bytes": 84084,
       "non_manifold_edges": 0
@@ -162,7 +162,7 @@
         "split_sections": 1,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 3013,
+      "dxf_bytes": 3668,
       "stl_triangles": 1296,
       "stl_bytes": 64884,
       "non_manifold_edges": 0
@@ -193,7 +193,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 2722,
+      "dxf_bytes": 3377,
       "stl_triangles": 1104,
       "stl_bytes": 55284,
       "non_manifold_edges": 0
@@ -224,7 +224,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 2866,
+      "dxf_bytes": 3521,
       "stl_triangles": 1200,
       "stl_bytes": 60084,
       "non_manifold_edges": 0
@@ -255,7 +255,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 3560,
+      "dxf_bytes": 4215,
       "stl_triangles": 1680,
       "stl_bytes": 84084,
       "non_manifold_edges": 0
@@ -286,7 +286,7 @@
         "split_sections": 1,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 5095,
+      "dxf_bytes": 5750,
       "stl_triangles": 2736,
       "stl_bytes": 136884,
       "non_manifold_edges": 0
@@ -317,7 +317,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 6199,
+      "dxf_bytes": 6854,
       "stl_triangles": 3504,
       "stl_bytes": 175284,
       "non_manifold_edges": 0
@@ -348,7 +348,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 6745,
+      "dxf_bytes": 7400,
       "stl_triangles": 3888,
       "stl_bytes": 194484,
       "non_manifold_edges": 0
@@ -379,7 +379,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 7311,
+      "dxf_bytes": 7966,
       "stl_triangles": 4272,
       "stl_bytes": 213684,
       "non_manifold_edges": 0
@@ -410,7 +410,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 5908,
+      "dxf_bytes": 6563,
       "stl_triangles": 3312,
       "stl_bytes": 165684,
       "non_manifold_edges": 0
@@ -441,7 +441,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 5636,
+      "dxf_bytes": 6291,
       "stl_triangles": 3120,
       "stl_bytes": 156084,
       "non_manifold_edges": 0
@@ -472,7 +472,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 5088,
+      "dxf_bytes": 5743,
       "stl_triangles": 2736,
       "stl_bytes": 136884,
       "non_manifold_edges": 0
@@ -503,7 +503,7 @@
         "split_sections": 1,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 7031,
+      "dxf_bytes": 7686,
       "stl_triangles": 4080,
       "stl_bytes": 204084,
       "non_manifold_edges": 0
@@ -534,7 +534,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 9929,
+      "dxf_bytes": 10584,
       "stl_triangles": 6096,
       "stl_bytes": 304884,
       "non_manifold_edges": 0
@@ -565,7 +565,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 10359,
+      "dxf_bytes": 11014,
       "stl_triangles": 6384,
       "stl_bytes": 319284,
       "non_manifold_edges": 0
@@ -596,7 +596,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 11598,
+      "dxf_bytes": 12253,
       "stl_triangles": 7248,
       "stl_bytes": 362484,
       "non_manifold_edges": 0
@@ -627,7 +627,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 9516,
+      "dxf_bytes": 10171,
       "stl_triangles": 5808,
       "stl_bytes": 290484,
       "non_manifold_edges": 0
@@ -658,7 +658,7 @@
         "split_sections": 1,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 10501,
+      "dxf_bytes": 11156,
       "stl_triangles": 6384,
       "stl_bytes": 319284,
       "non_manifold_edges": 0
@@ -689,7 +689,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 10360,
+      "dxf_bytes": 11015,
       "stl_triangles": 6384,
       "stl_bytes": 319284,
       "non_manifold_edges": 0
@@ -720,7 +720,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 9513,
+      "dxf_bytes": 10168,
       "stl_triangles": 5808,
       "stl_bytes": 290484,
       "non_manifold_edges": 0
@@ -751,7 +751,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 8694,
+      "dxf_bytes": 9349,
       "stl_triangles": 5232,
       "stl_bytes": 261684,
       "non_manifold_edges": 0
@@ -782,7 +782,7 @@
         "split_sections": 1,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 14140,
+      "dxf_bytes": 14795,
       "stl_triangles": 8880,
       "stl_bytes": 444084,
       "non_manifold_edges": 0
@@ -813,7 +813,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 16729,
+      "dxf_bytes": 17384,
       "stl_triangles": 10800,
       "stl_bytes": 540084,
       "non_manifold_edges": 0
@@ -844,7 +844,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 17844,
+      "dxf_bytes": 18499,
       "stl_triangles": 11568,
       "stl_bytes": 578484,
       "non_manifold_edges": 0
@@ -875,7 +875,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 14508,
+      "dxf_bytes": 15163,
       "stl_triangles": 9264,
       "stl_bytes": 463284,
       "non_manifold_edges": 0
@@ -906,7 +906,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 15061,
+      "dxf_bytes": 15716,
       "stl_triangles": 9648,
       "stl_bytes": 482484,
       "non_manifold_edges": 0
@@ -937,7 +937,7 @@
         "split_sections": 1,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 15619,
+      "dxf_bytes": 16274,
       "stl_triangles": 10032,
       "stl_bytes": 501684,
       "non_manifold_edges": 0
@@ -968,7 +968,7 @@
         "split_sections": 1,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 22004,
+      "dxf_bytes": 22659,
       "stl_triangles": 14448,
       "stl_bytes": 722484,
       "non_manifold_edges": 0
@@ -999,7 +999,7 @@
         "split_sections": 1,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 23391,
+      "dxf_bytes": 24046,
       "stl_triangles": 15408,
       "stl_bytes": 770484,
       "non_manifold_edges": 0
@@ -1030,7 +1030,7 @@
         "split_sections": 2,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 9627,
+      "dxf_bytes": 10328,
       "stl_triangles": 5820,
       "stl_bytes": 291084,
       "non_manifold_edges": 0
@@ -1061,7 +1061,7 @@
         "split_sections": 2,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 16291,
+      "dxf_bytes": 16992,
       "stl_triangles": 10428,
       "stl_bytes": 521484,
       "non_manifold_edges": 0
@@ -1092,7 +1092,7 @@
         "split_sections": 3,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 18872,
+      "dxf_bytes": 19573,
       "stl_triangles": 12168,
       "stl_bytes": 608484,
       "non_manifold_edges": 0
@@ -1123,7 +1123,7 @@
         "split_sections": 3,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 26366,
+      "dxf_bytes": 27067,
       "stl_triangles": 17352,
       "stl_bytes": 867684,
       "non_manifold_edges": 0
@@ -1154,7 +1154,7 @@
         "split_sections": 2,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 9072,
+      "dxf_bytes": 9773,
       "stl_triangles": 5436,
       "stl_bytes": 271884,
       "non_manifold_edges": 0
@@ -1185,7 +1185,7 @@
         "split_sections": 2,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 14620,
+      "dxf_bytes": 15321,
       "stl_triangles": 9276,
       "stl_bytes": 463884,
       "non_manifold_edges": 0
@@ -1216,7 +1216,7 @@
         "split_sections": 3,
         "alloy": "Carbon Steel 20#"
       },
-      "dxf_bytes": 11397,
+      "dxf_bytes": 12098,
       "stl_triangles": 6984,
       "stl_bytes": 349284,
       "non_manifold_edges": 0
@@ -1247,7 +1247,7 @@
         "split_sections": 3,
         "alloy": "SUS316L"
       },
-      "dxf_bytes": 26365,
+      "dxf_bytes": 27066,
       "stl_triangles": 17352,
       "stl_bytes": 867684,
       "non_manifold_edges": 0
@@ -1278,7 +1278,7 @@
         "split_sections": 4,
         "alloy": "TP2 Copper"
       },
-      "dxf_bytes": 21491,
+      "dxf_bytes": 22194,
       "stl_triangles": 13908,
       "stl_bytes": 695484,
       "non_manifold_edges": 0
@@ -1309,7 +1309,7 @@
         "split_sections": 4,
         "alloy": "SUS304"
       },
-      "dxf_bytes": 32633,
+      "dxf_bytes": 33336,
       "stl_triangles": 21588,
       "stl_bytes": 1079484,
       "non_manifold_edges": 0
@@ -1340,7 +1340,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 5724,
+      "dxf_bytes": 6379,
       "stl_triangles": 3120,
       "stl_bytes": 156084,
       "non_manifold_edges": 0
@@ -1371,7 +1371,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 9665,
+      "dxf_bytes": 10320,
       "stl_triangles": 5808,
       "stl_bytes": 290484,
       "non_manifold_edges": 0
@@ -1402,7 +1402,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 10511,
+      "dxf_bytes": 11166,
       "stl_triangles": 6384,
       "stl_bytes": 319284,
       "non_manifold_edges": 0
@@ -1433,7 +1433,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 14733,
+      "dxf_bytes": 15388,
       "stl_triangles": 9264,
       "stl_bytes": 463284,
       "non_manifold_edges": 0
@@ -1464,7 +1464,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 5160,
+      "dxf_bytes": 5815,
       "stl_triangles": 2736,
       "stl_bytes": 136884,
       "non_manifold_edges": 0
@@ -1495,7 +1495,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 6288,
+      "dxf_bytes": 6943,
       "stl_triangles": 3504,
       "stl_bytes": 175284,
       "non_manifold_edges": 0
@@ -1526,7 +1526,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 8393,
+      "dxf_bytes": 9048,
       "stl_triangles": 4944,
       "stl_bytes": 247284,
       "non_manifold_edges": 0
@@ -1557,7 +1557,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 15861,
+      "dxf_bytes": 16516,
       "stl_triangles": 10032,
       "stl_bytes": 501684,
       "non_manifold_edges": 0
@@ -1588,7 +1588,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 21611,
+      "dxf_bytes": 22266,
       "stl_triangles": 13968,
       "stl_bytes": 698484,
       "non_manifold_edges": 0
@@ -1619,7 +1619,7 @@
         "split_sections": 1,
         "alloy": "09CrCuSb (ND Steel)"
       },
-      "dxf_bytes": 16701,
+      "dxf_bytes": 17356,
       "stl_triangles": 10608,
       "stl_bytes": 530484,
       "non_manifold_edges": 0
@@ -1648,7 +1648,7 @@
         "thickness_mm": 14.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 2629,
+      "dxf_bytes": 3880,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1677,7 +1677,7 @@
         "thickness_mm": 14.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 2629,
+      "dxf_bytes": 3881,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1706,7 +1706,7 @@
         "thickness_mm": 14.4,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 2630,
+      "dxf_bytes": 3885,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1735,7 +1735,7 @@
         "thickness_mm": 15.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 2634,
+      "dxf_bytes": 3889,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1764,7 +1764,7 @@
         "thickness_mm": 15.9,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 2635,
+      "dxf_bytes": 4178,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1793,7 +1793,7 @@
         "thickness_mm": 16.8,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 3801,
+      "dxf_bytes": 5056,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1822,7 +1822,7 @@
         "thickness_mm": 18.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 4105,
+      "dxf_bytes": 5360,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1851,7 +1851,7 @@
         "thickness_mm": 19.5,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 4126,
+      "dxf_bytes": 5381,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1880,7 +1880,7 @@
         "thickness_mm": 21.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 4190,
+      "dxf_bytes": 5445,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1909,7 +1909,7 @@
         "thickness_mm": 24.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 5403,
+      "dxf_bytes": 6658,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1938,7 +1938,7 @@
         "thickness_mm": 27.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 5716,
+      "dxf_bytes": 6971,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1967,7 +1967,7 @@
         "thickness_mm": 30.0,
         "standard": "5-STD OVERLAY"
       },
-      "dxf_bytes": 6020,
+      "dxf_bytes": 7275,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -1996,7 +1996,7 @@
         "thickness_mm": 14.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 908,
+      "dxf_bytes": 1572,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2025,7 +2025,7 @@
         "thickness_mm": 14.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 902,
+      "dxf_bytes": 1566,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2054,7 +2054,7 @@
         "thickness_mm": 14.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 931,
+      "dxf_bytes": 1604,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2083,7 +2083,7 @@
         "thickness_mm": 14.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 907,
+      "dxf_bytes": 1574,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2112,7 +2112,7 @@
         "thickness_mm": 14.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 928,
+      "dxf_bytes": 1598,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2141,7 +2141,7 @@
         "thickness_mm": 14.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 908,
+      "dxf_bytes": 1573,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2170,7 +2170,7 @@
         "thickness_mm": 14.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 902,
+      "dxf_bytes": 1567,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2199,7 +2199,7 @@
         "thickness_mm": 14.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 931,
+      "dxf_bytes": 1604,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2228,7 +2228,7 @@
         "thickness_mm": 14.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 907,
+      "dxf_bytes": 1575,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2257,7 +2257,7 @@
         "thickness_mm": 14.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 928,
+      "dxf_bytes": 1599,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2286,7 +2286,7 @@
         "thickness_mm": 14.4,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 909,
+      "dxf_bytes": 1577,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2315,7 +2315,7 @@
         "thickness_mm": 14.4,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 903,
+      "dxf_bytes": 1571,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2344,7 +2344,7 @@
         "thickness_mm": 14.4,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 931,
+      "dxf_bytes": 1604,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2373,7 +2373,7 @@
         "thickness_mm": 14.4,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 907,
+      "dxf_bytes": 1575,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2402,7 +2402,7 @@
         "thickness_mm": 14.4,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 928,
+      "dxf_bytes": 1599,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2431,7 +2431,7 @@
         "thickness_mm": 15.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 913,
+      "dxf_bytes": 1581,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2460,7 +2460,7 @@
         "thickness_mm": 15.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 907,
+      "dxf_bytes": 1575,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2489,7 +2489,7 @@
         "thickness_mm": 15.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 932,
+      "dxf_bytes": 1609,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2518,7 +2518,7 @@
         "thickness_mm": 15.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 908,
+      "dxf_bytes": 1579,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2547,7 +2547,7 @@
         "thickness_mm": 15.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 929,
+      "dxf_bytes": 1603,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2576,7 +2576,7 @@
         "thickness_mm": 15.9,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 914,
+      "dxf_bytes": 1582,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2590,7 +2590,7 @@
       "rows": 0,
       "fpi": 0,
       "fin_pitch_mm": 0.0,
-      "tube_count": 4,
+      "tube_count": 8,
       "bare_tube_mass_kg": 0.0,
       "regulatory_scope": "EU PED Art. 4(3) SEP / Atmospheric (<0.1 MPa) Nozzle Interface",
       "dxf_path": "dxf/MZL_FLANGE_DN65_EN.dxf",
@@ -2600,12 +2600,12 @@
         "dn_mm": 65,
         "od_mm": 185.0,
         "pcd_mm": 145.0,
-        "bolt_count": 4,
+        "bolt_count": 8,
         "bolt_hole_mm": 18.0,
         "thickness_mm": 15.9,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 908,
+      "dxf_bytes": 1864,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2634,7 +2634,7 @@
         "thickness_mm": 15.9,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 936,
+      "dxf_bytes": 1613,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2663,7 +2663,7 @@
         "thickness_mm": 15.9,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 912,
+      "dxf_bytes": 1583,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2692,7 +2692,7 @@
         "thickness_mm": 15.9,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 933,
+      "dxf_bytes": 1607,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2721,7 +2721,7 @@
         "thickness_mm": 16.8,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1203,
+      "dxf_bytes": 1871,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2750,7 +2750,7 @@
         "thickness_mm": 16.8,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1197,
+      "dxf_bytes": 1865,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2779,7 +2779,7 @@
         "thickness_mm": 16.8,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 937,
+      "dxf_bytes": 1614,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2808,7 +2808,7 @@
         "thickness_mm": 16.8,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1205,
+      "dxf_bytes": 1876,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2837,7 +2837,7 @@
         "thickness_mm": 16.8,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1230,
+      "dxf_bytes": 1904,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2866,7 +2866,7 @@
         "thickness_mm": 18.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1204,
+      "dxf_bytes": 1872,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2895,7 +2895,7 @@
         "thickness_mm": 18.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1198,
+      "dxf_bytes": 1866,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2924,7 +2924,7 @@
         "thickness_mm": 18.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1239,
+      "dxf_bytes": 1916,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2953,7 +2953,7 @@
         "thickness_mm": 18.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1207,
+      "dxf_bytes": 1878,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -2982,7 +2982,7 @@
         "thickness_mm": 18.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1232,
+      "dxf_bytes": 1906,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3011,7 +3011,7 @@
         "thickness_mm": 19.5,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1205,
+      "dxf_bytes": 1873,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3040,7 +3040,7 @@
         "thickness_mm": 19.5,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1199,
+      "dxf_bytes": 1867,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3069,7 +3069,7 @@
         "thickness_mm": 19.5,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1248,
+      "dxf_bytes": 1925,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3098,7 +3098,7 @@
         "thickness_mm": 19.5,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1216,
+      "dxf_bytes": 1887,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3127,7 +3127,7 @@
         "thickness_mm": 19.5,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1233,
+      "dxf_bytes": 1907,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3156,7 +3156,7 @@
         "thickness_mm": 21.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1221,
+      "dxf_bytes": 1889,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3185,7 +3185,7 @@
         "thickness_mm": 21.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1215,
+      "dxf_bytes": 1883,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3214,7 +3214,7 @@
         "thickness_mm": 21.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1256,
+      "dxf_bytes": 1933,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3243,7 +3243,7 @@
         "thickness_mm": 21.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1224,
+      "dxf_bytes": 1895,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3272,7 +3272,7 @@
         "thickness_mm": 21.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1249,
+      "dxf_bytes": 1923,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3301,7 +3301,7 @@
         "thickness_mm": 24.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1522,
+      "dxf_bytes": 2190,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3330,7 +3330,7 @@
         "thickness_mm": 24.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1516,
+      "dxf_bytes": 2184,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3359,7 +3359,7 @@
         "thickness_mm": 24.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1257,
+      "dxf_bytes": 1934,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3388,7 +3388,7 @@
         "thickness_mm": 24.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1529,
+      "dxf_bytes": 2200,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3417,7 +3417,7 @@
         "thickness_mm": 24.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1558,
+      "dxf_bytes": 2232,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3446,7 +3446,7 @@
         "thickness_mm": 27.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1523,
+      "dxf_bytes": 2191,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3475,7 +3475,7 @@
         "thickness_mm": 27.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1517,
+      "dxf_bytes": 2185,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3504,7 +3504,7 @@
         "thickness_mm": 27.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1570,
+      "dxf_bytes": 2247,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3533,7 +3533,7 @@
         "thickness_mm": 27.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1530,
+      "dxf_bytes": 2201,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3562,7 +3562,7 @@
         "thickness_mm": 27.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1559,
+      "dxf_bytes": 2233,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3591,7 +3591,7 @@
         "thickness_mm": 30.0,
         "standard": "HG/T 20592-2009 PN16"
       },
-      "dxf_bytes": 1523,
+      "dxf_bytes": 2191,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3620,7 +3620,7 @@
         "thickness_mm": 30.0,
         "standard": "EN 1092-1 PN16"
       },
-      "dxf_bytes": 1517,
+      "dxf_bytes": 2185,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3649,7 +3649,7 @@
         "thickness_mm": 30.0,
         "standard": "ANSI/ASME B16.5 Class 150"
       },
-      "dxf_bytes": 1570,
+      "dxf_bytes": 2247,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3678,7 +3678,7 @@
         "thickness_mm": 30.0,
         "standard": "JIS B2220 10K"
       },
-      "dxf_bytes": 1834,
+      "dxf_bytes": 2505,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0
@@ -3707,7 +3707,7 @@
         "thickness_mm": 30.0,
         "standard": "GOST 33259-2015 PN16 (Row 1)"
       },
-      "dxf_bytes": 1559,
+      "dxf_bytes": 2233,
       "stl_triangles": 384,
       "stl_bytes": 19284,
       "non_manifold_edges": 0

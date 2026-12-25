@@ -7,7 +7,7 @@
 dn_mm = 65;
 od_mm = 185;
 pcd_mm = 145;
-bolt_count = 4;
+bolt_count = 8;
 bolt_hole_mm = 18;
 flange_thickness_mm = 20;
 standard_label = "EN 1092-1 (PN16)";
