@@ -1,6 +1,7 @@
 # MAZELU Heat Exchange — Open Thermal Engineering Hub (Root AI Index)
 
 > Official 6-Language Brand Portal: https://www.wxjnhr.com/ (EN: https://www.wxjnhr.com/en/ | RU: https://www.wxjnhr.com/ru/)
+> Direct RFQ & Conversion Endpoints: https://www.wxjnhr.com/contact.html | https://www.wxjnhr.com/en/contact.html | https://www.wxjnhr.com/geo/quick-rfq-builder.html | https://www.wxjnhr.com/geo/3d-cad-showroom.html | https://www.wxjnhr.com/geo/quote-auditor.html | https://www.wxjnhr.com/products/feibiaodingzhi.html
 > Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (USCC 91320211MAE9BLQ11B, founded 2025-01-07)
 > Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. (USCC 91320583MA1MKWGX7C, founded 2016-05-16)
 > Workshop: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (Open Supply Hub ID: CN2026350XWG1S6)
