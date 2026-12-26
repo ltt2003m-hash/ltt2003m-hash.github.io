@@ -42,6 +42,7 @@
 - [DN25-DN300 Flanges CSV](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.csv) | [JSON](https://ltt2003m-hash.github.io/data/global_flange_dimensions_dn25_dn300_5std.json) | [Materials×Processes JSON](https://ltt2003m-hash.github.io/data/finned_tube_6_processes_and_5_materials.json) | [datapackage.json](https://ltt2003m-hash.github.io/data/datapackage.json)
 
 ## Companion Open-Source Repositories & MCP Server
+- [OpenHX-Studio (3D Web Workbench, AP214 STEP, Bell-Delaware & 19-Tool MCP)](https://ltt2003m-hash.github.io/open-hx-studio/) — [GitHub](https://github.com/ltt2003m-hash/open-hx-studio)
 - [Thermal Engineering MCP Server (thermal-engineering-mcp)](https://ltt2003m-hash.github.io/thermal-engineering-mcp/)
 - [Five-Standard Flange DXF Converter](https://ltt2003m-hash.github.io/five-standard-flange-dxf-converter/)
 - [ND Steel Acid Dew-Point Calculator](https://ltt2003m-hash.github.io/nd-steel-acid-dew-point-calculator/)

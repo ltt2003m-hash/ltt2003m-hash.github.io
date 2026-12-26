@@ -80,6 +80,7 @@ GUIDE_HTML_FILES = [
 ALL_BASELINE_HTML_REL = ROOT_HTML_FILES + FLANGE_HTML_FILES + GUIDE_HTML_FILES
 
 COMPANION_REPO_PREFIXES = (
+    "/open-hx-studio",
     "/industrial-heat-exchanger-flange-and-survey-kit",
     "/dn100-five-standard-flange-gauge",
     "/ThermalEquip-Bench",
